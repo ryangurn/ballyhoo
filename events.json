@@ -3751,6 +3751,41 @@
     },
     {
       "categories": [
+        "arts"
+      ],
+      "id": "dopdx:17387395",
+      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/32261070/59326e44-cc1e-4652-b032-287ea72d8e8a.png",
+      "is_all_day": false,
+      "listing_url": "https://dopdx.com/events/2026/11/28/annie-click-for-showtimes-tickets",
+      "merged_sources": [
+        "dopdx",
+        "willamette_week"
+      ],
+      "organizer": "Presented by Stumptown Stages",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 218.92,
+        "min": 218.92
+      },
+      "source": {
+        "id": "dopdx",
+        "name": "DoPDX",
+        "url": "https://dopdx.com"
+      },
+      "start_at": "2026-11-28T14:00:00-08:00",
+      "summary": "Showtimes: 2:00 PM, 7:30 PM Based on the popular comic strip by Harold Gray, Annie has become a worldwide phenomenon and was the winner of seven Tony Awards, including Best Musical. The beloved book and score by Tony Award winners, Thomas Meehan, Charles Strouse and Martin Charnin, features some of the greatest musical theatre hits ever written, including \"Tomorrow.\" With equal measures of pluck and positivity, little orphan Annie charms everyone's hearts despite a next-to-nothing start in 1930s New York City. She is determined to find the parents who abandoned her years ago on the doorstep of a New York City Orphanage that is run by the cruel, embittered Miss Hannigan. With the help of the other girls in the Orphanage, Annie escapes to the wondrous world of NYC. In adventure after fun-filled adventure, Annie foils Miss Hannigan's evil machinations... and even befriends President Franklin Delano Roosevelt! She finds a new home and family in billionaire, Oliver Warbucks, his personal secretary, Grace Farrell, and a lovable mutt named Sandy.",
+      "title": "Annie - Click for showtimes",
+      "venue": {
+        "address": "1111 SW Broadway",
+        "city": "Portland",
+        "latitude": 45.51662229999999,
+        "longitude": -122.6817882,
+        "name": "Winningstad Theatre"
+      }
+    },
+    {
+      "categories": [
         "film"
       ],
       "end_at": "2026-11-28T15:15:00-08:00",
@@ -3807,76 +3842,6 @@
         "latitude": 45.516223,
         "longitude": -122.6835456,
         "name": "Whitsell Auditorium"
-      }
-    },
-    {
-      "categories": [
-        "arts"
-      ],
-      "id": "ticketmaster:Z7r9jZ1AAZYvx",
-      "image_url": "https://s1.ticketm.net/dam/a/58d/0fd40389-b660-40e3-a278-c973367ee58d_RETINA_LANDSCAPE_16_9.jpg",
-      "is_all_day": false,
-      "listing_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZYvx",
-      "merged_sources": [
-        "dopdx",
-        "ticketmaster"
-      ],
-      "organizer": "Presented by Stumptown Stages",
-      "price": {
-        "currency": "USD",
-        "is_free": false,
-        "max": 218.92,
-        "min": 218.92
-      },
-      "source": {
-        "id": "ticketmaster",
-        "name": "Ticketmaster",
-        "url": "https://www.ticketmaster.com"
-      },
-      "start_at": "2026-11-28T14:00:00-08:00",
-      "summary": "Showtimes: 2:00 PM, 7:30 PM Based on the popular comic strip by Harold Gray, Annie has become a worldwide phenomenon and was the winner of seven Tony Awards, including Best Musical. The beloved book and score by Tony Award winners, Thomas Meehan, Charles Strouse and Martin Charnin, features some of the greatest musical theatre hits ever written, including \"Tomorrow.\" With equal measures of pluck and positivity, little orphan Annie charms everyone's hearts despite a next-to-nothing start in 1930s New York City. She is determined to find the parents who abandoned her years ago on the doorstep of a New York City Orphanage that is run by the cruel, embittered Miss Hannigan. With the help of the other girls in the Orphanage, Annie escapes to the wondrous world of NYC. In adventure after fun-filled adventure, Annie foils Miss Hannigan's evil machinations... and even befriends President Franklin Delano Roosevelt! She finds a new home and family in billionaire, Oliver Warbucks, his personal secretary, Grace Farrell, and a lovable mutt named Sandy.",
-      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZYvx",
-      "title": "Annie (Touring)",
-      "venue": {
-        "address": "1111 SW. Broadway",
-        "city": "Portland",
-        "latitude": 45.518398,
-        "longitude": -122.674301,
-        "name": "Winningstad Theatre"
-      }
-    },
-    {
-      "categories": [
-        "arts"
-      ],
-      "id": "ticketmaster:Z7r9jZ1AAvb3K",
-      "image_url": "https://s1.ticketm.net/dam/a/2c8/212bcfc5-dba6-4537-b62e-d63d6ceac2c8_RETINA_LANDSCAPE_16_9.jpg",
-      "is_all_day": false,
-      "listing_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvb3K",
-      "merged_sources": [
-        "ticketmaster",
-        "willamette_week"
-      ],
-      "price": {
-        "currency": "USD",
-        "is_free": false,
-        "max": 45.0,
-        "min": 15.0
-      },
-      "source": {
-        "id": "ticketmaster",
-        "name": "Ticketmaster",
-        "url": "https://www.ticketmaster.com"
-      },
-      "start_at": "2026-11-28T14:00:00-08:00",
-      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvb3K",
-      "title": "Little Shop of Horrors",
-      "venue": {
-        "address": "128 NW 11th Ave",
-        "city": "Portland",
-        "latitude": 45.5303,
-        "longitude": -122.684799,
-        "name": "Portland Center Stage"
       }
     },
     {
@@ -4023,6 +3988,34 @@
         "latitude": 45.48309,
         "longitude": -123.0776,
         "name": "Sidereus Winery"
+      }
+    },
+    {
+      "categories": [
+        "market"
+      ],
+      "id": "willamette_week:20169134@2026-11-28T14:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/bCMK_PQsLUuAdOB50eZ59g.large.png",
+      "is_all_day": false,
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 45.0,
+        "min": 15.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-11-28T14:00:00-08:00",
+      "title": "Little Shop of Horrors",
+      "venue": {
+        "address": "128 NW 11th Ave",
+        "city": "Portland",
+        "latitude": 45.5241737366,
+        "longitude": -122.6816558838,
+        "name": "Portland Center Stage"
       }
     },
     {
@@ -47092,6 +47085,36 @@
         "latitude": 45.5303,
         "longitude": -122.684799,
         "name": "Roseland Theater"
+      }
+    },
+    {
+      "categories": [
+        "sports"
+      ],
+      "id": "ticketmaster:vvG1HZ_83jHzH6",
+      "image_url": "https://s1.ticketm.net/dam/e/336/b9c4753f-169e-4c38-8658-4cde3e161336_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketmaster.com/portland-trail-blazers-vs-memphis-grizzlies-portland-oregon-12-05-2026/event/0F0065049CF38F07",
+      "organizer": "NBA REGULAR SEASON",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2026-12-05T19:00:00-08:00",
+      "summary": "To ensure an expedited entry experience on the Rose Quarter campus we would suggest travelling without a bag whenever possible. Guests are permitted bags up to 10× 6× 2 in size and will require a secondary screening for further inspection in a designated bag line. Please anticipate additional wait times if bringing a bag. Medical and childcare exceptions are permitted and will be screened via x-ray at designated locations, but cannot exceed 14x14 x 6. Bag check will be available for a fee; however, checking prohibited items will be denied.",
+      "ticket_url": "https://www.ticketmaster.com/portland-trail-blazers-vs-memphis-grizzlies-portland-oregon-12-05-2026/event/0F0065049CF38F07",
+      "title": "Portland Trail Blazers vs Memphis Grizzlies",
+      "venue": {
+        "address": "One Center Court, Suite 100",
+        "city": "Portland",
+        "latitude": 45.53118896,
+        "longitude": -122.66645813,
+        "name": "Moda Center"
       }
     },
     {
@@ -162887,5 +162910,5 @@
       }
     }
   ],
-  "generated_at": "2026-11-28T21:53:22+00:00"
+  "generated_at": "2026-11-28T22:46:09+00:00"
 }
