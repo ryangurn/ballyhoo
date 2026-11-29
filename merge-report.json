@@ -97,70 +97,6 @@
       "venue": "Deschutes Brewery Portland Public House"
     },
     {
-      "dropped": "dopdx:17833441",
-      "kept": "ticketmaster:vvG1HZ_8RKn5r8",
-      "start_at": "2026-11-28T15:30:00-08:00",
-      "title_dropped": "Trans-Siberian Orchestra",
-      "title_kept": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
-      "venue": "Moda Center"
-    },
-    {
-      "dropped": "dopdx:17612618",
-      "kept": "ticketmaster:vvG1HZ_2m_Z9ut",
-      "start_at": "2026-11-28T18:00:00-08:00",
-      "title_dropped": "Winterhawks vs. Everett Silvertips",
-      "title_kept": "Portland Winterhawks vs Everett Silvertips",
-      "venue": "Veterans Memorial Coliseum"
-    },
-    {
-      "dropped": "dopdx:17262345",
-      "kept": "ticketmaster:Z7r9jZ1A7Jkup",
-      "start_at": "2026-11-28T19:30:00-08:00",
-      "title_dropped": "Music of Hans Zimmer",
-      "title_kept": "Oregon Symphony presents Music of Hans Zimmer",
-      "venue": "Arlene Schnitzer Concert Hall"
-    },
-    {
-      "dropped": "dopdx:18061622",
-      "kept": "ticketmaster:Z7r9jZ1AA7M1b",
-      "start_at": "2026-11-28T19:30:00-08:00",
-      "title_dropped": "Portland Timbers vs FC Dallas",
-      "title_kept": "FC Dallas at Portland Timbers: Western Conference Round One (Home Game 1)",
-      "venue": "Providence Park"
-    },
-    {
-      "dropped": "dopdx:17923816",
-      "kept": "ticketmaster:rZ7HnEZ1AfuOkf",
-      "start_at": "2026-11-28T20:00:00-08:00",
-      "title_dropped": "One Way Out Allman Brothers Band Tribute",
-      "title_kept": "ONE WAY OUT - ALLMAN BROTHERS BAND TRIBUTE",
-      "venue": "Jack London Revue"
-    },
-    {
-      "dropped": "dopdx:18032120",
-      "kept": "ticketmaster:rZ7HnEZ1Af8fq7",
-      "start_at": "2026-11-28T21:00:00-08:00",
-      "title_dropped": "Hideous Monster 10 Year Anniversary with Sunset The Machine & High Five Danger",
-      "title_kept": "HIDEOUS MONSTER 10 YEAR ANNIVERSARY with Sunset The Machine & High Five Danger",
-      "venue": "Dante's"
-    },
-    {
-      "dropped": "dopdx:17633538",
-      "kept": "ticketmaster:Z7r9jZ1AAZFPx",
-      "start_at": "2026-11-28T22:00:00-08:00",
-      "title_dropped": "Grabbitz",
-      "title_kept": "Grabbitz - Ages 21+",
-      "venue": "45 East"
-    },
-    {
-      "dropped": "dopdx:18032121",
-      "kept": "ticketmaster:rZ7HnEZ1Afv3xf",
-      "start_at": "2026-11-28T23:30:00-08:00",
-      "title_dropped": "Smash Disco~Glam~Metal~Punk-Hiphop",
-      "title_kept": "SMASH disco~glam~metal~punk-hiphop",
-      "venue": "Dante's"
-    },
-    {
       "dropped": "dopdx:17262346",
       "kept": "ticketmaster:Z7r9jZ1A7Jku9",
       "start_at": "2026-11-29T14:00:00-08:00",
@@ -4169,6 +4105,30 @@
       "venue": "Dante's"
     },
     {
+      "dropped": "willamette_week:19720853@2026-12-28T19:00",
+      "kept": "dopdx:17746627",
+      "start_at": "2026-12-28T19:00:00-08:00",
+      "title_dropped": "KELLY'S OLYMPIAN and VLVT HEART RECORDS PRESENTS OPEN MIC NIGHT! GUEST HOSTS JOEL SHELLEY and NOLAN PLUMMER",
+      "title_kept": "KELLY’S OLYMPIAN and VLVT HEART RECORDS PRESENTS OPEN MIC NIGHT!, GUEST HOSTS JOEL SHELLEY and NOLAN PLUMMER",
+      "venue": "Kelly's Olympian"
+    },
+    {
+      "dropped": "willamette_week:20534660@2026-12-28T19:30",
+      "kept": "dopdx:18072528",
+      "start_at": "2026-12-28T20:00:00-08:00",
+      "title_dropped": "Special Event: Lavelle Dontae",
+      "title_kept": "The Neon Room at Helium: Kelly Ryan",
+      "venue": "Helium Comedy Club"
+    },
+    {
+      "dropped": "willamette_week:20453353@2026-12-28T20:00",
+      "kept": "dopdx:18072528",
+      "start_at": "2026-12-28T20:00:00-08:00",
+      "title_dropped": "Helium Presents: Stand-Up Confidential",
+      "title_kept": "The Neon Room at Helium: Kelly Ryan",
+      "venue": "Helium Comedy Club"
+    },
+    {
       "dropped": "willamette_week:17670892@2026-12-06T09:00",
       "kept": "neighborhood_markets:hillsdale@2026-12-06",
       "start_at": "2026-12-06T09:00:00-08:00",
@@ -4305,9 +4265,9 @@
       "venue": "Atlantis Lounge"
     }
   ],
-  "event_count": 5385,
-  "floor_check": "5385 events against a 5470-event baseline",
-  "generated_at": "2026-11-29T02:21:37+00:00",
+  "event_count": 5315,
+  "floor_check": "5315 events against a 5470-event baseline",
+  "generated_at": "2026-11-29T02:46:43+00:00",
   "problems": [],
   "sources": [
     "calagator",
