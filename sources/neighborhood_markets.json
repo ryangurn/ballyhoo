@@ -5,36 +5,6 @@
         "market",
         "food"
       ],
-      "end_at": "2026-11-29T14:00:00-08:00",
-      "id": "neighborhood_markets:montavilla@2026-11-29",
-      "is_all_day": false,
-      "listing_url": "https://www.montavillamarket.org/",
-      "organizer": "Montavilla Farmers Market",
-      "price": {
-        "currency": "USD",
-        "is_free": true,
-        "max": 0.0,
-        "min": 0.0
-      },
-      "source": {
-        "id": "neighborhood_markets",
-        "name": "Neighborhood Farmers Markets"
-      },
-      "start_at": "2026-11-29T10:00:00-08:00",
-      "title": "Montavilla Farmers Market",
-      "venue": {
-        "address": "7700 SE Stark St, Portland, OR 97215",
-        "city": "Portland",
-        "latitude": 45.51891,
-        "longitude": -122.58458,
-        "name": "Montavilla Farmers Market"
-      }
-    },
-    {
-      "categories": [
-        "market",
-        "food"
-      ],
       "end_at": "2026-12-06T13:00:00-08:00",
       "id": "neighborhood_markets:hillsdale@2026-12-06",
       "is_all_day": false,
@@ -571,7 +541,7 @@
       }
     }
   ],
-  "generated_at": "2026-11-29T20:45:21+00:00",
+  "generated_at": "2026-11-30T08:47:03+00:00",
   "source_id": "neighborhood_markets",
   "status": "ok"
 }
