@@ -97,6 +97,46 @@
       "venue": "Deschutes Brewery Portland Public House"
     },
     {
+      "dropped": "obt:864",
+      "kept": "dopdx:17555769",
+      "start_at": "2026-12-22T14:00:00-08:00",
+      "title_dropped": "George Balanchine's The Nutcracker",
+      "title_kept": "George Balanchine’s The Nutcracker® - Click for showtimes",
+      "venue": "Keller Auditorium"
+    },
+    {
+      "dropped": "dopdx:17555769",
+      "kept": "ticketmaster:Z7r9jZ1AAAkJv",
+      "start_at": "2026-12-22T14:00:00-08:00",
+      "title_dropped": "George Balanchine’s The Nutcracker® - Click for showtimes",
+      "title_kept": "Oregon Ballet w/ George Balanchine's The Nutcracker",
+      "venue": "Keller Auditorium"
+    },
+    {
+      "dropped": "dopdx:17555769",
+      "kept": "ticketmaster:Z7r9jZ1AAvzFF",
+      "start_at": "2026-12-22T14:00:00-08:00",
+      "title_dropped": "George Balanchine’s The Nutcracker® - Click for showtimes",
+      "title_kept": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
+      "venue": "Keller Auditorium"
+    },
+    {
+      "dropped": "willamette_week:20019942@2026-12-22T14:00",
+      "kept": "dopdx:17555769",
+      "start_at": "2026-12-22T14:00:00-08:00",
+      "title_dropped": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
+      "title_kept": "George Balanchine’s The Nutcracker® - Click for showtimes",
+      "venue": "Keller Auditorium"
+    },
+    {
+      "dropped": "willamette_week:20169134@2026-12-22T14:00",
+      "kept": "ticketmaster:Z7r9jZ1AAvb39",
+      "start_at": "2026-12-22T14:00:00-08:00",
+      "title_dropped": "Little Shop of Horrors",
+      "title_kept": "Little Shop of Horrors",
+      "venue": "Portland Center Stage"
+    },
+    {
       "dropped": "willamette_week:19185833@2026-11-30T16:30",
       "kept": "dopdx:17475442",
       "start_at": "2026-11-30T16:30:00-08:00",
@@ -3529,46 +3569,6 @@
       "venue": "Dante's"
     },
     {
-      "dropped": "obt:864",
-      "kept": "dopdx:17555769",
-      "start_at": "2026-12-22T14:00:00-08:00",
-      "title_dropped": "George Balanchine's The Nutcracker",
-      "title_kept": "George Balanchine’s The Nutcracker® - Click for showtimes",
-      "venue": "Keller Auditorium"
-    },
-    {
-      "dropped": "dopdx:17555769",
-      "kept": "ticketmaster:Z7r9jZ1AAAkJv",
-      "start_at": "2026-12-22T14:00:00-08:00",
-      "title_dropped": "George Balanchine’s The Nutcracker® - Click for showtimes",
-      "title_kept": "Oregon Ballet w/ George Balanchine's The Nutcracker",
-      "venue": "Keller Auditorium"
-    },
-    {
-      "dropped": "dopdx:17555769",
-      "kept": "ticketmaster:Z7r9jZ1AAvzFF",
-      "start_at": "2026-12-22T14:00:00-08:00",
-      "title_dropped": "George Balanchine’s The Nutcracker® - Click for showtimes",
-      "title_kept": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
-      "venue": "Keller Auditorium"
-    },
-    {
-      "dropped": "willamette_week:20019942@2026-12-22T14:00",
-      "kept": "dopdx:17555769",
-      "start_at": "2026-12-22T14:00:00-08:00",
-      "title_dropped": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
-      "title_kept": "George Balanchine’s The Nutcracker® - Click for showtimes",
-      "venue": "Keller Auditorium"
-    },
-    {
-      "dropped": "willamette_week:20169134@2026-12-22T14:00",
-      "kept": "ticketmaster:Z7r9jZ1AAvb39",
-      "start_at": "2026-12-22T14:00:00-08:00",
-      "title_dropped": "Little Shop of Horrors",
-      "title_kept": "Little Shop of Horrors",
-      "venue": "Portland Center Stage"
-    },
-    {
       "dropped": "obt:865",
       "kept": "ticketmaster:Z7r9jZ1AAAkJe",
       "start_at": "2026-12-22T19:30:00-08:00",
@@ -4161,9 +4161,9 @@
       "venue": "Atlantis Lounge"
     }
   ],
-  "event_count": 5213,
-  "floor_check": "5213 events against a 5220-event baseline",
-  "generated_at": "2026-11-30T18:38:40+00:00",
+  "event_count": 5218,
+  "floor_check": "5218 events against a 5219-event baseline",
+  "generated_at": "2026-11-30T21:16:54+00:00",
   "problems": [],
   "sources": [
     "calagator",
