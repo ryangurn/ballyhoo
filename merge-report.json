@@ -137,14 +137,6 @@
       "venue": "Portland Center Stage"
     },
     {
-      "dropped": "dopdx:17900552",
-      "kept": "ticketmaster:Z7r9jZ1AAeKqs",
-      "start_at": "2026-11-30T19:00:00-08:00",
-      "title_dropped": "Jake Shimabukuro: Holidays in Hawaiʻi",
-      "title_kept": "Jake Shimabukuro",
-      "venue": "Newmark Theatre"
-    },
-    {
       "dropped": "willamette_week:20170022@2026-12-01T19:30",
       "kept": "dopdx:17801328",
       "start_at": "2026-12-01T19:30:00-08:00",
@@ -297,14 +289,6 @@
       "venue": "Dante's"
     },
     {
-      "dropped": "willamette_week:19219359@2026-12-03T20:00",
-      "kept": "dopdx:17616544",
-      "start_at": "2026-12-03T20:00:00-08:00",
-      "title_dropped": "Zepparella the Led Zeppelin Powerhouse",
-      "title_kept": "Zepparella the Led Zeppelin Powerhouse",
-      "venue": "Aladdin Theater"
-    },
-    {
       "dropped": "dopdx:17405580",
       "kept": "ticketmaster:Z7r9jZ1A70Uf6",
       "start_at": "2026-12-03T20:00:00-08:00",
@@ -319,6 +303,14 @@
       "title_dropped": "Matt Hansen - Hawthorne Theatre - Portland",
       "title_kept": "Matt Hansen The Orchid Tour",
       "venue": "Hawthorne Theatre"
+    },
+    {
+      "dropped": "willamette_week:19219359@2026-12-03T20:00",
+      "kept": "dopdx:17616544",
+      "start_at": "2026-12-03T20:00:00-08:00",
+      "title_dropped": "Zepparella the Led Zeppelin Powerhouse",
+      "title_kept": "Zepparella the Led Zeppelin Powerhouse",
+      "venue": "Aladdin Theater"
     },
     {
       "dropped": "willamette_week:19570813@2026-12-03T20:00",
@@ -1305,6 +1297,14 @@
       "venue": "Star Theater"
     },
     {
+      "dropped": "willamette_week:19185833@2026-12-07T16:30",
+      "kept": "dopdx:17475442",
+      "start_at": "2026-12-07T16:30:00-08:00",
+      "title_dropped": "Foundations of Acting for Teens",
+      "title_kept": "Foundations of Acting for Teens",
+      "venue": "100 Lives Theatre"
+    },
+    {
       "dropped": "dopdx:17831369",
       "kept": "ticketmaster:Z7r9jZ1AAvE-z",
       "start_at": "2026-12-07T18:30:00-08:00",
@@ -2031,6 +2031,14 @@
       "title_dropped": "JK Studios Presents: JK LIVE!",
       "title_kept": "Jk Live!",
       "venue": "Patricia Reser Center for the Arts"
+    },
+    {
+      "dropped": "willamette_week:20322844@2026-12-12T16:00",
+      "kept": "dopdx:17927156",
+      "start_at": "2026-12-12T16:30:00-08:00",
+      "title_dropped": "Kevin Watson",
+      "title_kept": "Kevin Watson Band",
+      "venue": "Atlantis Lounge"
     },
     {
       "dropped": "dopdx:17612621",
@@ -3145,6 +3153,14 @@
       "venue": "Portland Center Stage"
     },
     {
+      "dropped": "willamette_week:20420368@2026-12-19T19:30",
+      "kept": "dopdx:18135151",
+      "start_at": "2026-12-19T20:00:00-08:00",
+      "title_dropped": "Clarke Allen Rose, Dan Kimbro, and Special Purpose at Kelly's Olympian",
+      "title_kept": "Merry Making Madness",
+      "venue": "Kelly's Olympian"
+    },
+    {
       "dropped": "dopdx:17954730",
       "kept": "ticketmaster:rZ7HnEZ1Afuw_7",
       "start_at": "2026-12-19T20:00:00-08:00",
@@ -3649,6 +3665,14 @@
       "venue": "Portland Center Stage"
     },
     {
+      "dropped": "willamette_week:20322913@2026-12-23T18:00",
+      "kept": "dopdx:18125118",
+      "start_at": "2026-12-23T18:00:00-08:00",
+      "title_dropped": "Jesse Cunningham",
+      "title_kept": "The Best Intentions - WEDNESDAY HH",
+      "venue": "Laurelthirst Public House"
+    },
+    {
       "dropped": "obt:867",
       "kept": "ticketmaster:Z7r9jZ1AAAkJ7",
       "start_at": "2026-12-23T19:30:00-08:00",
@@ -3841,6 +3865,22 @@
       "venue": "Jack London Revue"
     },
     {
+      "dropped": "dopdx:18136584",
+      "kept": "ticketmaster:rZ7HnEZ1AfvKA7",
+      "start_at": "2026-12-26T23:30:00-08:00",
+      "title_dropped": "Smash Disco~Glam~Metal~Punk-Hiphop",
+      "title_kept": "SMASH disco~glam~metal~punk-hiphop",
+      "venue": "Dante's"
+    },
+    {
+      "dropped": "willamette_week:18893389@2026-12-26T23:30",
+      "kept": "dopdx:18136584",
+      "start_at": "2026-12-26T23:30:00-08:00",
+      "title_dropped": "SMASH disco~glam~metal~punk-hiphop",
+      "title_kept": "Smash Disco~Glam~Metal~Punk-Hiphop",
+      "venue": "Dante's"
+    },
+    {
       "dropped": "dopdx:17612624",
       "kept": "ticketmaster:vvG1HZ_2m_aECm",
       "start_at": "2026-12-27T16:00:00-08:00",
@@ -3855,6 +3895,22 @@
       "title_dropped": "Portland Winterhawks vs Penticton Vees",
       "title_kept": "Winterhawks vs. Tri-City Americans",
       "venue": "Veterans Memorial Coliseum"
+    },
+    {
+      "dropped": "willamette_week:20429374@2026-12-27T17:00",
+      "kept": "dopdx:18129844",
+      "start_at": "2026-12-27T17:00:00-08:00",
+      "title_dropped": "concrete leaf & Each Both",
+      "title_kept": "Concrete Leaf // Each Both",
+      "venue": "Alberta Street Pub"
+    },
+    {
+      "dropped": "willamette_week:20429375@2026-12-27T18:30",
+      "kept": "dopdx:18124933",
+      "start_at": "2026-12-27T18:00:00-08:00",
+      "title_dropped": "zephyr",
+      "title_kept": "zephyr + friends",
+      "venue": "Atlantis Lounge"
     },
     {
       "dropped": "willamette_week:20453353@2026-12-27T19:30",
@@ -3977,6 +4033,78 @@
       "venue": "Jack London Revue"
     },
     {
+      "dropped": "willamette_week:20060058@2026-12-30T19:00",
+      "kept": "dopdx:18034056",
+      "start_at": "2026-12-30T19:00:00-08:00",
+      "title_dropped": "High On Fire",
+      "title_kept": "High on Fire",
+      "venue": "Roseland Theater"
+    },
+    {
+      "dropped": "dopdx:17632571",
+      "kept": "ticketmaster:Z7r9jZ1AAvzQ9",
+      "start_at": "2026-12-30T19:30:00-08:00",
+      "title_dropped": "A Magical Cirque Christmas",
+      "title_kept": "A Magical Cirque Christmas",
+      "venue": "Keller Auditorium"
+    },
+    {
+      "dropped": "willamette_week:19533234@2026-12-30T19:30",
+      "kept": "dopdx:17632571",
+      "start_at": "2026-12-30T19:30:00-08:00",
+      "title_dropped": "A Magical Cirque Christmas",
+      "title_kept": "A Magical Cirque Christmas",
+      "venue": "Keller Auditorium"
+    },
+    {
+      "dropped": "dopdx:17262356",
+      "kept": "ticketmaster:Z7r9jZ1A7JAjA",
+      "start_at": "2026-12-30T19:30:00-08:00",
+      "title_dropped": "New Year’s Eve with Beethoven’s Ninth",
+      "title_kept": "Oregon Symphony presents New Year???s Eve with Beethoven???s Ninth",
+      "venue": "Arlene Schnitzer Concert Hall"
+    },
+    {
+      "dropped": "willamette_week:18235590@2026-12-30T19:30",
+      "kept": "dopdx:17262356",
+      "start_at": "2026-12-30T19:30:00-08:00",
+      "title_dropped": "New Year's Eve with Beethoven's Ninth",
+      "title_kept": "New Year’s Eve with Beethoven’s Ninth",
+      "venue": "Arlene Schnitzer Concert Hall"
+    },
+    {
+      "dropped": "dopdx:17989832",
+      "kept": "ticketmaster:rZ7HnEZ1AfCf7V",
+      "start_at": "2026-12-30T20:00:00-08:00",
+      "title_dropped": "Jerry Joseph",
+      "title_kept": "JERRY JOSEPH & THE JACKMORMONS",
+      "venue": "Jack London Revue"
+    },
+    {
+      "dropped": "willamette_week:20258455@2026-12-30T20:00",
+      "kept": "dopdx:17989832",
+      "start_at": "2026-12-30T20:00:00-08:00",
+      "title_dropped": "Jerry Joseph",
+      "title_kept": "Jerry Joseph",
+      "venue": "Jack London Revue"
+    },
+    {
+      "dropped": "willamette_week:20120096@2026-12-30T20:00",
+      "kept": "ticketmaster:Z7r9jZ1AAe98b",
+      "start_at": "2026-12-30T20:00:00-08:00",
+      "title_dropped": "The Motet (21+ Event)",
+      "title_kept": "The Motet (21+ Event)",
+      "venue": "The Get Down Music Venue"
+    },
+    {
+      "dropped": "willamette_week:20438125@2026-12-30T20:30",
+      "kept": "ticketmaster:rZ7HnEZ1Afoe87",
+      "start_at": "2026-12-30T20:30:00-08:00",
+      "title_dropped": "Whiskey Wednesday with Intermediate Two",
+      "title_kept": "Whiskey Wednesday with Intermediate Two-Step Lessons and Brooklyn Del and the Revelators and Special Guests",
+      "venue": "Showdown Saloon"
+    },
+    {
       "dropped": "willamette_week:17670892@2026-12-06T09:00",
       "kept": "neighborhood_markets:hillsdale@2026-12-06",
       "start_at": "2026-12-06T09:00:00-08:00",
@@ -4081,54 +4209,6 @@
       "venue": "Dante's"
     },
     {
-      "dropped": "willamette_week:18893389@2026-12-26T23:30",
-      "kept": "ticketmaster:rZ7HnEZ1AfvKA7",
-      "start_at": "2026-12-26T23:30:00-08:00",
-      "title_dropped": "SMASH disco~glam~metal~punk-hiphop",
-      "title_kept": "SMASH disco~glam~metal~punk-hiphop",
-      "venue": "Dante's"
-    },
-    {
-      "dropped": "willamette_week:18235590@2026-12-30T19:30",
-      "kept": "ticketmaster:Z7r9jZ1A7JAjA",
-      "start_at": "2026-12-30T19:30:00-08:00",
-      "title_dropped": "New Year's Eve with Beethoven's Ninth",
-      "title_kept": "Oregon Symphony presents New Year???s Eve with Beethoven???s Ninth",
-      "venue": "Arlene Schnitzer Concert Hall"
-    },
-    {
-      "dropped": "willamette_week:19533234@2026-12-30T19:30",
-      "kept": "ticketmaster:Z7r9jZ1AAvzQ9",
-      "start_at": "2026-12-30T19:30:00-08:00",
-      "title_dropped": "A Magical Cirque Christmas",
-      "title_kept": "A Magical Cirque Christmas",
-      "venue": "Keller Auditorium"
-    },
-    {
-      "dropped": "willamette_week:20258455@2026-12-30T20:00",
-      "kept": "ticketmaster:rZ7HnEZ1AfCf7V",
-      "start_at": "2026-12-30T20:00:00-08:00",
-      "title_dropped": "Jerry Joseph",
-      "title_kept": "JERRY JOSEPH & THE JACKMORMONS",
-      "venue": "Jack London Revue"
-    },
-    {
-      "dropped": "willamette_week:20120096@2026-12-30T20:00",
-      "kept": "ticketmaster:Z7r9jZ1AAe98b",
-      "start_at": "2026-12-30T20:00:00-08:00",
-      "title_dropped": "The Motet (21+ Event)",
-      "title_kept": "The Motet (21+ Event)",
-      "venue": "The Get Down Music Venue"
-    },
-    {
-      "dropped": "willamette_week:20438125@2026-12-30T20:30",
-      "kept": "ticketmaster:rZ7HnEZ1Afoe87",
-      "start_at": "2026-12-30T20:30:00-08:00",
-      "title_dropped": "Whiskey Wednesday with Intermediate Two",
-      "title_kept": "Whiskey Wednesday with Intermediate Two-Step Lessons and Brooklyn Del and the Revelators and Special Guests",
-      "venue": "Showdown Saloon"
-    },
-    {
       "dropped": "willamette_week:19570968@2026-12-31T17:00",
       "kept": "ticketmaster:vvG1HZ_2m_56CB",
       "start_at": "2026-12-31T17:00:00-08:00",
@@ -4199,19 +4279,11 @@
       "title_dropped": "STORYVILLE CONFIDENTIAL \"EAST COAST\" NYE",
       "title_kept": "STORYVILLE CONFIDENTIAL \"WEST COAST\" NYE",
       "venue": "Jack London Revue"
-    },
-    {
-      "dropped": "willamette_week:20322844@2026-12-12T16:00",
-      "kept": "dopdx:17927156",
-      "start_at": "2026-12-12T16:30:00-08:00",
-      "title_dropped": "Kevin Watson",
-      "title_kept": "Kevin Watson Band",
-      "venue": "Atlantis Lounge"
     }
   ],
-  "event_count": 5280,
-  "floor_check": "5280 events against a 5217-event baseline",
-  "generated_at": "2026-12-01T02:52:39+00:00",
+  "event_count": 5333,
+  "floor_check": "5333 events against a 5217-event baseline",
+  "generated_at": "2026-12-01T03:14:12+00:00",
   "problems": [],
   "sources": [
     "calagator",
