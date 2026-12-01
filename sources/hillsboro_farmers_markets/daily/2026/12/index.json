@@ -1,0 +1,17 @@
+{
+  "artifact": "sources/hillsboro_farmers_markets",
+  "month": "2026-12",
+  "snapshots": [
+    {
+      "bytes": 4831,
+      "captured_at": "2026-12-01T01:51:12+00:00",
+      "content_sha256": "1de2d9298453cb3662c6ba922a0e1fe0bb8225e5d17e8d2ee0a3b852f777bc0f",
+      "daily": "sources/hillsboro_farmers_markets/daily/2026/12/01.json.gz",
+      "event_count": 4,
+      "gzip_bytes": 819,
+      "recent": "sources/hillsboro_farmers_markets/recent/2026-12-01/015112Z.json.gz",
+      "sha256": "640f5b3c8f17b171ad8ef5e8c723a274968c1f2b1aa7acae08efbbae8de157b6",
+      "unchanged": true
+    }
+  ]
+}
