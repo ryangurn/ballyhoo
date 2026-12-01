@@ -1,0 +1,17 @@
+{
+  "artifact": "sources/vancouver_farmers_market",
+  "month": "2026-12",
+  "snapshots": [
+    {
+      "bytes": 17385,
+      "captured_at": "2026-12-01T14:03:03+00:00",
+      "content_sha256": "e5a00826197368320374ed0f2c6db78a38b7f6eb12274482591b490d8b175b76",
+      "daily": "sources/vancouver_farmers_market/daily/2026/12/01.json.gz",
+      "event_count": 18,
+      "gzip_bytes": 945,
+      "recent": "sources/vancouver_farmers_market/recent/2026-12-01/140303Z.json.gz",
+      "sha256": "44a9bbf0a6727d28bf7abc20393bccabd90469e38bf7204092e54ae539e3c2c6",
+      "unchanged": false
+    }
+  ]
+}
