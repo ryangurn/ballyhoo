@@ -1,0 +1,17 @@
+{
+  "artifact": "events",
+  "month": "2026-12",
+  "snapshots": [
+    {
+      "bytes": 7960490,
+      "captured_at": "2026-12-01T01:50:59+00:00",
+      "content_sha256": "c2558559c057906d0b62fdfbf019f1ad9b9b212800e94de3eca107dfbb670d80",
+      "daily": "events/daily/2026/12/01.json.gz",
+      "event_count": 5217,
+      "gzip_bytes": 1845870,
+      "recent": "events/recent/2026-12-01/015059Z.json.gz",
+      "sha256": "c828b0a0bead252961be53dea485c00eed927c5911d01689ec54671bd52f154a",
+      "unchanged": false
+    }
+  ]
+}
