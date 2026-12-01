@@ -1,0 +1,17 @@
+{
+  "artifact": "sources/oregon_city_farmers_market",
+  "month": "2026-12",
+  "snapshots": [
+    {
+      "bytes": 13012,
+      "captured_at": "2026-12-01T03:27:53+00:00",
+      "content_sha256": "b2f94323cacbeaab7aa5faefa31bf057644a494c7a230fb091cc60b107c68541",
+      "daily": "sources/oregon_city_farmers_market/daily/2026/12/01.json.gz",
+      "event_count": 11,
+      "gzip_bytes": 807,
+      "recent": "sources/oregon_city_farmers_market/recent/2026-12-01/032753Z.json.gz",
+      "sha256": "ebbcfc05a89b7463d4b599430479aed593dd101c305a5e74998e66ae8c681566",
+      "unchanged": true
+    }
+  ]
+}
