@@ -797,7 +797,7 @@
       "kept": "ticketmaster:vvG1HZ_83jHzH6",
       "start_at": "2026-12-05T19:00:00-08:00",
       "title_dropped": "Portland Trail Blazers vs Memphis Grizzlies",
-      "title_kept": "Portland Trail Blazers vs Memphis Grizzlies",
+      "title_kept": "Portland Trail Blazers vs Memphis Grizzlies (NBA Cup Quarterfinals)",
       "venue": "Moda Center"
     },
     {
@@ -1279,22 +1279,6 @@
       "title_dropped": "Choir! Choir! Choir!",
       "title_kept": "Choir! Choir! Choir!",
       "venue": "Revolution Hall"
-    },
-    {
-      "dropped": "willamette_week:19469867@2026-12-06T21:00",
-      "kept": "ticketmaster:rZ7HnEZ1AfPsbd",
-      "start_at": "2026-12-06T21:00:00-08:00",
-      "title_dropped": "CHURCH OF HIVE",
-      "title_kept": "CHURCH OF HIVE",
-      "venue": "Star Theater"
-    },
-    {
-      "dropped": "willamette_week:16902271@2026-12-06T21:00",
-      "kept": "ticketmaster:rZ7HnEZ1AfPsbd",
-      "start_at": "2026-12-06T21:00:00-08:00",
-      "title_dropped": "Church of Hive / Goth-Industrial-Darkwave / DJs Skully : Filthy B",
-      "title_kept": "CHURCH OF HIVE",
-      "venue": "Star Theater"
     },
     {
       "dropped": "willamette_week:19185833@2026-12-07T16:30",
@@ -2485,7 +2469,7 @@
       "kept": "ticketmaster:rZ7HnEZ1AfF8f0",
       "start_at": "2026-12-13T19:30:00-08:00",
       "title_dropped": "Maria Mazzotta",
-      "title_kept": "MARIA MAZZOTTA",
+      "title_kept": "MARIA MAZZOTTA with Andrea Algieri",
       "venue": "Jack London Revue"
     },
     {
@@ -3057,6 +3041,14 @@
       "venue": "Winningstad Theatre"
     },
     {
+      "dropped": "willamette_week:18235589@2026-12-19T14:00",
+      "kept": "ticketmaster:Z7r9jZ1AAAZp_",
+      "start_at": "2026-12-19T14:00:00-08:00",
+      "title_dropped": "Home Alone in Concert",
+      "title_kept": "Oregon Symphony w/ Home Alone in Concert",
+      "venue": "Arlene Schnitzer Concert Hall"
+    },
+    {
       "dropped": "willamette_week:20169134@2026-12-19T14:00",
       "kept": "ticketmaster:Z7r9jZ1AAvb3F",
       "start_at": "2026-12-19T14:00:00-08:00",
@@ -3109,7 +3101,7 @@
       "kept": "ticketmaster:Z7r9jZ1A7J38-",
       "start_at": "2026-12-19T19:30:00-08:00",
       "title_dropped": "Home Alone in Concert",
-      "title_kept": "Oregon Symphony presents Home Alone in Concert",
+      "title_kept": "Oregon Symphony w/ Home Alone in Concert",
       "venue": "Arlene Schnitzer Concert Hall"
     },
     {
@@ -3317,7 +3309,7 @@
       "kept": "ticketmaster:Z7r9jZ1A7J38x",
       "start_at": "2026-12-20T14:00:00-08:00",
       "title_dropped": "Home Alone in Concert",
-      "title_kept": "Oregon Symphony presents Home Alone in Concert",
+      "title_kept": "Oregon Symphony w/ Home Alone in Concert",
       "venue": "Arlene Schnitzer Concert Hall"
     },
     {
@@ -3945,6 +3937,14 @@
       "venue": "Showdown Saloon"
     },
     {
+      "dropped": "willamette_week:16902271@2026-12-27T21:00",
+      "kept": "ticketmaster:rZ7HnEZ1AfPwaS",
+      "start_at": "2026-12-27T21:00:00-08:00",
+      "title_dropped": "Church of Hive / Goth-Industrial-Darkwave / DJs Skully : Filthy B",
+      "title_kept": "CHURCH OF HIVE",
+      "venue": "Star Theater"
+    },
+    {
       "dropped": "dopdx:17918393",
       "kept": "ticketmaster:rZ7HnEZ1AfFYP7",
       "start_at": "2026-12-27T22:00:00-08:00",
@@ -4209,6 +4209,14 @@
       "venue": "Dante's"
     },
     {
+      "dropped": "willamette_week:17586570@2026-12-28T21:00",
+      "kept": "ticketmaster:rZ7HnEZ1AKPwu0",
+      "start_at": "2026-12-28T21:00:00-08:00",
+      "title_dropped": "Karaoke From Hell at Dante's Caffe Italiano",
+      "title_kept": "KARAOKE FROM HELL",
+      "venue": "Dante's"
+    },
+    {
       "dropped": "willamette_week:19570968@2026-12-31T17:00",
       "kept": "ticketmaster:vvG1HZ_2m_56CB",
       "start_at": "2026-12-31T17:00:00-08:00",
@@ -4281,9 +4289,9 @@
       "venue": "Jack London Revue"
     }
   ],
-  "event_count": 5333,
-  "floor_check": "5333 events against a 5217-event baseline",
-  "generated_at": "2026-12-01T03:28:34+00:00",
+  "event_count": 5338,
+  "floor_check": "5338 events against a 5217-event baseline",
+  "generated_at": "2026-12-01T06:47:57+00:00",
   "problems": [],
   "sources": [
     "calagator",
