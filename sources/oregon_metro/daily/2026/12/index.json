@@ -1,0 +1,17 @@
+{
+  "artifact": "sources/oregon_metro",
+  "month": "2026-12",
+  "snapshots": [
+    {
+      "bytes": 14688,
+      "captured_at": "2026-12-01T02:42:19+00:00",
+      "content_sha256": "9dfe9c346cbf879b0a81a906e54f063b23f143505bd8155b02d864f2d5055cc5",
+      "daily": "sources/oregon_metro/daily/2026/12/01.json.gz",
+      "event_count": 22,
+      "gzip_bytes": 1122,
+      "recent": "sources/oregon_metro/recent/2026-12-01/024219Z.json.gz",
+      "sha256": "e700449d163911bfda51aad33b2e5d87fbed77be4e2af54343593144f46841b9",
+      "unchanged": false
+    }
+  ]
+}
