@@ -483,25 +483,6 @@
     },
     {
       "categories": [
-        "civic"
-      ],
-      "id": "oregon_metro:audit-committee-meeting-2026-11-30",
-      "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/audit-committee-meeting-2026-11-30",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "oregon_metro",
-        "name": "Oregon Metro",
-        "url": "https://www.oregonmetro.gov"
-      },
-      "start_at": "2026-11-30T13:00:00-08:00",
-      "title": "Audit Committee meeting"
-    },
-    {
-      "categories": [
         "film"
       ],
       "end_at": "2026-11-30T19:15:00-08:00",
@@ -13189,9 +13170,9 @@
       "categories": [
         "civic"
       ],
-      "id": "oregon_metro:oregon-zoo-bond-oversight-committee-2026-12-03",
+      "id": "oregon_metro:oregon-zoo-bond-oversight-subcommittee-meeting-2026-12-03",
       "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/oregon-zoo-bond-oversight-committee-2026-12-03",
+      "listing_url": "https://www.oregonmetro.gov/events/oregon-zoo-bond-oversight-subcommittee-meeting-2026-12-03",
       "price": {
         "currency": "USD",
         "is_free": false
@@ -13202,7 +13183,7 @@
         "url": "https://www.oregonmetro.gov"
       },
       "start_at": "2026-12-03T15:00:00-08:00",
-      "title": "Oregon Zoo Bond Oversight Committee"
+      "title": "Oregon Zoo Bond Oversight Subcommittee meeting"
     },
     {
       "categories": [
@@ -45125,31 +45106,6 @@
     },
     {
       "categories": [
-        "civic"
-      ],
-      "id": "oregon_metro:metro-council-work-session-2026-12-08",
-      "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/metro-council-work-session-2026-12-08",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "oregon_metro",
-        "name": "Oregon Metro",
-        "url": "https://www.oregonmetro.gov"
-      },
-      "start_at": "2026-12-08T10:00:00-08:00",
-      "title": "Metro Council work session",
-      "venue": {
-        "city": "Portland",
-        "latitude": 45.527,
-        "longitude": -122.66024,
-        "name": "Metro Regional Center"
-      }
-    },
-    {
-      "categories": [
         "arts"
       ],
       "end_at": "2026-12-08T17:00:00-08:00",
@@ -45439,6 +45395,31 @@
         "latitude": 45.30012,
         "longitude": -122.97316,
         "name": "Bauman Auditorium"
+      }
+    },
+    {
+      "categories": [
+        "civic"
+      ],
+      "id": "oregon_metro:metro-council-work-session-2026-12-08",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/metro-council-work-session-2026-12-08",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2026-12-08T11:00:00-08:00",
+      "title": "Metro Council work session",
+      "venue": {
+        "city": "Portland",
+        "latitude": 45.527,
+        "longitude": -122.66024,
+        "name": "Metro Regional Center"
       }
     },
     {
@@ -54387,9 +54368,9 @@
       "categories": [
         "civic"
       ],
-      "id": "oregon_metro:metro-council-meeting-2026-12-10",
+      "id": "oregon_metro:metro-council-meeting-and-work-session-2026-12-10",
       "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/metro-council-meeting-2026-12-10",
+      "listing_url": "https://www.oregonmetro.gov/events/metro-council-meeting-and-work-session-2026-12-10",
       "price": {
         "currency": "USD",
         "is_free": false
@@ -54400,7 +54381,7 @@
         "url": "https://www.oregonmetro.gov"
       },
       "start_at": "2026-12-10T10:00:00-08:00",
-      "title": "Metro Council meeting",
+      "title": "Metro Council meeting and work session",
       "venue": {
         "city": "Portland",
         "latitude": 45.527,
@@ -88844,6 +88825,25 @@
         "longitude": -122.679271,
         "name": "Pioneer Courthouse Square"
       }
+    },
+    {
+      "categories": [
+        "civic"
+      ],
+      "id": "oregon_metro:metro-policy-advisory-committee-meeting-2026-12-16",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/metro-policy-advisory-committee-meeting-2026-12-16",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2026-12-16T17:00:00-08:00",
+      "title": "Metro Policy Advisory Committee meeting"
     },
     {
       "categories": [
@@ -157170,5 +157170,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-01T02:23:32+00:00"
+  "generated_at": "2026-12-01T02:43:15+00:00"
 }
