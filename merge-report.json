@@ -1665,22 +1665,6 @@
       "venue": "Can Can's Paris Theatre"
     },
     {
-      "dropped": "dopdx:17678496",
-      "kept": "ticketmaster:Z7r9jZ1AAZJq9",
-      "start_at": "2026-12-11T19:00:00-08:00",
-      "title_dropped": "Dave Attell",
-      "title_kept": "Dave Attell",
-      "venue": "Helium Comedy Club - Portland"
-    },
-    {
-      "dropped": "willamette_week:19679534@2026-12-11T19:00",
-      "kept": "dopdx:17678496",
-      "start_at": "2026-12-11T19:00:00-08:00",
-      "title_dropped": "Special Event: Dave Attell",
-      "title_kept": "Dave Attell",
-      "venue": "Helium Comedy Club"
-    },
-    {
       "dropped": "dopdx:17899505",
       "kept": "ticketmaster:Z7r9jZ1AAe4GN",
       "start_at": "2026-12-11T19:00:00-08:00",
@@ -1695,6 +1679,22 @@
       "title_dropped": "Emo Night Tour (21 and Over with Valid Photo ID)",
       "title_kept": "The Emo Night Tour",
       "venue": "Hawthorne Theatre"
+    },
+    {
+      "dropped": "dopdx:17678496",
+      "kept": "ticketmaster:Z7r9jZ1AAZJq9",
+      "start_at": "2026-12-11T19:00:00-08:00",
+      "title_dropped": "Dave Attell",
+      "title_kept": "Dave Attell",
+      "venue": "Helium Comedy Club - Portland"
+    },
+    {
+      "dropped": "willamette_week:19679534@2026-12-11T19:00",
+      "kept": "dopdx:17678496",
+      "start_at": "2026-12-11T19:00:00-08:00",
+      "title_dropped": "Special Event: Dave Attell",
+      "title_kept": "Dave Attell",
+      "venue": "Helium Comedy Club"
     },
     {
       "dropped": "willamette_week:20322839@2026-12-11T19:00",
@@ -3985,14 +3985,6 @@
       "venue": "The Alberta Rose Theatre"
     },
     {
-      "dropped": "willamette_week:20054567@2026-12-29T19:00",
-      "kept": "dopdx:17874758",
-      "start_at": "2026-12-29T19:00:00-08:00",
-      "title_dropped": "Special Event: Janine Harouni",
-      "title_kept": "Janine Harouni",
-      "venue": "Helium Comedy Club"
-    },
-    {
       "dropped": "dopdx:17724966",
       "kept": "ticketmaster:vvG1HZ_83qvFHq",
       "start_at": "2026-12-29T19:00:00-08:00",
@@ -4007,6 +3999,14 @@
       "title_dropped": "Portland Trail Blazers vs. Brooklyn Nets",
       "title_kept": "Trail blazers vs. Brooklyn Nets",
       "venue": "Moda Center"
+    },
+    {
+      "dropped": "willamette_week:20054567@2026-12-29T19:00",
+      "kept": "dopdx:17874758",
+      "start_at": "2026-12-29T19:00:00-08:00",
+      "title_dropped": "Special Event: Janine Harouni",
+      "title_kept": "Janine Harouni",
+      "venue": "Helium Comedy Club"
     },
     {
       "dropped": "willamette_week:20367107@2026-12-29T19:30",
@@ -4289,9 +4289,9 @@
       "venue": "Jack London Revue"
     }
   ],
-  "event_count": 5492,
-  "floor_check": "5492 events against a 5219-event baseline",
-  "generated_at": "2026-12-01T21:39:36+00:00",
+  "event_count": 5531,
+  "floor_check": "5531 events against a 5219-event baseline",
+  "generated_at": "2026-12-01T22:06:16+00:00",
   "problems": [],
   "sources": [
     "calagator",
