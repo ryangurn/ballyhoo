@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T21:21:03+00:00",
+  "generated_at": "2026-12-01T21:39:36+00:00",
   "sources": [
     {
       "event_count": 27,
@@ -51,10 +51,10 @@
       "url": "sources/oregon_city_farmers_market.json"
     },
     {
-      "event_count": 22,
-      "last_run_at": "2026-12-01T02:42:19+00:00",
+      "event_count": 182,
+      "last_run_at": "2026-12-01T21:37:25+00:00",
       "source_id": "oregon_metro",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/oregon_metro.json"
     },
     {
