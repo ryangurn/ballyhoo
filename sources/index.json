@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-01T07:20:14+00:00",
+  "generated_at": "2026-12-01T10:44:46+00:00",
   "sources": [
     {
-      "event_count": 28,
-      "last_run_at": "2026-11-30T21:16:00+00:00",
+      "event_count": 27,
+      "last_run_at": "2026-12-01T10:44:02+00:00",
       "source_id": "calagator",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/calagator.json"
     },
     {
       "event_count": 1203,
       "last_run_at": "2026-12-01T03:01:55+00:00",
       "source_id": "dopdx",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/dopdx.json"
     },
     {
       "event_count": 4,
       "last_run_at": "2026-12-01T01:51:12+00:00",
       "source_id": "hillsboro_farmers_markets",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/hillsboro_farmers_markets.json"
     },
     {
       "event_count": 9,
       "last_run_at": "2026-12-01T02:51:56+00:00",
       "source_id": "hollywood_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/hollywood_farmers_market.json"
     },
     {
       "event_count": 18,
       "last_run_at": "2026-12-01T02:47:50+00:00",
       "source_id": "neighborhood_markets",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/neighborhood_markets.json"
     },
     {
@@ -47,21 +47,21 @@
       "event_count": 11,
       "last_run_at": "2026-12-01T03:27:53+00:00",
       "source_id": "oregon_city_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/oregon_city_farmers_market.json"
     },
     {
       "event_count": 22,
       "last_run_at": "2026-12-01T02:42:19+00:00",
       "source_id": "oregon_metro",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/oregon_metro.json"
     },
     {
       "event_count": 16,
       "last_run_at": "2026-12-01T01:50:14+00:00",
       "source_id": "portland_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/portland_farmers_market.json"
     },
     {
@@ -89,7 +89,7 @@
       "event_count": 3623,
       "last_run_at": "2026-12-01T02:22:25+00:00",
       "source_id": "willamette_week",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/willamette_week.json"
     }
   ]
