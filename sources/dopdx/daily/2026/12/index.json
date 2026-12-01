@@ -1,0 +1,17 @@
+{
+  "artifact": "sources/dopdx",
+  "month": "2026-12",
+  "snapshots": [
+    {
+      "bytes": 1905808,
+      "captured_at": "2026-12-01T03:01:55+00:00",
+      "content_sha256": "47e329360f7467d9e2dc2be2e3f6de279386ba574d8ddca2903786c301bddffd",
+      "daily": "sources/dopdx/daily/2026/12/01.json.gz",
+      "event_count": 1203,
+      "gzip_bytes": 484387,
+      "recent": "sources/dopdx/recent/2026-12-01/030155Z.json.gz",
+      "sha256": "ecd31a028f70027fc46cac337c049c75692e17f38d16432915f1171ca8972865",
+      "unchanged": false
+    }
+  ]
+}
