@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:10:35+00:00",
+  "generated_at": "2026-12-02T18:17:39+00:00",
   "sources": [
     {
       "event_count": 26,
@@ -9,10 +9,10 @@
       "url": "sources/calagator.json"
     },
     {
-      "event_count": 1242,
-      "last_run_at": "2026-12-01T21:53:46+00:00",
+      "event_count": 1254,
+      "last_run_at": "2026-12-02T17:47:49+00:00",
       "source_id": "dopdx",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/dopdx.json"
     },
     {
@@ -51,10 +51,10 @@
       "url": "sources/oregon_city_farmers_market.json"
     },
     {
-      "event_count": 182,
-      "last_run_at": "2026-12-01T21:37:25+00:00",
+      "event_count": 181,
+      "last_run_at": "2026-12-02T17:37:52+00:00",
       "source_id": "oregon_metro",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/oregon_metro.json"
     },
     {
