@@ -1,14 +1,6 @@
 {
   "duplicates_merged": [
     {
-      "dropped": "willamette_week:20077828@2026-12-01T18:00",
-      "kept": "dopdx:17811388",
-      "start_at": "2026-12-01T18:00:00-08:00",
-      "title_dropped": "dadweed",
-      "title_kept": "Dadweed (Bluegrass) - TUESDAY HH",
-      "venue": "Laurelthirst Public House"
-    },
-    {
       "dropped": "willamette_week:20523200@2026-12-03T18:00",
       "kept": "dopdx:18125577",
       "start_at": "2026-12-03T18:00:00-08:00",
@@ -73,6 +65,22 @@
       "venue": "Portland Center Stage"
     },
     {
+      "dropped": "dopdx:17831370",
+      "kept": "ticketmaster:Z7r9jZ1AAvE0Z",
+      "start_at": "2026-12-08T18:30:00-08:00",
+      "title_dropped": "Taylor Tomlinson",
+      "title_kept": "Taylor Tomlinson",
+      "venue": "Helium Comedy Club - Portland"
+    },
+    {
+      "dropped": "willamette_week:19867868@2026-12-08T18:30",
+      "kept": "dopdx:17831370",
+      "start_at": "2026-12-08T18:30:00-08:00",
+      "title_dropped": "Special Event: Taylor Tomlinson",
+      "title_kept": "Taylor Tomlinson",
+      "venue": "Helium Comedy Club"
+    },
+    {
       "dropped": "willamette_week:19867868@2026-12-09T18:30",
       "kept": "dopdx:17831371",
       "start_at": "2026-12-09T18:30:00-08:00",
@@ -135,6 +143,14 @@
       "title_dropped": "Little Shop of Horrors",
       "title_kept": "Little Shop of Horrors",
       "venue": "Portland Center Stage"
+    },
+    {
+      "dropped": "willamette_week:20077828@2026-12-01T18:00",
+      "kept": "dopdx:17811388",
+      "start_at": "2026-12-01T18:00:00-08:00",
+      "title_dropped": "dadweed",
+      "title_kept": "Dadweed (Bluegrass) - TUESDAY HH",
+      "venue": "Laurelthirst Public House"
     },
     {
       "dropped": "willamette_week:20170022@2026-12-01T19:30",
@@ -1311,22 +1327,6 @@
       "title_dropped": "Karaoke From Hell at Dante's Caffe Italiano",
       "title_kept": "KARAOKE FROM HELL",
       "venue": "Dante's"
-    },
-    {
-      "dropped": "dopdx:17831370",
-      "kept": "ticketmaster:Z7r9jZ1AAvE0Z",
-      "start_at": "2026-12-08T18:30:00-08:00",
-      "title_dropped": "Taylor Tomlinson",
-      "title_kept": "Taylor Tomlinson",
-      "venue": "Helium Comedy Club - Portland"
-    },
-    {
-      "dropped": "willamette_week:19867868@2026-12-08T18:30",
-      "kept": "dopdx:17831370",
-      "start_at": "2026-12-08T18:30:00-08:00",
-      "title_dropped": "Special Event: Taylor Tomlinson",
-      "title_kept": "Taylor Tomlinson",
-      "venue": "Helium Comedy Club"
     },
     {
       "dropped": "dopdx:17255428",
@@ -4257,9 +4257,9 @@
       "venue": "Jack London Revue"
     }
   ],
-  "event_count": 5535,
-  "floor_check": "5535 events against a 5332-event baseline",
-  "generated_at": "2026-12-02T05:02:25+00:00",
+  "event_count": 5534,
+  "floor_check": "5534 events against a 5333-event baseline",
+  "generated_at": "2026-12-02T08:51:32+00:00",
   "problems": [],
   "sources": [
     "calagator",
