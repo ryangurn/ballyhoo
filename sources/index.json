@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:17:39+00:00",
+  "generated_at": "2026-12-02T22:03:05+00:00",
   "sources": [
     {
       "event_count": 26,
@@ -66,9 +66,9 @@
     },
     {
       "event_count": 0,
-      "last_run_at": "2026-12-02T00:21:12+00:00",
+      "last_run_at": "2026-12-02T22:02:20+00:00",
       "source_id": "portland_parks",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/portland_parks.json"
     },
     {
@@ -82,7 +82,7 @@
       "event_count": 18,
       "last_run_at": "2026-12-02T14:52:08+00:00",
       "source_id": "vancouver_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/vancouver_farmers_market.json"
     },
     {
