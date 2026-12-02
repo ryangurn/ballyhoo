@@ -4610,35 +4610,97 @@
       "categories": [
         "music"
       ],
-      "id": "ticketmaster:rZ7HnEZ1Af8P-0",
-      "image_url": "https://s1.ticketm.net/dam/c/677/c58dd0af-cda8-49b2-bdaf-068540c3a677_106541_RETINA_LANDSCAPE_16_9.jpg",
+      "id": "willamette_week:20095173@2026-12-01T19:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/j7WQNa4Yik6NV_G5cwqI3Q.large.png",
       "is_all_day": false,
-      "listing_url": "https://www.ticketweb.com/event/two-step-tuesday-with-countryside-showdown-saloon-tickets/14425864",
+      "listing_url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Ftwo-step-tuesday-with-countryside-showdown-saloon-tickets%252F14425864%26utm_medium%3daffiliate",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-01T19:30:00-08:00",
+      "summary": "7pm Doors 7:30pm Dance Lessons 8:30pm Band",
+      "ticket_url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Ftwo-step-tuesday-with-countryside-showdown-saloon-tickets%252F14425864%26utm_medium%3daffiliate",
+      "title": "Two-Step Tuesday with Countryside Ride and Dance Lessons with Robbie",
+      "venue": {
+        "address": "1195 SE Powell Blvd",
+        "city": "Portland",
+        "latitude": 45.501092,
+        "longitude": -122.652817,
+        "name": "Showdown Saloon"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "id": "dopdx:17404470",
+      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/32343956/f7f75d4c-377b-47e4-9af0-a85b67e0153e.jpg",
+      "is_all_day": false,
+      "listing_url": "https://dopdx.com/events/2026/12/1/a-john-waters-christmas-tickets",
       "merged_sources": [
-        "ticketmaster",
+        "dopdx",
+        "willamette_week"
+      ],
+      "organizer": "True West and T Present",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "dopdx",
+        "name": "DoPDX",
+        "url": "https://dopdx.com"
+      },
+      "start_at": "2026-12-01T20:00:00-08:00",
+      "summary": "Please note, when selecting the Print at Home or Mobile Delivery method, you will not have access to view your tickets until 14 days prior to the performance. Group Therapy VIP Ticket - includes a small group post show Q&amp;A with John, an autographed show poster, and the ability to take a selfie from distance with John on stage. People who don’t like Christmas make John Waters sick but sick people like his comedy and movies, sooo here we go again! The John Waters Christmas show is coming to your city and even though some of the local reindeer are horrified, the outsider elves are laughing out of their rotten little asses. You will too, bad little boys and girls and thems, because Waters has A John Waters Christmas 2026 his own Christmas List and you’re on top of his delinquent delights. Slide up the chimney to this fast-moving, all-new radically religious X-mas revival. Father Fistmas Waters will top Santa, bottom for Krampus, and ask you to hop on this non-binary bobsled towards a batshit Bethlehem where even peace needs a little grease. It’s A John Waters Christmas and the entire world is yelling back, “HAPPY HOLE-ADAY TO ALL!” This Event is All Ages and Reserved Seating. ALL SALES ARE FINAL. PLEASE, DOUBLE CHECK YOUR ORDER BEFORE PURCHASING. NO REFUNDS.",
+      "ticket_url": "https://www.bandsintown.com/t/1039150640?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "title": "A John Waters Christmas",
+      "venue": {
+        "address": "3017 SE Milwaukie Ave.",
+        "city": "Portland",
+        "latitude": 45.5008089,
+        "longitude": -122.654546,
+        "name": "Aladdin Theater"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "id": "dopdx:17966357",
+      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35007243/567ce91d-2022-450b-b42e-9df2b8e31fbd.jpg",
+      "is_all_day": false,
+      "listing_url": "https://dopdx.com/events/2026/12/1/silent-civilian-ft-jonny-santos-of-spineshank-rebirth-of-the-temple-20th-anniversary-tickets",
+      "merged_sources": [
+        "dopdx",
         "willamette_week"
       ],
       "price": {
         "currency": "USD",
         "is_free": false,
-        "max": 13.86,
-        "min": 13.86
+        "max": 27.27,
+        "min": 27.27
       },
       "source": {
-        "id": "ticketmaster",
-        "name": "Ticketmaster",
-        "url": "https://www.ticketmaster.com"
+        "id": "dopdx",
+        "name": "DoPDX",
+        "url": "https://dopdx.com"
       },
-      "start_at": "2026-12-01T19:30:00-08:00",
-      "summary": "7pm Doors 7:30pm Dance Lessons 8:30pm Band",
-      "ticket_url": "https://www.ticketweb.com/event/two-step-tuesday-with-countryside-showdown-saloon-tickets/14425864",
-      "title": "Two-Step Tuesday with Countryside Ride and Dance Lessons with Robbie",
+      "start_at": "2026-12-01T20:00:00-08:00",
+      "ticket_url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fsilent-civilian-ft-jonny-santos-dantes-tickets%252F14386874%26utm_medium%3daffiliate",
+      "title": "Silent Civilian (Ft Jonny Santos of Spineshank) Rebirth of The Temple 20th Anniversary",
       "venue": {
-        "address": "1195 SE Powell Blvd",
+        "address": "350 West Burnside",
         "city": "Portland",
-        "latitude": 45.50122605,
-        "longitude": -122.65284748,
-        "name": "Showdown Saloon"
+        "latitude": 45.5229642,
+        "longitude": -122.6737152,
+        "name": "Dante's"
       }
     },
     {
@@ -4705,105 +4767,31 @@
     },
     {
       "categories": [
-        "music"
-      ],
-      "id": "ticketmaster:rZ7HnEZ1AfCk-V",
-      "image_url": "https://s1.ticketm.net/dam/c/e7c/86478562-7218-4e8f-b9d4-8080fe168e7c_105581_RETINA_LANDSCAPE_16_9.jpg",
-      "is_all_day": false,
-      "listing_url": "https://www.ticketweb.com/event/silent-civilian-ft-jonny-santos-dantes-tickets/14386874",
-      "merged_sources": [
-        "dopdx",
-        "ticketmaster"
-      ],
-      "price": {
-        "currency": "USD",
-        "is_free": false,
-        "max": 27.27,
-        "min": 27.27
-      },
-      "source": {
-        "id": "ticketmaster",
-        "name": "Ticketmaster",
-        "url": "https://www.ticketmaster.com"
-      },
-      "start_at": "2026-12-01T20:00:00-08:00",
-      "summary": "This event is 21 and over. Any ticket holder unable to present valid identification indicating that they are at least 21 years of age will not be admitted to this event, and will not be eligible for a refund.",
-      "ticket_url": "https://www.ticketweb.com/event/silent-civilian-ft-jonny-santos-dantes-tickets/14386874",
-      "title": "SILENT CIVILIAN (ft Jonny Santos of Spineshank) Rebirth Of The Temple 20th Anniversary with Paradigm Shyft & Dear Assassin",
-      "venue": {
-        "address": "350 West Burnside Street",
-        "city": "Portland",
-        "latitude": 45.523,
-        "longitude": -122.67443,
-        "name": "Dante's"
-      }
-    },
-    {
-      "categories": [
         "sports"
       ],
-      "id": "ticketmaster:vvG1HZ_83jybDN",
-      "image_url": "https://s1.ticketm.net/dam/e/5b7/c69e8836-ffaf-4d42-b410-63e2fe3305b7_RETINA_LANDSCAPE_16_9.jpg",
+      "id": "willamette_week:19679613@2026-12-01T20:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/Cd2uN0cGAEuPPnzEQ93CBA.large.png",
       "is_all_day": false,
-      "listing_url": "https://www.ticketmaster.com/portland-trail-blazers-vs-minnesota-timberwolves-portland-oregon-12-01-2026/event/0F0065049CE58EE3",
-      "merged_sources": [
-        "ticketmaster",
-        "willamette_week"
-      ],
-      "organizer": "NBA REGULAR SEASON",
+      "listing_url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketmaster.com%252Fportland-trail-blazers-vs-minnesota-timberwolves-portland-oregon-12-01-2026%252Fevent%252F0F0065049CE58EE3%253Futm_content%253Dhotevent%26utm_medium%3daffiliate",
       "price": {
         "currency": "USD",
         "is_free": false
       },
       "source": {
-        "id": "ticketmaster",
-        "name": "Ticketmaster",
-        "url": "https://www.ticketmaster.com"
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
       },
       "start_at": "2026-12-01T20:00:00-08:00",
       "summary": "To ensure an expedited entry experience on the Rose Quarter campus we would suggest travelling without a bag whenever possible. Guests are permitted bags up to 10× 6× 2 in size and will require a secondary screening for further inspection in a designated bag line. Please anticipate additional wait times if bringing a bag. Medical and childcare exceptions are permitted and will be screened via x-ray at designated locations, but cannot exceed 14x14 x 6. Bag check will be available for a fee; however, checking prohibited items will be denied.",
-      "ticket_url": "https://www.ticketmaster.com/portland-trail-blazers-vs-minnesota-timberwolves-portland-oregon-12-01-2026/event/0F0065049CE58EE3",
+      "ticket_url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketmaster.com%252Fportland-trail-blazers-vs-minnesota-timberwolves-portland-oregon-12-01-2026%252Fevent%252F0F0065049CE58EE3%253Futm_content%253Dhotevent%26utm_medium%3daffiliate",
       "title": "Portland Trail Blazers vs. Minnesota Timberwolves",
       "venue": {
-        "address": "One Center Court, Suite 100",
+        "address": "1 N Center Court St",
         "city": "Portland",
-        "latitude": 45.53118896,
-        "longitude": -122.66645813,
+        "latitude": 45.5312576294,
+        "longitude": -122.6684036255,
         "name": "Moda Center"
-      }
-    },
-    {
-      "categories": [
-        "arts"
-      ],
-      "id": "ticketmaster:Z7r9jZ1AA7U16",
-      "image_url": "https://s1.ticketm.net/dam/a/c6a/605ad60e-ac67-4366-8424-b9cb6fe24c6a_1096281_RETINA_LANDSCAPE_16_9.jpg",
-      "is_all_day": false,
-      "listing_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7U16",
-      "merged_sources": [
-        "dopdx",
-        "ticketmaster"
-      ],
-      "organizer": "True West and T Present",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "ticketmaster",
-        "name": "Ticketmaster",
-        "url": "https://www.ticketmaster.com"
-      },
-      "start_at": "2026-12-01T20:00:00-08:00",
-      "summary": "Please note, when selecting the Print at Home or Mobile Delivery method, you will not have access to view your tickets until 14 days prior to the performance. Group Therapy VIP Ticket - includes a small group post show Q&amp;A with John, an autographed show poster, and the ability to take a selfie from distance with John on stage. People who don’t like Christmas make John Waters sick but sick people like his comedy and movies, sooo here we go again! The John Waters Christmas show is coming to your city and even though some of the local reindeer are horrified, the outsider elves are laughing out of their rotten little asses. You will too, bad little boys and girls and thems, because Waters has A John Waters Christmas 2026 his own Christmas List and you’re on top of his delinquent delights. Slide up the chimney to this fast-moving, all-new radically religious X-mas revival. Father Fistmas Waters will top Santa, bottom for Krampus, and ask you to hop on this non-binary bobsled towards a batshit Bethlehem where even peace needs a little grease. It’s A John Waters Christmas and the entire world is yelling back, “HAPPY HOLE-ADAY TO ALL!” This Event is All Ages and Reserved Seating. ALL SALES ARE FINAL. PLEASE, DOUBLE CHECK YOUR ORDER BEFORE PURCHASING. NO REFUNDS.",
-      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7U16",
-      "title": "A John Waters Christmas",
-      "venue": {
-        "address": "3017 SE Milwaukie Ave",
-        "city": "Portland",
-        "latitude": 45.4818,
-        "longitude": -122.640198,
-        "name": "Aladdin Theater"
       }
     },
     {
@@ -142508,6 +142496,37 @@
       "categories": [
         "music"
       ],
+      "id": "ticketmaster:rZ7HnEZ1Af8J37",
+      "image_url": "https://s1.ticketm.net/dam/c/677/c58dd0af-cda8-49b2-bdaf-068540c3a677_106541_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketweb.com/event/whiskey-wednesday-with-intermediate-two-showdown-saloon-tickets/14426484",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 20.01,
+        "min": 20.01
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-01-13T20:30:00-08:00",
+      "summary": "This class is designed for dancers who are already comfortable with two-step fundamentals, and want to build their range. Beginning fundamentals will not be reviewed. Lessons 7-8:30 Band 8:30",
+      "ticket_url": "https://www.ticketweb.com/event/whiskey-wednesday-with-intermediate-two-showdown-saloon-tickets/14426484",
+      "title": "Whiskey Wednesday with Intermediate Two-Step Lessons and J. Killen",
+      "venue": {
+        "address": "1195 SE Powell Blvd",
+        "city": "Portland",
+        "latitude": 45.50122605,
+        "longitude": -122.65284748,
+        "name": "Showdown Saloon"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
       "id": "ticketmaster:rZ7HnEZ1Afoe8f",
       "image_url": "https://s1.ticketm.net/dam/c/677/c58dd0af-cda8-49b2-bdaf-068540c3a677_106541_RETINA_LANDSCAPE_16_9.jpg",
       "is_all_day": false,
@@ -154377,6 +154396,37 @@
       "categories": [
         "music"
       ],
+      "id": "ticketmaster:rZ7HnEZ1A4v0uN",
+      "image_url": "https://s1.ticketm.net/dam/c/797/5e693c26-2881-4776-8f0c-3aa94bfa3797_106511_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketweb.com/event/jeffrey-lewis-the-voltage-jack-london-revue-tickets/15064363",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 26.24,
+        "min": 26.24
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-03-30T20:00:00-07:00",
+      "summary": "Jeffrey Lewis & The Voltage with Special Guest TBA Doors: 7:00pm Show: 8:00pm 21+ JEFFREY LEWIS & THE VOLTAGE (Blang Records UK/Don Giovanni Records USA) Indie 4-piece band from NYC, lyrical genius urban garage rock/folk with multi-media illustrated/cartoon songs mixed in, worldwide fanbase (300 draw in NYC, 600 draw in London, 200 draw in LA, Paris, Seattle, Vancouver, Portland). RIYL: Daniel Johnston, Yo La Tengo, Velvets/Lou, Modern Lovers, Kimya Dawson. , \"rdquo\" -> Weird? Notes on Seating: Open seating, may be limited or standing room only. First come, first seated. Open dance floor may obscure sightlines.",
+      "ticket_url": "https://www.ticketweb.com/event/jeffrey-lewis-the-voltage-jack-london-revue-tickets/15064363",
+      "title": "Jeffrey Lewis & The Voltage",
+      "venue": {
+        "address": "529 SW 4th Ave.",
+        "city": "Portland",
+        "latitude": 45.519452,
+        "longitude": -122.676291,
+        "name": "Jack London Revue"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
       "id": "ticketmaster:rZ7HnEZ1AfG-aV",
       "image_url": "https://s1.ticketm.net/dam/c/797/5e693c26-2881-4776-8f0c-3aa94bfa3797_106511_RETINA_LANDSCAPE_16_9.jpg",
       "is_all_day": false,
@@ -154606,6 +154656,37 @@
         "latitude": 45.5303,
         "longitude": -122.684799,
         "name": "McMenamins Crystal Ballroom"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "id": "ticketmaster:rZ7HnEZ1A4vs4d",
+      "image_url": "https://s1.ticketm.net/dam/c/779/d4bc7e11-1b50-4aa4-a2be-0a21569f5779_106531_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketweb.com/event/surfing-for-daisy-showdown-saloon-tickets/15071543",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 25.16,
+        "min": 25.16
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-04-01T20:00:00-07:00",
+      "summary": "This event is 21 and over. Any ticket holder unable to present valid identification indicating that they are at least 21 years of age will not be admitted to this event, and will not be eligible for a refund.",
+      "ticket_url": "https://www.ticketweb.com/event/surfing-for-daisy-showdown-saloon-tickets/15071543",
+      "title": "Surfing for Daisy",
+      "venue": {
+        "address": "1195 SE Powell Blvd",
+        "city": "Portland",
+        "latitude": 45.50122605,
+        "longitude": -122.65284748,
+        "name": "Showdown Saloon"
       }
     },
     {
@@ -155063,6 +155144,35 @@
       "categories": [
         "music"
       ],
+      "id": "ticketmaster:vvG1HZ_9BpBS9r",
+      "image_url": "https://s1.ticketm.net/dam/a/094/f435809a-7f83-43f3-89e1-30bf63f34094_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.etix.com/ticket/p/33353633/the-starting-line-portland-mcmenamins-crystal-ballroom",
+      "organizer": "LIVE NATION MUSIC",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-04-06T19:30:00-07:00",
+      "ticket_url": "https://www.etix.com/ticket/p/33353633/the-starting-line-portland-mcmenamins-crystal-ballroom",
+      "title": "The Starting Line",
+      "venue": {
+        "address": "1332 West Burnside",
+        "city": "Portland",
+        "latitude": 45.5228996,
+        "longitude": -122.6847805,
+        "name": "McMenamins Crystal Ballroom"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
       "id": "ticketmaster:vvG1HZ_pCKgfMh",
       "image_url": "https://s1.ticketm.net/dam/a/43b/9c4bfba5-c2f3-44a1-a3d5-f9f35ccb143b_RETINA_LANDSCAPE_16_9.jpg",
       "is_all_day": false,
@@ -155282,6 +155392,37 @@
         "latitude": 45.5201,
         "longitude": -122.6884,
         "name": "Brunish Theatre"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "id": "ticketmaster:rZ7HnEZ1Af8Jq0",
+      "image_url": "https://s1.ticketm.net/dam/c/779/d4bc7e11-1b50-4aa4-a2be-0a21569f5779_106531_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketweb.com/event/anna-ash-with-sam-plecker-showdown-saloon-tickets/14426764",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 25.16,
+        "min": 25.16
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-04-09T20:00:00-07:00",
+      "summary": "This event is 21 and over. Any ticket holder unable to present valid identification indicating that they are at least 21 years of age will not be admitted to this event, and will not be eligible for a refund.",
+      "ticket_url": "https://www.ticketweb.com/event/anna-ash-with-sam-plecker-showdown-saloon-tickets/14426764",
+      "title": "Anna Ash with Sam Plecker",
+      "venue": {
+        "address": "1195 SE Powell Blvd",
+        "city": "Portland",
+        "latitude": 45.50122605,
+        "longitude": -122.65284748,
+        "name": "Showdown Saloon"
       }
     },
     {
@@ -157738,7 +157879,7 @@
         "music"
       ],
       "id": "ticketmaster:Z7r9jZ1AAvJ8F",
-      "image_url": "https://s1.ticketm.net/dam/c/060/c5c08e7a-9912-456c-a060-2758be94e060_105881_RETINA_LANDSCAPE_16_9.jpg",
+      "image_url": "https://s1.ticketm.net/dam/a/fa2/ef3030dd-dadf-43bb-a2f7-cb92d0c18fa2_RETINA_LANDSCAPE_16_9.jpg",
       "is_all_day": false,
       "listing_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvJ8F",
       "price": {
@@ -157837,6 +157978,37 @@
         "latitude": 45.616501,
         "longitude": -122.954498,
         "name": "Hillsboro Ballpark"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "id": "ticketmaster:rZ7HnEZ1A4vSAd",
+      "image_url": "https://s1.ticketm.net/dam/c/e7c/86478562-7218-4e8f-b9d4-8080fe168e7c_105581_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketweb.com/event/seven-spires-with-aether-realm-dantes-tickets/15073143",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 32.42,
+        "min": 32.42
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-05-12T19:20:00-07:00",
+      "summary": "SEVEN SPIRES - The Pale Bones and Bloodshed Tour 2027",
+      "ticket_url": "https://www.ticketweb.com/event/seven-spires-with-aether-realm-dantes-tickets/15073143",
+      "title": "SEVEN SPIRES with Aether Realm & Lords of the Trident",
+      "venue": {
+        "address": "350 West Burnside Street",
+        "city": "Portland",
+        "latitude": 45.523,
+        "longitude": -122.67443,
+        "name": "Dante's"
       }
     },
     {
@@ -163267,5 +163439,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-02T03:52:34+00:00"
+  "generated_at": "2026-12-02T04:22:07+00:00"
 }
