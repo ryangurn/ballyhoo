@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:03:05+00:00",
+  "generated_at": "2026-12-03T04:55:23+00:00",
   "sources": [
     {
       "event_count": 26,
@@ -12,7 +12,7 @@
       "event_count": 1254,
       "last_run_at": "2026-12-02T17:47:49+00:00",
       "source_id": "dopdx",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/dopdx.json"
     },
     {
@@ -54,7 +54,7 @@
       "event_count": 181,
       "last_run_at": "2026-12-02T17:37:52+00:00",
       "source_id": "oregon_metro",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/oregon_metro.json"
     },
     {
@@ -68,14 +68,14 @@
       "event_count": 0,
       "last_run_at": "2026-12-02T22:02:20+00:00",
       "source_id": "portland_parks",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/portland_parks.json"
     },
     {
-      "event_count": 839,
-      "last_run_at": "2026-12-02T04:21:18+00:00",
+      "event_count": 846,
+      "last_run_at": "2026-12-03T04:54:03+00:00",
       "source_id": "ticketmaster",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/ticketmaster.json"
     },
     {
@@ -89,7 +89,7 @@
       "event_count": 3580,
       "last_run_at": "2026-12-02T16:52:44+00:00",
       "source_id": "willamette_week",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/willamette_week.json"
     }
   ]

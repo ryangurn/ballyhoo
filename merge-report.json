@@ -153,14 +153,6 @@
       "venue": "Holocene"
     },
     {
-      "dropped": "dopdx:17262347",
-      "kept": "ticketmaster:Z7r9jZ1A7J38N",
-      "start_at": "2026-12-02T19:30:00-08:00",
-      "title_dropped": "John Craigie with the Oregon Symphony",
-      "title_kept": "John Craigie with the Oregon Symphony",
-      "venue": "Arlene Schnitzer Concert Hall"
-    },
-    {
       "dropped": "willamette_week:18195664@2026-12-02T19:30",
       "kept": "dopdx:17262347",
       "start_at": "2026-12-02T19:30:00-08:00",
@@ -177,28 +169,12 @@
       "venue": "Newmark Theatre"
     },
     {
-      "dropped": "willamette_week:20169134@2026-12-02T19:30",
-      "kept": "ticketmaster:Z7r9jZ1AAvb3v",
-      "start_at": "2026-12-02T19:30:00-08:00",
-      "title_dropped": "Little Shop of Horrors",
-      "title_kept": "Little Shop of Horrors",
-      "venue": "Portland Center Stage"
-    },
-    {
       "dropped": "willamette_week:20043690@2026-12-02T20:00",
       "kept": "dopdx:17894069",
       "start_at": "2026-12-02T20:00:00-08:00",
       "title_dropped": "STEVE OLIVER",
       "title_kept": "Steve Oliver",
       "venue": "Jack London Revue"
-    },
-    {
-      "dropped": "willamette_week:17181175@2026-12-02T20:00",
-      "kept": "ticketmaster:rZ7HnEZ1AfGYef",
-      "start_at": "2026-12-02T20:00:00-08:00",
-      "title_dropped": "Madam Cooper's Country Cabaret",
-      "title_kept": "Madam Cooper's Country Cabaret",
-      "venue": "Showdown Saloon"
     },
     {
       "dropped": "willamette_week:19679532@2026-12-03T20:00",
@@ -4361,9 +4337,9 @@
       "venue": "Revolution Hall - Portland"
     }
   ],
-  "event_count": 5486,
-  "floor_check": "5486 events against a 5412-event baseline",
-  "generated_at": "2026-12-02T22:03:05+00:00",
+  "event_count": 5496,
+  "floor_check": "5496 events against a 5486-event baseline",
+  "generated_at": "2026-12-03T04:55:23+00:00",
   "problems": [],
   "sources": [
     "calagator",

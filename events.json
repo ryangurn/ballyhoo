@@ -4723,6 +4723,41 @@
       "categories": [
         "arts"
       ],
+      "id": "dopdx:17262347",
+      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/31677177/0207d5fc-cc3c-43a9-88bd-38723a984289.png",
+      "is_all_day": false,
+      "listing_url": "https://dopdx.com/events/2026/12/2/john-craigie-with-the-oregon-symphony-tickets",
+      "merged_sources": [
+        "dopdx",
+        "willamette_week"
+      ],
+      "organizer": "Presented by Oregon Symphony",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 29.0,
+        "min": 29.0
+      },
+      "source": {
+        "id": "dopdx",
+        "name": "DoPDX",
+        "url": "https://dopdx.com"
+      },
+      "start_at": "2026-12-02T19:30:00-08:00",
+      "summary": "John Craigie, Singer-Songwriter Oregon Symphony Folk troubadour John Craigie joins The Oregon Symphony at the Arlene Schnitzer Concert Hall for a debut orchestral performance! With music from across his catalogue, including songs from his 2026 album I Swam Here, this show is teeming with the sincerity and lyricism that have made Craigie’s music resonate with audiences across the country. Gather your people and immerse yourself in Americana with an orchestral kick.",
+      "title": "John Craigie with the Oregon Symphony",
+      "venue": {
+        "address": "1037 Southwest Broadway",
+        "city": "Portland",
+        "latitude": 45.5172295,
+        "longitude": -122.6814325,
+        "name": "Arlene Schnitzer Concert Hall"
+      }
+    },
+    {
+      "categories": [
+        "arts"
+      ],
       "id": "dopdx:17977778",
       "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35059182/1c47758b-a97c-47c2-af60-962329c47c33.png",
       "is_all_day": false,
@@ -4905,76 +4940,6 @@
       "categories": [
         "music"
       ],
-      "id": "ticketmaster:Z7r9jZ1A7J38N",
-      "image_url": "https://s1.ticketm.net/dam/c/f7b/ef64d601-8740-43cd-86ea-ed9b392e4f7b_105961_RETINA_LANDSCAPE_16_9.jpg",
-      "is_all_day": false,
-      "listing_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J38N",
-      "merged_sources": [
-        "dopdx",
-        "ticketmaster"
-      ],
-      "organizer": "Presented by Oregon Symphony",
-      "price": {
-        "currency": "USD",
-        "is_free": false,
-        "max": 29.0,
-        "min": 29.0
-      },
-      "source": {
-        "id": "ticketmaster",
-        "name": "Ticketmaster",
-        "url": "https://www.ticketmaster.com"
-      },
-      "start_at": "2026-12-02T19:30:00-08:00",
-      "summary": "John Craigie, Singer-Songwriter Oregon Symphony Folk troubadour John Craigie joins The Oregon Symphony at the Arlene Schnitzer Concert Hall for a debut orchestral performance! With music from across his catalogue, including songs from his 2026 album I Swam Here, this show is teeming with the sincerity and lyricism that have made Craigie’s music resonate with audiences across the country. Gather your people and immerse yourself in Americana with an orchestral kick.",
-      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J38N",
-      "title": "John Craigie with the Oregon Symphony",
-      "venue": {
-        "address": "1037 SW Broadway Dr",
-        "city": "Portland",
-        "latitude": 45.5201,
-        "longitude": -122.6884,
-        "name": "Arlene Schnitzer Concert Hall"
-      }
-    },
-    {
-      "categories": [
-        "arts"
-      ],
-      "id": "ticketmaster:Z7r9jZ1AAvb3v",
-      "image_url": "https://s1.ticketm.net/dam/a/2c8/212bcfc5-dba6-4537-b62e-d63d6ceac2c8_RETINA_LANDSCAPE_16_9.jpg",
-      "is_all_day": false,
-      "listing_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvb3v",
-      "merged_sources": [
-        "ticketmaster",
-        "willamette_week"
-      ],
-      "price": {
-        "currency": "USD",
-        "is_free": false,
-        "max": 45.0,
-        "min": 15.0
-      },
-      "source": {
-        "id": "ticketmaster",
-        "name": "Ticketmaster",
-        "url": "https://www.ticketmaster.com"
-      },
-      "start_at": "2026-12-02T19:30:00-08:00",
-      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvb3v",
-      "title": "Little Shop of Horrors",
-      "venue": {
-        "address": "128 NW 11th Ave",
-        "city": "Portland",
-        "latitude": 45.5303,
-        "longitude": -122.684799,
-        "name": "Portland Center Stage"
-      }
-    },
-    {
-      "categories": [
-        "music"
-      ],
       "id": "willamette_week:19786971@2026-12-02T19:30",
       "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/21f9170e-f438-4a2e-9e87-21825fafef6b.large.png",
       "is_all_day": false,
@@ -5030,6 +4995,34 @@
         "latitude": 45.5588302612,
         "longitude": -122.634552002,
         "name": "Alberta Rose Theatre"
+      }
+    },
+    {
+      "categories": [
+        "market"
+      ],
+      "id": "willamette_week:20169134@2026-12-02T19:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/bCMK_PQsLUuAdOB50eZ59g.large.png",
+      "is_all_day": false,
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 45.0,
+        "min": 15.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-02T19:30:00-08:00",
+      "title": "Little Shop of Horrors",
+      "venue": {
+        "address": "128 NW 11th Ave",
+        "city": "Portland",
+        "latitude": 45.5241737366,
+        "longitude": -122.6816558838,
+        "name": "Portland Center Stage"
       }
     },
     {
@@ -5216,69 +5209,6 @@
     },
     {
       "categories": [
-        "music"
-      ],
-      "id": "ticketmaster:rZ7HnEZ1AfGYef",
-      "image_url": "https://s1.ticketm.net/dam/c/677/c58dd0af-cda8-49b2-bdaf-068540c3a677_106541_RETINA_LANDSCAPE_16_9.jpg",
-      "is_all_day": false,
-      "listing_url": "https://www.ticketweb.com/event/madam-coopers-country-cabaret-showdown-saloon-tickets/14330094",
-      "merged_sources": [
-        "ticketmaster",
-        "willamette_week"
-      ],
-      "price": {
-        "currency": "USD",
-        "is_free": false,
-        "max": 87.99,
-        "min": 25.16
-      },
-      "source": {
-        "id": "ticketmaster",
-        "name": "Ticketmaster",
-        "url": "https://www.ticketmaster.com"
-      },
-      "start_at": "2026-12-02T20:00:00-08:00",
-      "summary": "This event is 21 and over. Any ticket holder unable to present valid identification indicating that they are at least 21 years of age will not be admitted to this event, and will not be eligible for a refund.",
-      "ticket_url": "https://www.ticketweb.com/event/madam-coopers-country-cabaret-showdown-saloon-tickets/14330094",
-      "title": "Madam Cooper's Country Cabaret",
-      "venue": {
-        "address": "1195 SE Powell Blvd",
-        "city": "Portland",
-        "latitude": 45.50122605,
-        "longitude": -122.65284748,
-        "name": "Showdown Saloon"
-      }
-    },
-    {
-      "categories": [
-        "music"
-      ],
-      "id": "ticketmaster:Z7r9jZ1AAe3o0",
-      "image_url": "https://s1.ticketm.net/dam/c/060/c5c08e7a-9912-456c-a060-2758be94e060_105881_RETINA_LANDSCAPE_16_9.jpg",
-      "is_all_day": false,
-      "listing_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe3o0",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "ticketmaster",
-        "name": "Ticketmaster",
-        "url": "https://www.ticketmaster.com"
-      },
-      "start_at": "2026-12-02T20:00:00-08:00",
-      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe3o0",
-      "title": "1788-L (21+ Event)",
-      "venue": {
-        "address": "680 SE 6th Ave",
-        "city": "Portland",
-        "latitude": 45.513901,
-        "longitude": -122.642799,
-        "name": "The Get Down Music Venue"
-      }
-    },
-    {
-      "categories": [
         "literary"
       ],
       "id": "willamette_week:20197493@2026-12-02T20:00",
@@ -5303,6 +5233,34 @@
         "latitude": 45.518533,
         "longitude": -123.114245,
         "name": "Waltz Brewing"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "id": "willamette_week:17181175@2026-12-02T20:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/OhN3vr__e06P49ppH_gdUg.large.png",
+      "is_all_day": false,
+      "listing_url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fmadam-coopers-country-cabaret-showdown-saloon-tickets%252F14330094%26utm_medium%3daffiliate",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-02T20:00:00-08:00",
+      "ticket_url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fmadam-coopers-country-cabaret-showdown-saloon-tickets%252F14330094%26utm_medium%3daffiliate",
+      "title": "Madam Cooper's Country Cabaret",
+      "venue": {
+        "address": "1223 SE Powell Blvd",
+        "city": "Portland",
+        "latitude": 45.501092,
+        "longitude": -122.652817,
+        "name": "Showdown Saloon"
       }
     },
     {
@@ -141595,6 +141553,34 @@
       "categories": [
         "music"
       ],
+      "id": "ticketmaster:Z7r9jZ1AAA_q0",
+      "image_url": "https://s1.ticketm.net/dam/a/1d6/a9e59d74-f5c6-4305-9f07-cd7df0ba61d6_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA_q0",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-01-16T19:30:00-08:00",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA_q0",
+      "title": "Elvin Bishop & The Hell Raisin??? Revue - Ages 21+",
+      "venue": {
+        "address": "8 NW 6th Avenue",
+        "city": "Portland",
+        "latitude": 45.5303,
+        "longitude": -122.684799,
+        "name": "Roseland Theater"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
       "id": "ticketmaster:rZ7HnEZ1A4vO-K",
       "image_url": "https://s1.ticketm.net/dam/c/48b/2352e3b5-8496-496b-97a3-e605177e848b_105851_RETINA_LANDSCAPE_16_9.jpg",
       "is_all_day": false,
@@ -148106,6 +148092,34 @@
       "categories": [
         "music"
       ],
+      "id": "ticketmaster:Z7r9jZ1AAAZ19",
+      "image_url": "https://s1.ticketm.net/dam/a/4c1/2e6e5393-b674-437d-9bf8-9db8ce1044c1_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAZ19",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-02-25T20:00:00-08:00",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAZ19",
+      "title": "Beast In Black w/ Gloryhammer",
+      "venue": {
+        "address": "8 NW 6th Avenue",
+        "city": "Portland",
+        "latitude": 45.5303,
+        "longitude": -122.684799,
+        "name": "Roseland Theater"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
       "id": "ticketmaster:Z7r9jZ1AAeoGP",
       "image_url": "https://s1.ticketm.net/dam/a/685/fe1a2630-070a-4eb3-b9d6-2cd7c2bfa685_RETINA_LANDSCAPE_16_9.jpg",
       "is_all_day": false,
@@ -149456,6 +149470,37 @@
     },
     {
       "categories": [
+        "music"
+      ],
+      "id": "ticketmaster:rZ7HnEZ1A4vEaK",
+      "image_url": "https://s1.ticketm.net/dam/c/797/5e693c26-2881-4776-8f0c-3aa94bfa3797_106511_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketweb.com/event/beach-weather-star-theater-tickets/15067253",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-03-06T20:00:00-08:00",
+      "summary": "Beach WeatherRise Up Presents Beach Weather New Aesthetic Tour with Little Image and Kid Sistr Doors: 7:00pm Show: 8:00pm All Ages As they build toward the release of a new full-length album, due in 2027, alternative trio Beach Weather -- Nick Santino, Reeve Powers and Sean Silverman -- today unveil their new single, , \"rdquo\" -> New Aesthetic.\" With more than 11.5 million monthly Spotify listeners and a catalog that has amassed more than 2 billion global streams, the band mark a new chapter with a track that takes their sound into darker, more visceral territory. Hypnotic and emotionally charged, , \"rdquo\" -> New Aesthetic\" explores the moment desire becomes obsession and devotion begins to erase the self. The track sharpens everything that has made Beach Weather resonate with a global audience---provocative lyricism, cinematic atmosphere and undeniable hooks---while pushing the band toward something more vulnerable and dangerous.",
+      "ticket_url": "https://www.ticketweb.com/event/beach-weather-star-theater-tickets/15067253",
+      "title": "Beach Weather",
+      "venue": {
+        "address": "13 NW Sixth Avenue",
+        "city": "Portland",
+        "latitude": 45.523588,
+        "longitude": -122.676857,
+        "name": "Star Theater"
+      }
+    },
+    {
+      "categories": [
         "arts"
       ],
       "id": "ticketmaster:Z7r9jZ1AAZduI",
@@ -150087,6 +150132,37 @@
     },
     {
       "categories": [
+        "music"
+      ],
+      "id": "ticketmaster:rZ7HnEZ1A4vExd",
+      "image_url": "https://s1.ticketm.net/dam/c/e7c/86478562-7218-4e8f-b9d4-8080fe168e7c_105581_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketweb.com/event/extermination-dismemberment-with-organectomy-vomit-dantes-tickets/15067883",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 29.85,
+        "min": 29.85
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-03-10T19:00:00-08:00",
+      "summary": "This event is 21 and over. Any ticket holder unable to present valid identification indicating that they are at least 21 years of age will not be admitted to this event, and will not be eligible for a refund.",
+      "ticket_url": "https://www.ticketweb.com/event/extermination-dismemberment-with-organectomy-vomit-dantes-tickets/15067883",
+      "title": "EXTERMINATION DISMEMBERMENT with Organectomy, Vomit Forth, & Necroticgorebeast",
+      "venue": {
+        "address": "350 West Burnside Street",
+        "city": "Portland",
+        "latitude": 45.523,
+        "longitude": -122.67443,
+        "name": "Dante's"
+      }
+    },
+    {
+      "categories": [
         "sports"
       ],
       "id": "ticketmaster:vvG1HZ_83qQ_ZO",
@@ -150393,6 +150469,34 @@
         "latitude": 45.5201,
         "longitude": -122.6884,
         "name": "Arlene Schnitzer Concert Hall"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "id": "ticketmaster:Z7r9jZ1AAA3GA",
+      "image_url": "https://s1.ticketm.net/dam/a/f19/a6f96fa9-e6a4-4fb0-8ce2-f0cb2697cf19_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA3GA",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-03-12T19:00:00-08:00",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA3GA",
+      "title": "CLUTCH: Give the People What They Want!",
+      "venue": {
+        "address": "8 NW 6th Avenue",
+        "city": "Portland",
+        "latitude": 45.5303,
+        "longitude": -122.684799,
+        "name": "Roseland Theater"
       }
     },
     {
@@ -151640,6 +151744,34 @@
     },
     {
       "categories": [
+        "music"
+      ],
+      "id": "ticketmaster:Z7r9jZ1AAAOFV",
+      "image_url": "https://s1.ticketm.net/dam/a/98d/3f369472-ba55-4d83-a4a5-f9d09da4698d_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAOFV",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-03-19T20:30:00-07:00",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAOFV",
+      "title": "Akira Yamaoka",
+      "venue": {
+        "address": "8 NW 6th Avenue",
+        "city": "Portland",
+        "latitude": 45.5303,
+        "longitude": -122.684799,
+        "name": "Roseland Theater"
+      }
+    },
+    {
+      "categories": [
         "market",
         "food"
       ],
@@ -152820,6 +152952,37 @@
     },
     {
       "categories": [
+        "music"
+      ],
+      "id": "ticketmaster:rZ7HnEZ1A4eArd",
+      "image_url": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketweb.com/event/primer-55-with-guests-dantes-tickets/15085783",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 23.15,
+        "min": 23.15
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-03-27T19:30:00-07:00",
+      "summary": "This event is 21 and over. Any ticket holder unable to present valid identification indicating that they are at least 21 years of age will not be admitted to this event, and will not be eligible for a refund.",
+      "ticket_url": "https://www.ticketweb.com/event/primer-55-with-guests-dantes-tickets/15085783",
+      "title": "PRIMER 55 with guests",
+      "venue": {
+        "address": "350 West Burnside Street",
+        "city": "Portland",
+        "latitude": 45.523,
+        "longitude": -122.67443,
+        "name": "Dante's"
+      }
+    },
+    {
+      "categories": [
         "arts"
       ],
       "id": "ticketmaster:Z7r9jZ1AA7A19",
@@ -153008,9 +153171,9 @@
         "url": "https://www.ticketmaster.com"
       },
       "start_at": "2027-03-30T20:00:00-07:00",
-      "summary": "Jeffrey Lewis & The Voltage with Special Guest TBA Doors: 7:00pm Show: 8:00pm 21+ JEFFREY LEWIS & THE VOLTAGE (Blang Records UK/Don Giovanni Records USA) Indie 4-piece band from NYC, lyrical genius urban garage rock/folk with multi-media illustrated/cartoon songs mixed in, worldwide fanbase (300 draw in NYC, 600 draw in London, 200 draw in LA, Paris, Seattle, Vancouver, Portland). RIYL: Daniel Johnston, Yo La Tengo, Velvets/Lou, Modern Lovers, Kimya Dawson. , \"rdquo\" -> Weird? Notes on Seating: Open seating, may be limited or standing room only. First come, first seated. Open dance floor may obscure sightlines.",
+      "summary": "Soul'd Out Presents: Jeffrey Lewis & The Voltage with Special Guest TBA Doors: 7:00pm Show: 8:00pm 21+ ----- JEFFREY LEWIS & THE VOLTAGE (Blang Records UK/Don Giovanni Records USA) Indie 4-piece band from NYC, lyrical genius urban garage rock/folk with multi-media illustrated/cartoon songs mixed in, worldwide fanbase (300 draw in NYC, 600 draw in London, 200 draw in LA, Paris, Seattle, Vancouver, Portland). RIYL: Daniel Johnston, Yo La Tengo, Velvets/Lou, Modern Lovers, Kimya Dawson. Notes on Seating: Open seating, may be limited or standing room only. First come, first seated. Open dance floor may obscure sightlines.",
       "ticket_url": "https://www.ticketweb.com/event/jeffrey-lewis-the-voltage-jack-london-revue-tickets/15064363",
-      "title": "Jeffrey Lewis & The Voltage",
+      "title": "JEFFREY LEWIS & THE VOLTAGE",
       "venue": {
         "address": "529 SW 4th Ave.",
         "city": "Portland",
@@ -155677,6 +155840,34 @@
         "latitude": 45.519452,
         "longitude": -122.676291,
         "name": "Jack London Revue"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "id": "ticketmaster:Z7r9jZ1AAAd4_",
+      "image_url": "https://s1.ticketm.net/dam/a/dc9/19d2751c-8d1e-4b97-b949-2cf44f167dc9_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAd4_",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-04-30T20:30:00-07:00",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAd4_",
+      "title": "Faun",
+      "venue": {
+        "address": "8 NW 6th Avenue",
+        "city": "Portland",
+        "latitude": 45.5303,
+        "longitude": -122.684799,
+        "name": "Roseland Theater"
       }
     },
     {
@@ -159488,6 +159679,35 @@
     },
     {
       "categories": [
+        "music"
+      ],
+      "id": "ticketmaster:vvG1HZ_43gbtfi",
+      "image_url": "https://s1.ticketm.net/dam/a/b8f/f55cca90-483c-42a3-b780-333cdfa62b8f_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-portland-oregon-07-13-2027/event/0F006554B562952C",
+      "organizer": "AEG LIVE",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-07-13T20:00:00-07:00",
+      "ticket_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-portland-oregon-07-13-2027/event/0F006554B562952C",
+      "title": "Slayyyter: wor$t man in the world tour",
+      "venue": {
+        "address": "300 Winning Way",
+        "city": "Portland",
+        "latitude": 45.533299,
+        "longitude": -122.667442,
+        "name": "Veterans Memorial Coliseum"
+      }
+    },
+    {
+      "categories": [
         "civic"
       ],
       "id": "oregon_metro:quarterly-trails-forum-2027-07-14",
@@ -160450,6 +160670,63 @@
       "start_at": "2027-08-26T17:30:00-07:00",
       "ticket_url": "https://seatgeek.com/fall-out-boy-tickets/portland-oregon-providence-park-2027-08-26-5-30-pm/concert/18738316",
       "title": "Fall Out Boy: Twilight Of The Punks",
+      "venue": {
+        "address": "1844 SW Morrison St.",
+        "city": "Portland",
+        "latitude": 45.521584,
+        "longitude": -122.691666,
+        "name": "Providence Park"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "id": "ticketmaster:Z7r9jZ1AAAI_z",
+      "image_url": "https://s1.ticketm.net/dam/a/25a/909bcff8-e167-43c9-9dfa-24e77f1af25a_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI_z",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-08-27T17:30:00-07:00",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI_z",
+      "title": "Foo Fighters w/ Viagra Boys",
+      "venue": {
+        "address": "1844 SW Morrison St.",
+        "city": "Portland",
+        "latitude": 45.5201,
+        "longitude": -122.6884,
+        "name": "Providence Park"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "id": "ticketmaster:vvG1HZ_bk0QffW",
+      "image_url": "https://s1.ticketm.net/dam/a/25a/909bcff8-e167-43c9-9dfa-24e77f1af25a_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://seatgeek.com/foo-fighters-tickets/portland-oregon-providence-park-2027-08-27-5-30-pm/concert/18778332",
+      "organizer": "LIVE NATION MUSIC",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-08-27T17:30:00-07:00",
+      "ticket_url": "https://seatgeek.com/foo-fighters-tickets/portland-oregon-providence-park-2027-08-27-5-30-pm/concert/18778332",
+      "title": "Foo Fighters: TAKE COVER TOUR 2027",
       "venue": {
         "address": "1844 SW Morrison St.",
         "city": "Portland",
@@ -162035,5 +162312,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-02T22:03:05+00:00"
+  "generated_at": "2026-12-03T04:55:23+00:00"
 }
