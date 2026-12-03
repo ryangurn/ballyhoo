@@ -145,38 +145,6 @@
       "venue": "Portland Center Stage"
     },
     {
-      "dropped": "willamette_week:20170024@2026-12-02T19:00",
-      "kept": "dopdx:17824033",
-      "start_at": "2026-12-02T19:00:00-08:00",
-      "title_dropped": "Tommy Fleece",
-      "title_kept": "Tommy Fleece: Live. Loud. Ultrasonic. Tour – w/ Reserv – All Ages",
-      "venue": "Holocene"
-    },
-    {
-      "dropped": "willamette_week:18195664@2026-12-02T19:30",
-      "kept": "dopdx:17262347",
-      "start_at": "2026-12-02T19:30:00-08:00",
-      "title_dropped": "John Craigie with the Oregon Symphony",
-      "title_kept": "John Craigie with the Oregon Symphony",
-      "venue": "Arlene Schnitzer Concert Hall"
-    },
-    {
-      "dropped": "willamette_week:20329852@2026-12-02T19:30",
-      "kept": "dopdx:17977778",
-      "start_at": "2026-12-02T19:30:00-08:00",
-      "title_dropped": "The Bill Simmons Podcast LIVE!",
-      "title_kept": "The Bill Simmons Podcast LIVE!",
-      "venue": "Newmark Theatre"
-    },
-    {
-      "dropped": "willamette_week:20043690@2026-12-02T20:00",
-      "kept": "dopdx:17894069",
-      "start_at": "2026-12-02T20:00:00-08:00",
-      "title_dropped": "STEVE OLIVER",
-      "title_kept": "Steve Oliver",
-      "venue": "Jack London Revue"
-    },
-    {
       "dropped": "willamette_week:19679532@2026-12-03T20:00",
       "kept": "dopdx:17678485",
       "start_at": "2026-12-03T19:30:00-08:00",
@@ -991,6 +959,14 @@
       "title_dropped": "Annie",
       "title_kept": "Annie",
       "venue": "Winningstad Theatre"
+    },
+    {
+      "dropped": "willamette_week:20580060@2026-12-06T14:00",
+      "kept": "dopdx:18109011",
+      "start_at": "2026-12-06T14:00:00-08:00",
+      "title_dropped": "Adoptable Dog Meet & Greet at High Water Mark Winter Market!",
+      "title_kept": "HWM Holiday Market!",
+      "venue": "High Water Mark Lounge"
     },
     {
       "dropped": "willamette_week:20169134@2026-12-06T14:00",
@@ -3689,6 +3665,14 @@
       "venue": "Keller Auditorium"
     },
     {
+      "dropped": "willamette_week:20517879@2026-12-25T12:00",
+      "kept": "dopdx:18121083",
+      "start_at": "2026-12-25T12:00:00-08:00",
+      "title_dropped": "Portland Spirit Christmas Day Cruise",
+      "title_kept": "Christmas Day Cruise",
+      "venue": "Salmon Springs Dock"
+    },
+    {
       "dropped": "willamette_week:20517828@2026-12-25T12:00",
       "kept": "dopdx:18121083",
       "start_at": "2026-12-25T12:00:00-08:00",
@@ -4335,11 +4319,51 @@
       "title_dropped": "Disco Biscuits",
       "title_kept": "Disco Biscuits",
       "venue": "Revolution Hall - Portland"
+    },
+    {
+      "dropped": "willamette_week:19679623@2027-01-02T19:00",
+      "kept": "ticketmaster:vvG1HZ_83qebH0",
+      "start_at": "2027-01-02T19:00:00-08:00",
+      "title_dropped": "Portland Trail Blazers vs. Boston Celtics",
+      "title_kept": "Portland Trail Blazers vs. Boston Celtics",
+      "venue": "Moda Center"
+    },
+    {
+      "dropped": "willamette_week:20490368@2027-01-02T20:00",
+      "kept": "ticketmaster:rZ7HnEZ1Afo6A0",
+      "start_at": "2027-01-02T20:00:00-08:00",
+      "title_dropped": "Kota Dosa with Special Guests TBA",
+      "title_kept": "Kota Dosa with Special Guests TBA",
+      "venue": "Jack London Revue"
+    },
+    {
+      "dropped": "willamette_week:20258457@2027-01-02T20:00",
+      "kept": "ticketmaster:rZ7HnEZ1AfCfu7",
+      "start_at": "2027-01-02T20:00:00-08:00",
+      "title_dropped": "Jerry Joseph",
+      "title_kept": "JERRY JOSEPH & THE JACKMORMONS with Lordymama",
+      "venue": "Star Theater"
+    },
+    {
+      "dropped": "willamette_week:19957054@2027-01-02T20:00",
+      "kept": "ticketmaster:Z7r9jZ1AAvN84",
+      "start_at": "2027-01-02T20:00:00-08:00",
+      "title_dropped": "Disco Biscuits",
+      "title_kept": "Disco Biscuits",
+      "venue": "Revolution Hall - Portland"
+    },
+    {
+      "dropped": "willamette_week:20496539@2027-01-02T21:00",
+      "kept": "ticketmaster:rZ7HnEZ1A4vbbd",
+      "start_at": "2027-01-02T21:00:00-08:00",
+      "title_dropped": "MY LIFE IN BLACK & WHITE + DRY COUNTY CROOKS CD Release Party and Advisory",
+      "title_kept": "MY LIFE IN BLACK & WHITE + DRY COUNTY CROOKS CD Release Party and Advisory",
+      "venue": "Showdown Saloon"
     }
   ],
-  "event_count": 5497,
-  "floor_check": "5497 events against a 5496-event baseline",
-  "generated_at": "2026-12-03T13:46:46+00:00",
+  "event_count": 5638,
+  "floor_check": "5638 events against a 5496-event baseline",
+  "generated_at": "2026-12-03T18:53:29+00:00",
   "problems": [],
   "sources": [
     "calagator",
