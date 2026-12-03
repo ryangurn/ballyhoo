@@ -299,25 +299,6 @@
     },
     {
       "categories": [
-        "civic"
-      ],
-      "id": "oregon_metro:metropolitan-exposition-recreation-commission-meeting-2026-12-02",
-      "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/metropolitan-exposition-recreation-commission-meeting-2026-12-02",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "oregon_metro",
-        "name": "Oregon Metro",
-        "url": "https://www.oregonmetro.gov"
-      },
-      "start_at": "2026-12-02T12:30:00-08:00",
-      "title": "Metropolitan Exposition Recreation Commission meeting"
-    },
-    {
-      "categories": [
         "film"
       ],
       "id": "dopdx:18100966",
@@ -365,25 +346,6 @@
         "address": "7818 SE Stark St, Portland, OR 97215",
         "name": "Academy Theater"
       }
-    },
-    {
-      "categories": [
-        "civic"
-      ],
-      "id": "oregon_metro:oregon-zoo-bond-oversight-subcommittee-meeting-2026-12-02",
-      "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/oregon-zoo-bond-oversight-subcommittee-meeting-2026-12-02",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "oregon_metro",
-        "name": "Oregon Metro",
-        "url": "https://www.oregonmetro.gov"
-      },
-      "start_at": "2026-12-02T13:00:00-08:00",
-      "title": "Oregon Zoo Bond Oversight Subcommittee meeting"
     },
     {
       "categories": [
@@ -146419,6 +146381,25 @@
       "categories": [
         "civic"
       ],
+      "id": "oregon_metro:nature-neighborhoods-community-grants-review-committee-meeting-2027-01-21",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/nature-neighborhoods-community-grants-review-committee-meeting-2027-01-21",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2027-01-21T13:00:00-08:00",
+      "title": "Nature in Neighborhoods community grants review committee meeting"
+    },
+    {
+      "categories": [
+        "civic"
+      ],
       "id": "oregon_metro:committee-racial-equity-meeting-2027-01-21",
       "is_all_day": false,
       "listing_url": "https://www.oregonmetro.gov/events/committee-racial-equity-meeting-2027-01-21",
@@ -155731,6 +155712,25 @@
         "longitude": -122.642799,
         "name": "Hawthorne Theatre"
       }
+    },
+    {
+      "categories": [
+        "civic"
+      ],
+      "id": "oregon_metro:nature-neighborhoods-community-grants-review-committee-meeting-2027-03-16",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/nature-neighborhoods-community-grants-review-committee-meeting-2027-03-16",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2027-03-16T12:00:00-07:00",
+      "title": "Nature in Neighborhoods community grants review committee meeting"
     },
     {
       "categories": [
@@ -166674,5 +166674,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-03T19:19:04+00:00"
+  "generated_at": "2026-12-03T19:45:13+00:00"
 }
