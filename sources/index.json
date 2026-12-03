@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-03T08:36:27+00:00",
+  "generated_at": "2026-12-03T11:22:18+00:00",
   "sources": [
     {
-      "event_count": 26,
-      "last_run_at": "2026-12-02T08:50:25+00:00",
+      "event_count": 27,
+      "last_run_at": "2026-12-03T11:21:35+00:00",
       "source_id": "calagator",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/calagator.json"
     },
     {
@@ -75,7 +75,7 @@
       "event_count": 846,
       "last_run_at": "2026-12-03T04:54:03+00:00",
       "source_id": "ticketmaster",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/ticketmaster.json"
     },
     {
