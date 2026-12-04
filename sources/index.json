@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:48:58+00:00",
+  "generated_at": "2026-12-04T05:54:44+00:00",
   "sources": [
     {
       "event_count": 27,
@@ -12,7 +12,7 @@
       "event_count": 1227,
       "last_run_at": "2026-12-03T19:54:53+00:00",
       "source_id": "dopdx",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/dopdx.json"
     },
     {
@@ -54,7 +54,7 @@
       "event_count": 181,
       "last_run_at": "2026-12-03T19:43:27+00:00",
       "source_id": "oregon_metro",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/oregon_metro.json"
     },
     {
@@ -68,28 +68,28 @@
       "event_count": 0,
       "last_run_at": "2026-12-03T21:48:14+00:00",
       "source_id": "portland_parks",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/portland_parks.json"
     },
     {
-      "event_count": 846,
-      "last_run_at": "2026-12-03T04:54:03+00:00",
+      "event_count": 844,
+      "last_run_at": "2026-12-04T05:53:29+00:00",
       "source_id": "ticketmaster",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/ticketmaster.json"
     },
     {
       "event_count": 18,
       "last_run_at": "2026-12-03T19:18:06+00:00",
       "source_id": "vancouver_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/vancouver_farmers_market.json"
     },
     {
       "event_count": 3724,
       "last_run_at": "2026-12-03T18:52:18+00:00",
       "source_id": "willamette_week",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/willamette_week.json"
     }
   ]
