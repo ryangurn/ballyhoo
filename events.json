@@ -3664,62 +3664,6 @@
     },
     {
       "categories": [
-        "food"
-      ],
-      "end_at": "2026-12-03T19:00:00-08:00",
-      "id": "calagator:1250482792",
-      "is_all_day": false,
-      "listing_url": "https://buytickets.at/oregonbioscienceincubator/2523257",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "calagator",
-        "name": "Calagator",
-        "url": "https://calagator.org"
-      },
-      "start_at": "2026-12-03T17:30:00-08:00",
-      "summary": "Join Us for OBI’s December Accelerate Biotech Happy Hour!\r\n\r\nLet's close out the year together!\r\n\r\nJoin us for our final Accelerate Biotech Happy Hour of 2026! Whether you're a founder, researcher, student, entrepreneur, investor, industry professional, or simply curious about Oregon's bioscience community, you're welcome to join us.\r\n\r\nThis is an opportunity to meet new people, reconnect with familiar faces, exchange ideas, and learn more about the exciting work happening across Oregon's bioscience ecosystem.\r\n\r\nCome enjoy an evening of conversation and networking with professionals working across biotechnology, digital health, medical devices, and beyond. You never know who you'll meet or what opportunities might come from a simple introduction. Enjoy food and beverages, generously sponsored by Davis Wright Tremaine.\r\n\r\nWhen: Thursday, December 3, 2026 | 5:30 to 7:00 PM\r\nWhere: OBI Event Space | Suite 230",
-      "title": "December Accelerate Biotech Happy Hour",
-      "venue": {
-        "address": "4640 SW Macadam Avenue, Suite 270",
-        "city": "Portland",
-        "latitude": 45.489,
-        "longitude": -122.6719,
-        "name": "Oregon Bioscience Incubator (OBI)"
-      }
-    },
-    {
-      "categories": [
-        "tech"
-      ],
-      "end_at": "2026-12-03T20:00:00-08:00",
-      "id": "calagator:1250482793",
-      "is_all_day": false,
-      "listing_url": "https://etix.com/ticket/p/31863486/demoliciouschampion-of-champions-portland-mcmenamins-mission-theater",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "calagator",
-        "name": "Calagator",
-        "url": "https://calagator.org"
-      },
-      "start_at": "2026-12-03T17:30:00-08:00",
-      "summary": "After its epic relaunch in 2024, Demolicious has quickly become the stage for early-stage founders to show off their boldest ideas and biggest dreams. Every month at the UpStart Collective, these fearless founders have pitched in front of a packed, supportive crowd—honing their storytelling skills, building buzz, and giving us all a glimpse at the next wave of job-creating, game-changing companies.\r\n\r\nNow it all comes down to this: the Championship Showdown!\r\n\r\nWe’re bringing back all the monthly winners for a high-energy, founder-versus-founder battle. You’ll hear the pitches, cheer them on, and—most importantly—you’ll decide who takes home the belt, the bragging rights, and cold, hard (non-dilutive!) prize money.\r\n\r\nBe part of the celebration.\r\n\r\nBe part of the energy.\r\n\r\nBe part of the story before these startups take off.\r\n\r\nJoin us for a night of competition, community, and future-shaping innovation at Demolicious 2026!\r\n\r\nhttps://etix.com/ticket/p/31863486/demoliciouschampion-of-champions-portland-mcmenamins-mission-theater",
-      "title": "Demolicious Champion of Champions 2026",
-      "venue": {
-        "address": "1624 Nw Glisan St",
-        "city": "Portland",
-        "latitude": 45.5264,
-        "longitude": -122.6882,
-        "name": "McMenamins Mission Theater & Pub"
-      }
-    },
-    {
-      "categories": [
         "sports"
       ],
       "end_at": "2026-12-03T18:30:00-08:00",
@@ -4690,34 +4634,6 @@
         "latitude": 45.523816,
         "longitude": -122.654911,
         "name": "Norse Hall"
-      }
-    },
-    {
-      "categories": [
-        "tech"
-      ],
-      "end_at": "2026-12-03T21:00:00-08:00",
-      "id": "calagator:1250482795",
-      "is_all_day": false,
-      "listing_url": "https://pdxlinux.org/",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "calagator",
-        "name": "Calagator",
-        "url": "https://calagator.org"
-      },
-      "start_at": "2026-12-03T19:00:00-08:00",
-      "summary": "Summary:\r\n\r\nClear Linux OS is dead. For a lot of people who knew what Clear Linux OS was, that is sad. For a few people who worked on it, it's a giant loss of everything that we built, and everything we accomplished. Most of it was never made public - all the secret sauce.\r\n\r\nI'm going to present why this was such a loss for everyone, and not just the users. The main thought is that we didn't just start a cool Linux distro. Because what we had to do was to appease the corporate lawyers, the Security guys, the product guys, and the management of the company, that doing Clear Linux OS was not a risk. And that it was a good idea to begin with.\r\n\r\nAnd this means specifically that Compliance was important. And that we had a well oiled machine to keep producing updates, securely, and deliver speed and excellence to our users. And we did so - twice a day - for almost a decade.\r\n\r\nThis talk is going to be specifically about what I'm doing today to build a new OSS Linux Distribution factory. A machine that builds the distribution, that does all these things. And it does it with compliance at heart. And I'll tell you why I'm doing it like this. So that you can understand what is going to come out of it in the future, and what the value of that will be.\r\n\r\nFollow the project at https://ur.foo-projects.org/ and come listen to my talk!\r\n\r\nBio:\r\n\r\nAuke (pronunciation provided on request) Kok is a Dutch person living in Oregon since 2005, when he decided to quit a perfectly good job and move there, assuming it would be a good place to work on Linux stuff (and get paid). Before that period, he already studied CS in Amsterdam under Andrew Tanenbaum of Minix fame, and was a project lead for a Source-Based Linux Distribution. After the move to Oregon he worked for Intel for 17 years doing a little kernel work, and a lot of Linux Distribution Engineering. Auke founded the Clear Linux project with a few others, and built the distribution from scratch, and it was pretty neat. Nowadays he's no longer at Intel, and has figured out that Linux Kernel work isn't what he likes to do. So he decided to start a new Linux Distro project again, but this time, it's serious. Aside being obsessed about Linux Distributions and how they should work, Auke tries to stay in shape by rock climbing, and taking care of his own little piece of Oregon Forest up somewhere in the hills, together with his wife and three kids. To keep the house heated, he provides his experience and skills to Verge.IO where he is building the future Linux OS product that this company will offer as a product for those that wish to move away from VMWare and hosting their own private Cloud Infrastructure. Auke's blog posts can be found at ur.foo-projects.org.",
-      "title": "Portland Linux/Unix Group General Monthly Meeting: a new OSS Linux Distribution factory, with Auke Kok",
-      "venue": {
-        "address": "1900 Southwest 4th Avenue",
-        "city": "Portland",
-        "latitude": 45.5095,
-        "longitude": -122.6811,
-        "name": "Portland State University Fourth Avenue Building (FAB) Room FAB 86-01"
       }
     },
     {
@@ -166015,5 +165931,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-04T06:23:34+00:00"
+  "generated_at": "2026-12-04T07:49:44+00:00"
 }

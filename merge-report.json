@@ -1,46 +1,6 @@
 {
   "duplicates_merged": [
     {
-      "dropped": "willamette_week:20523200@2026-12-03T18:00",
-      "kept": "dopdx:18125577",
-      "start_at": "2026-12-03T18:00:00-08:00",
-      "title_dropped": "Indulge Your Senses: A Special Fundraiser for Portland Psychedelic Society",
-      "title_kept": "\"Indulge Your Senses\" - A Special Fundraiser for Portland Psychedelic Society",
-      "venue": "Lantern"
-    },
-    {
-      "dropped": "willamette_week:19679614@2026-12-03T19:00",
-      "kept": "dopdx:17724963",
-      "start_at": "2026-12-03T19:00:00-08:00",
-      "title_dropped": "Portland Trail Blazers vs. Utah Jazz",
-      "title_kept": "Trail blazers vs. Utah Jazz",
-      "venue": "Moda Center"
-    },
-    {
-      "dropped": "willamette_week:20194251@2026-12-03T19:00",
-      "kept": "dopdx:17907888",
-      "start_at": "2026-12-03T19:00:00-08:00",
-      "title_dropped": "Velodrome Indie Improv",
-      "title_kept": "Velodrome Indie Improv",
-      "venue": "Kickstand Comedy"
-    },
-    {
-      "dropped": "willamette_week:19013731@2026-12-03T19:00",
-      "kept": "dopdx:17954729",
-      "start_at": "2026-12-03T19:00:00-08:00",
-      "title_dropped": "MEL BROWN B3 ORGAN GROUP - Jazz Titan Thursdays",
-      "title_kept": "MEL BROWN B3 ORGAN GROUP - Jazz Titan Thursdays",
-      "venue": "Jack London Revue"
-    },
-    {
-      "dropped": "willamette_week:19076590@2026-12-03T19:30",
-      "kept": "dopdx:17678485",
-      "start_at": "2026-12-03T19:30:00-08:00",
-      "title_dropped": "Special Event: Ashley Gavin",
-      "title_kept": "Ashley Gavin",
-      "venue": "Helium Comedy Club"
-    },
-    {
       "dropped": "dopdx:17831370",
       "kept": "ticketmaster:Z7r9jZ1AAvE0Z",
       "start_at": "2026-12-08T18:30:00-08:00",
@@ -119,6 +79,46 @@
       "title_dropped": "Little Shop of Horrors",
       "title_kept": "Little Shop of Horrors",
       "venue": "Portland Center Stage"
+    },
+    {
+      "dropped": "willamette_week:20523200@2026-12-03T18:00",
+      "kept": "dopdx:18125577",
+      "start_at": "2026-12-03T18:00:00-08:00",
+      "title_dropped": "Indulge Your Senses: A Special Fundraiser for Portland Psychedelic Society",
+      "title_kept": "\"Indulge Your Senses\" - A Special Fundraiser for Portland Psychedelic Society",
+      "venue": "Lantern"
+    },
+    {
+      "dropped": "willamette_week:19679614@2026-12-03T19:00",
+      "kept": "dopdx:17724963",
+      "start_at": "2026-12-03T19:00:00-08:00",
+      "title_dropped": "Portland Trail Blazers vs. Utah Jazz",
+      "title_kept": "Trail blazers vs. Utah Jazz",
+      "venue": "Moda Center"
+    },
+    {
+      "dropped": "willamette_week:20194251@2026-12-03T19:00",
+      "kept": "dopdx:17907888",
+      "start_at": "2026-12-03T19:00:00-08:00",
+      "title_dropped": "Velodrome Indie Improv",
+      "title_kept": "Velodrome Indie Improv",
+      "venue": "Kickstand Comedy"
+    },
+    {
+      "dropped": "willamette_week:19013731@2026-12-03T19:00",
+      "kept": "dopdx:17954729",
+      "start_at": "2026-12-03T19:00:00-08:00",
+      "title_dropped": "MEL BROWN B3 ORGAN GROUP - Jazz Titan Thursdays",
+      "title_kept": "MEL BROWN B3 ORGAN GROUP - Jazz Titan Thursdays",
+      "venue": "Jack London Revue"
+    },
+    {
+      "dropped": "willamette_week:19076590@2026-12-03T19:30",
+      "kept": "dopdx:17678485",
+      "start_at": "2026-12-03T19:30:00-08:00",
+      "title_dropped": "Special Event: Ashley Gavin",
+      "title_kept": "Ashley Gavin",
+      "venue": "Helium Comedy Club"
     },
     {
       "dropped": "willamette_week:19679532@2026-12-03T20:00",
@@ -4313,9 +4313,9 @@
       "venue": "Showdown Saloon"
     }
   ],
-  "event_count": 5615,
-  "floor_check": "5615 events against a 5531-event baseline",
-  "generated_at": "2026-12-04T06:23:34+00:00",
+  "event_count": 5612,
+  "floor_check": "5612 events against a 5531-event baseline",
+  "generated_at": "2026-12-04T07:49:44+00:00",
   "problems": [],
   "sources": [
     "calagator",
