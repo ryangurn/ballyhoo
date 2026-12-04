@@ -300,6 +300,56 @@
       "categories": [
         "tech"
       ],
+      "end_at": "2026-12-17T21:00:00-08:00",
+      "id": "calagator:1250482819",
+      "is_all_day": false,
+      "listing_url": "https://bsd.pizza",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "calagator",
+        "name": "Calagator",
+        "url": "https://calagator.org"
+      },
+      "start_at": "2026-12-17T19:00:00-08:00",
+      "summary": "A meeting of folks interested in BSD operating systems and related technologies to get together, eat pizza, drink beer, and talk about what interesting things have been going on.",
+      "title": "BSD Pizza Night",
+      "venue": {
+        "name": "Prettyboy Pizza"
+      }
+    },
+    {
+      "categories": [
+        "tech"
+      ],
+      "end_at": "2026-12-17T21:00:00-08:00",
+      "id": "calagator:1250482820",
+      "is_all_day": false,
+      "listing_url": "https://bsd.pizza",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "calagator",
+        "name": "Calagator",
+        "url": "https://calagator.org"
+      },
+      "start_at": "2026-12-17T19:00:00-08:00",
+      "summary": "A meeting of folks interested in BSD operating systems and related technologies to get together, eat pizza, drink beer, and talk about what interesting things have been going on.",
+      "title": "BSD Pizza Night",
+      "venue": {
+        "address": "3412 SE Division St",
+        "city": "Portland",
+        "name": "Prettyboy Pizza @ Little Beast Beer Garden"
+      }
+    },
+    {
+      "categories": [
+        "tech"
+      ],
       "end_at": "2026-12-21T19:30:00-08:00",
       "id": "calagator:1250482809",
       "is_all_day": false,
@@ -643,7 +693,7 @@
       }
     }
   ],
-  "generated_at": "2026-12-04T07:48:56+00:00",
+  "generated_at": "2026-12-04T16:54:14+00:00",
   "source_id": "calagator",
   "status": "ok"
 }
