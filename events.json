@@ -157236,6 +157236,38 @@
         "market",
         "food"
       ],
+      "end_at": "2027-04-03T13:00:00-07:00",
+      "id": "hollywood_farmers_market:market@2027-04-03",
+      "is_all_day": false,
+      "listing_url": "https://www.hollywoodfarmersmarket.org/",
+      "organizer": "Hollywood Farmers Market",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "hollywood_farmers_market",
+        "name": "Hollywood Farmers Market",
+        "url": "https://www.hollywoodfarmersmarket.org"
+      },
+      "start_at": "2027-04-03T08:00:00-07:00",
+      "summary": "Neighborhood farmers market on NE Hancock, with produce, prepared food and live music. Free to attend.",
+      "title": "Hollywood Farmers Market",
+      "venue": {
+        "address": "NE Hancock St between NE 44th and NE 45th Ave, Portland, OR 97213",
+        "city": "Portland",
+        "latitude": 45.53635,
+        "longitude": -122.61756,
+        "name": "Hollywood Farmers Market"
+      }
+    },
+    {
+      "categories": [
+        "market",
+        "food"
+      ],
       "end_at": "2027-04-03T14:00:00-07:00",
       "id": "oregon_city_farmers_market:oregon-city-winter-farmers-market-15-2027-04-03@2027-04-03",
       "image_url": "https://orcityfarmersmarket.com/wp-content/uploads/2020/04/New-logo.jpg",
@@ -165931,5 +165963,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-04T07:51:17+00:00"
+  "generated_at": "2026-12-04T08:06:24+00:00"
 }
