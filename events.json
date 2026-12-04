@@ -93763,6 +93763,28 @@
     },
     {
       "categories": [
+        "community",
+        "market"
+      ],
+      "end_at": "2026-12-19T14:00:00-08:00",
+      "id": "vancouver_farmers_market:kids-holiday-market-2@2026-12-19",
+      "is_all_day": false,
+      "listing_url": "https://vancouverfarmersmarket.org/event/kids-holiday-market-2/",
+      "organizer": "Vancouver Farmers Market",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "vancouver_farmers_market",
+        "name": "Vancouver Farmers Market",
+        "url": "https://vancouverfarmersmarket.org"
+      },
+      "start_at": "2026-12-19T10:00:00-08:00",
+      "title": "Kids Holiday Market"
+    },
+    {
+      "categories": [
         "arts"
       ],
       "end_at": "2026-12-19T17:00:00-08:00",
@@ -161285,5 +161307,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-04T11:17:06+00:00"
+  "generated_at": "2026-12-04T12:49:06+00:00"
 }
