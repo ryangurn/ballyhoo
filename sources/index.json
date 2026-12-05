@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:34:25+00:00",
+  "generated_at": "2026-12-05T08:10:46+00:00",
   "sources": [
     {
       "event_count": 26,
@@ -12,7 +12,7 @@
       "event_count": 1090,
       "last_run_at": "2026-12-05T02:01:09+00:00",
       "source_id": "dopdx",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/dopdx.json"
     },
     {
@@ -31,9 +31,9 @@
     },
     {
       "event_count": 18,
-      "last_run_at": "2026-12-04T21:03:35+00:00",
+      "last_run_at": "2026-12-05T08:09:46+00:00",
       "source_id": "neighborhood_markets",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/neighborhood_markets.json"
     },
     {
@@ -54,7 +54,7 @@
       "event_count": 179,
       "last_run_at": "2026-12-05T01:56:20+00:00",
       "source_id": "oregon_metro",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/oregon_metro.json"
     },
     {
@@ -89,7 +89,7 @@
       "event_count": 3466,
       "last_run_at": "2026-12-05T01:52:34+00:00",
       "source_id": "willamette_week",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/willamette_week.json"
     }
   ]
