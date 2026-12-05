@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:21:55+00:00",
+  "generated_at": "2026-12-05T20:22:52+00:00",
   "sources": [
     {
       "event_count": 26,
@@ -16,10 +16,10 @@
       "url": "sources/dopdx.json"
     },
     {
-      "event_count": 4,
-      "last_run_at": "2026-12-05T07:33:40+00:00",
+      "event_count": 3,
+      "last_run_at": "2026-12-05T20:22:10+00:00",
       "source_id": "hillsboro_farmers_markets",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/hillsboro_farmers_markets.json"
     },
     {
