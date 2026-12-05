@@ -129,62 +129,6 @@
       "venue": "Portland Center Stage"
     },
     {
-      "dropped": "dopdx:17346530",
-      "kept": "ticketmaster:Z7r9jZ1A70OFd",
-      "start_at": "2026-12-04T19:00:00-08:00",
-      "title_dropped": "SOLD OUT: Amber Autry: Happy Holler Tour (Early Show)",
-      "title_kept": "Amber Autry",
-      "venue": "Revolution Hall - Portland"
-    },
-    {
-      "dropped": "dopdx:17612619",
-      "kept": "ticketmaster:vvG1HZ_2m_vEuw",
-      "start_at": "2026-12-04T19:00:00-08:00",
-      "title_dropped": "Winterhawks vs. Victoria Royals",
-      "title_kept": "Portland Winterhawks vs Victoria Royals",
-      "venue": "Veterans Memorial Coliseum"
-    },
-    {
-      "dropped": "dopdx:17387401",
-      "kept": "ticketmaster:Z7r9jZ1AAZYv_",
-      "start_at": "2026-12-04T19:30:00-08:00",
-      "title_dropped": "Annie",
-      "title_kept": "Annie (Touring)",
-      "venue": "Winningstad Theatre"
-    },
-    {
-      "dropped": "dopdx:17891818",
-      "kept": "ticketmaster:Z7r9jZ1AAedk8",
-      "start_at": "2026-12-04T20:00:00-08:00",
-      "title_dropped": "Unkle",
-      "title_kept": "Unkle",
-      "venue": "Hawthorne Theatre"
-    },
-    {
-      "dropped": "dopdx:17578936",
-      "kept": "ticketmaster:rZ7HnEZ1AfaZaf",
-      "start_at": "2026-12-04T20:00:00-08:00",
-      "title_dropped": "L'Rain",
-      "title_kept": "L'RAIN",
-      "venue": "Jack London Revue"
-    },
-    {
-      "dropped": "dopdx:17804649",
-      "kept": "ticketmaster:Z7r9jZ1AAvt7e",
-      "start_at": "2026-12-04T20:00:00-08:00",
-      "title_dropped": "Yule Benefit Tour 2026 with Kamasi Washington, and Bartees Strange",
-      "title_kept": "Kamasi Washington w/ Bartees Strange",
-      "venue": "McMenamins Crystal Ballroom"
-    },
-    {
-      "dropped": "dopdx:17339154",
-      "kept": "ticketmaster:rZ7HnEZ1Af03QK",
-      "start_at": "2026-12-04T23:55:00-08:00",
-      "title_dropped": "Hotwax Disco~Glam~Metal~Punk~Hiphop",
-      "title_kept": "HOTWAX disco~glam~metal~punk~hiphop",
-      "venue": "Dante's"
-    },
-    {
       "dropped": "willamette_week:18760049@2026-12-05T09:00",
       "kept": "portland_farmers_market:psu-farmers-market-2026-2@2026-12-05",
       "start_at": "2026-12-05T09:00:00-08:00",
@@ -1145,14 +1089,6 @@
       "venue": "Helium Comedy Club"
     },
     {
-      "dropped": "dopdx:17372806",
-      "kept": "ticketmaster:Z7r9jZ1A70tqd",
-      "start_at": "2026-12-10T20:00:00-08:00",
-      "title_dropped": "Angine De Poitrine",
-      "title_kept": "Angine de Poitrine",
-      "venue": "McMenamins Crystal Ballroom"
-    },
-    {
       "dropped": "dopdx:17918390",
       "kept": "ticketmaster:rZ7HnEZ1Afufbf",
       "start_at": "2026-12-10T20:00:00-08:00",
@@ -1175,6 +1111,14 @@
       "title_dropped": "TEMPER CITY ~ 94/7fm December 2 Remember",
       "title_kept": "Temper City",
       "venue": "Dante's"
+    },
+    {
+      "dropped": "dopdx:17372806",
+      "kept": "ticketmaster:Z7r9jZ1A70tqd",
+      "start_at": "2026-12-10T20:00:00-08:00",
+      "title_dropped": "Angine De Poitrine",
+      "title_kept": "Angine de Poitrine",
+      "venue": "McMenamins Crystal Ballroom"
     },
     {
       "dropped": "willamette_week:20322835@2026-12-10T20:00",
@@ -1226,10 +1170,10 @@
     },
     {
       "dropped": "willamette_week:20423888@2026-12-11T18:30",
-      "kept": "dopdx:17799060",
+      "kept": "dopdx:18069836",
       "start_at": "2026-12-11T18:30:00-08:00",
       "title_dropped": "Can Can's 'Twas the Night Before Nutcracker",
-      "title_kept": "Can Can’s Twas the Night Before Nutcracker",
+      "title_kept": "Can Can's 'Twas the Night Before Nutcracker",
       "venue": "Can Can's Paris Theatre"
     },
     {
@@ -4033,9 +3977,9 @@
       "venue": "Moda Center"
     }
   ],
-  "event_count": 5344,
-  "floor_check": "5344 events against a 5466-event baseline",
-  "generated_at": "2026-12-05T01:58:04+00:00",
+  "event_count": 5268,
+  "floor_check": "5268 events against a 5466-event baseline",
+  "generated_at": "2026-12-05T02:10:42+00:00",
   "problems": [],
   "sources": [
     "calagator",
