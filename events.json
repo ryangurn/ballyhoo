@@ -185,25 +185,6 @@
     },
     {
       "categories": [
-        "civic"
-      ],
-      "id": "oregon_metro:transportation-policy-alternatives-committee-meeting-2026-12-04",
-      "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/transportation-policy-alternatives-committee-meeting-2026-12-04",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "oregon_metro",
-        "name": "Oregon Metro",
-        "url": "https://www.oregonmetro.gov"
-      },
-      "start_at": "2026-12-04T09:00:00-08:00",
-      "title": "Transportation Policy Alternatives Committee meeting"
-    },
-    {
-      "categories": [
         "film"
       ],
       "id": "dopdx:18142673",
@@ -142818,6 +142799,31 @@
     },
     {
       "categories": [
+        "outdoors"
+      ],
+      "id": "oregon_metro:stewardship-day-glendoveer-2027-02-20",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/stewardship-day-glendoveer-2027-02-20",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2027-02-20T10:30:00-08:00",
+      "title": "Stewardship day at Glendoveer",
+      "venue": {
+        "city": "Portland",
+        "latitude": 45.53345,
+        "longitude": -122.51152,
+        "name": "Glendoveer Nature Trail"
+      }
+    },
+    {
+      "categories": [
         "arts"
       ],
       "id": "obt:925",
@@ -158016,5 +158022,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-05T01:53:41+00:00"
+  "generated_at": "2026-12-05T01:58:04+00:00"
 }
