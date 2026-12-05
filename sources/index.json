@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:17:10+00:00",
+  "generated_at": "2026-12-05T15:10:18+00:00",
   "sources": [
     {
       "event_count": 26,
@@ -47,7 +47,7 @@
       "event_count": 11,
       "last_run_at": "2026-12-05T08:41:32+00:00",
       "source_id": "oregon_city_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/oregon_city_farmers_market.json"
     },
     {
@@ -80,9 +80,9 @@
     },
     {
       "event_count": 19,
-      "last_run_at": "2026-12-05T00:35:42+00:00",
+      "last_run_at": "2026-12-05T15:09:38+00:00",
       "source_id": "vancouver_farmers_market",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/vancouver_farmers_market.json"
     },
     {
