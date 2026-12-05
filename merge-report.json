@@ -153,22 +153,6 @@
       "venue": "Keller Auditorium"
     },
     {
-      "dropped": "dopdx:17555761",
-      "kept": "ticketmaster:Z7r9jZ1AAAkPI",
-      "start_at": "2026-12-05T14:00:00-08:00",
-      "title_dropped": "George Balanchine’s The Nutcracker® - Click for showtimes",
-      "title_kept": "Oregon Ballet w/ George Balanchine's The Nutcracker",
-      "venue": "Keller Auditorium"
-    },
-    {
-      "dropped": "dopdx:17555761",
-      "kept": "ticketmaster:Z7r9jZ1AAvzk3",
-      "start_at": "2026-12-05T14:00:00-08:00",
-      "title_dropped": "George Balanchine’s The Nutcracker® - Click for showtimes",
-      "title_kept": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
-      "venue": "Keller Auditorium"
-    },
-    {
       "dropped": "willamette_week:20019942@2026-12-05T14:00",
       "kept": "dopdx:17555761",
       "start_at": "2026-12-05T14:00:00-08:00",
@@ -185,14 +169,6 @@
       "venue": "Newmark Theatre"
     },
     {
-      "dropped": "dopdx:17387403",
-      "kept": "ticketmaster:Z7r9jZ1AAZYvO",
-      "start_at": "2026-12-05T14:00:00-08:00",
-      "title_dropped": "Annie - Click for showtimes",
-      "title_kept": "Annie (Touring)",
-      "venue": "Winningstad Theatre"
-    },
-    {
       "dropped": "willamette_week:19736231@2026-12-05T14:00",
       "kept": "dopdx:17387403",
       "start_at": "2026-12-05T14:00:00-08:00",
@@ -207,14 +183,6 @@
       "title_dropped": "A Rose City Holiday: Shimmering Music for the Season",
       "title_kept": "A Rose City Holiday: Shimmering Music for the Season",
       "venue": "St. Matthew Lutheran Church"
-    },
-    {
-      "dropped": "willamette_week:20169134@2026-12-05T14:00",
-      "kept": "ticketmaster:Z7r9jZ1AAvb33",
-      "start_at": "2026-12-05T14:00:00-08:00",
-      "title_dropped": "Little Shop of Horrors",
-      "title_kept": "Little Shop of Horrors",
-      "venue": "Portland Center Stage"
     },
     {
       "dropped": "willamette_week:20453424@2026-12-05T17:00",
@@ -3977,9 +3945,9 @@
       "venue": "Moda Center"
     }
   ],
-  "event_count": 5255,
-  "floor_check": "5255 events against a 5259-event baseline",
-  "generated_at": "2026-12-05T21:35:21+00:00",
+  "event_count": 5254,
+  "floor_check": "5254 events against a 5259-event baseline",
+  "generated_at": "2026-12-05T22:17:04+00:00",
   "problems": [],
   "sources": [
     "calagator",
