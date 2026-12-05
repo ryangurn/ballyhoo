@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:20:27+00:00",
+  "generated_at": "2026-12-05T08:42:06+00:00",
   "sources": [
     {
       "event_count": 26,
@@ -45,9 +45,9 @@
     },
     {
       "event_count": 11,
-      "last_run_at": "2026-12-04T21:18:59+00:00",
+      "last_run_at": "2026-12-05T08:41:32+00:00",
       "source_id": "oregon_city_farmers_market",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/oregon_city_farmers_market.json"
     },
     {
@@ -68,7 +68,7 @@
       "event_count": 0,
       "last_run_at": "2026-12-05T02:39:52+00:00",
       "source_id": "portland_parks",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/portland_parks.json"
     },
     {
