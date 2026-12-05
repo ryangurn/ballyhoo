@@ -66710,33 +66710,6 @@
     },
     {
       "categories": [
-        "community"
-      ],
-      "id": "willamette_week:20457706@2026-12-15T12:30",
-      "is_all_day": false,
-      "listing_url": "http://www.ci.wilsonville.or.us/Calendar.aspx?EID=2156&month=11&year=2026&day=15&calType=0",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-15T12:30:00-08:00",
-      "summary": "Tuesday, December 15, 2026",
-      "title": "Partners Bridge",
-      "venue": {
-        "address": "Wilsonville City Hall 29799 SW Town Center Loop E",
-        "city": "Wilsonville",
-        "latitude": 45.30471,
-        "longitude": -122.75995,
-        "name": "Event Location"
-      }
-    },
-    {
-      "categories": [
         "arts"
       ],
       "end_at": "2026-12-15T14:30:00-08:00",
@@ -66765,6 +66738,33 @@
         "latitude": 45.3023347,
         "longitude": -122.9777072,
         "name": "Chehalem Cultural Center"
+      }
+    },
+    {
+      "categories": [
+        "community"
+      ],
+      "id": "willamette_week:20457706@2026-12-15T12:30",
+      "is_all_day": false,
+      "listing_url": "http://www.ci.wilsonville.or.us/Calendar.aspx?EID=2156&month=11&year=2026&day=15&calType=0",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-15T12:30:00-08:00",
+      "summary": "Tuesday, December 15, 2026",
+      "title": "Partners Bridge",
+      "venue": {
+        "address": "Wilsonville City Hall 29799 SW Town Center Loop E",
+        "city": "Wilsonville",
+        "latitude": 45.30471,
+        "longitude": -122.75995,
+        "name": "Event Location"
       }
     },
     {
@@ -155507,5 +155507,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-05T08:42:06+00:00"
+  "generated_at": "2026-12-05T10:51:26+00:00"
 }
