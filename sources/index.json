@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T10:57:43+00:00",
+  "generated_at": "2026-12-06T13:22:51+00:00",
   "sources": [
     {
       "event_count": 26,
       "last_run_at": "2026-12-06T07:17:59+00:00",
       "source_id": "calagator",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/calagator.json"
     },
     {
@@ -19,7 +19,7 @@
       "event_count": 3,
       "last_run_at": "2026-12-06T07:20:40+00:00",
       "source_id": "hillsboro_farmers_markets",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/hillsboro_farmers_markets.json"
     },
     {
@@ -72,17 +72,17 @@
       "url": "sources/portland_parks.json"
     },
     {
-      "event_count": 826,
-      "last_run_at": "2026-12-06T03:54:32+00:00",
+      "event_count": 816,
+      "last_run_at": "2026-12-06T13:22:09+00:00",
       "source_id": "ticketmaster",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/ticketmaster.json"
     },
     {
       "event_count": 19,
       "last_run_at": "2026-12-06T05:38:50+00:00",
       "source_id": "vancouver_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/vancouver_farmers_market.json"
     },
     {
