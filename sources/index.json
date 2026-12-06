@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:21:38+00:00",
+  "generated_at": "2026-12-06T19:31:17+00:00",
   "sources": [
     {
       "event_count": 26,
@@ -38,9 +38,9 @@
     },
     {
       "event_count": 50,
-      "last_run_at": "2026-12-06T10:56:44+00:00",
+      "last_run_at": "2026-12-06T19:30:29+00:00",
       "source_id": "obt",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/obt.json"
     },
     {
@@ -75,7 +75,7 @@
       "event_count": 816,
       "last_run_at": "2026-12-06T13:22:09+00:00",
       "source_id": "ticketmaster",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/ticketmaster.json"
     },
     {
