@@ -124106,6 +124106,30 @@
     },
     {
       "categories": [
+        "tech"
+      ],
+      "end_at": "2027-01-16T11:30:00-08:00",
+      "id": "calagator:1250482824",
+      "is_all_day": false,
+      "listing_url": "https://www.meetup.com/pdx-women-coders/events/317494894/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "calagator",
+        "name": "Calagator",
+        "url": "https://calagator.org"
+      },
+      "start_at": "2027-01-16T10:00:00-08:00",
+      "summary": "Join PDX Women Coders for a back-end study session, where we read and discuss Designing Data-Intensive Applications (2nd edition) by Martin Kleppmann. We plan to go over one chapter each session, and we will be meeting every two weeks for 7-8 months to finish the book. Each session, we'll go over that we learned in that chapter, and explore key concepts in distributed systems, data storage, and scalable architecture.\r\n\r\nAt each meeting, a volunteer from the group will walk us through the main topics in the chapter and help facilitate the discussion. A big thank-you to Monika for leading our discussion on Chapter 4: Storage and Retrieval!\r\n\r\nWe hope this will be a good opportunity to learn and connect with fellow engineers. We look forward to learning together!\r\n\r\nSome additional details:\r\n- We are meeting every two weeks @ 10AM PT on Zoom\r\n- The Zoom event link will be shared prior to the event. The link is only visible to event attendees.\r\n- Anyone can attend, regardless of gender, as long as you support our mission\r\n- Reading is not required for attendance (but you'll get more out of this session if you read along 😉)\r\n- The event photo comes from Martin Kleppmann's blog post: Drawing a map of distributed data systems",
+      "title": "PDX Women Coders - Backend & Systems Guild: Designing Data-Intensive Applications [Ch. 4]",
+      "venue": {
+        "name": "Zoom"
+      }
+    },
+    {
+      "categories": [
         "market",
         "food"
       ],
@@ -126283,6 +126307,30 @@
         "latitude": 45.5128932,
         "longitude": -122.6853859,
         "name": "PSU Farmers Market"
+      }
+    },
+    {
+      "categories": [
+        "tech"
+      ],
+      "end_at": "2027-01-30T11:30:00-08:00",
+      "id": "calagator:1250482823",
+      "is_all_day": false,
+      "listing_url": "https://www.meetup.com/pdx-women-coders/events/317729035/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "calagator",
+        "name": "Calagator",
+        "url": "https://calagator.org"
+      },
+      "start_at": "2027-01-30T10:00:00-08:00",
+      "summary": "Join PDX Women Coders for a back-end study session, where we read and discuss Designing Data-Intensive Applications (2nd edition) by Martin Kleppmann. We plan to go over one chapter each session, and we will be meeting every two weeks for 7-8 months to finish the book. Each session, we'll go over that we learned in that chapter, and explore key concepts in distributed systems, data storage, and scalable architecture.\r\n\r\nAt each meeting, a volunteer from the group will walk us through the main topics in the chapter and help facilitate the discussion. A big thank-you to Anya for leading our discussion on Chapter 5: Encoding and Evolution!\r\n\r\nWe hope this will be a good opportunity to learn and connect with fellow engineers. We look forward to learning together!\r\n\r\nSome additional details:\r\n- We are meeting every two weeks @ 10AM PT on Zoom\r\n- The Zoom event link will be shared prior to the event. The link is only visible to event attendees.\r\n- Anyone can attend, regardless of gender, as long as you support our mission\r\n- Reading is not required for attendance (but you'll get more out of this session if you read along 😉)\r\n- The event photo comes from Martin Kleppmann's blog post: Drawing a map of distributed data systems",
+      "title": "PDX Women Coders - Backend & Systems Guild: Designing Data-Intensive Applications [Ch. 5]",
+      "venue": {
+        "name": "Zoom"
       }
     },
     {
@@ -145316,5 +145364,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-06T22:01:24+00:00"
+  "generated_at": "2026-12-06T23:16:00+00:00"
 }
