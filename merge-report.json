@@ -129,22 +129,6 @@
       "venue": "Portland Center Stage"
     },
     {
-      "dropped": "obt:854",
-      "kept": "ticketmaster:Z7r9jZ1AAAkPt",
-      "start_at": "2026-12-05T19:30:00-08:00",
-      "title_dropped": "George Balanchine's The Nutcracker",
-      "title_kept": "Oregon Ballet w/ George Balanchine's The Nutcracker",
-      "venue": "Keller Auditorium"
-    },
-    {
-      "dropped": "obt:854",
-      "kept": "ticketmaster:Z7r9jZ1AAvzkK",
-      "start_at": "2026-12-05T19:30:00-08:00",
-      "title_dropped": "George Balanchine's The Nutcracker",
-      "title_kept": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
-      "venue": "Keller Auditorium"
-    },
-    {
       "dropped": "obt:832",
       "kept": "dopdx:17555762",
       "start_at": "2026-12-06T14:00:00-08:00",
@@ -3609,9 +3593,9 @@
       "venue": "Showdown Saloon"
     }
   ],
-  "event_count": 4935,
-  "floor_check": "4935 events against a 5256-event baseline",
-  "generated_at": "2026-12-06T02:48:23+00:00",
+  "event_count": 4928,
+  "floor_check": "4928 events against a 5256-event baseline",
+  "generated_at": "2026-12-06T03:55:17+00:00",
   "problems": [],
   "sources": [
     "calagator",
