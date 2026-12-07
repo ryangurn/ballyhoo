@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T03:45:23+00:00",
+  "generated_at": "2026-12-07T05:59:47+00:00",
   "sources": [
     {
       "event_count": 28,
       "last_run_at": "2026-12-06T23:15:25+00:00",
       "source_id": "calagator",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/calagator.json"
     },
     {
@@ -79,8 +79,8 @@
       "url": "sources/ticketmaster.json"
     },
     {
-      "event_count": 19,
-      "last_run_at": "2026-12-06T23:52:42+00:00",
+      "event_count": 18,
+      "last_run_at": "2026-12-07T05:59:04+00:00",
       "source_id": "vancouver_farmers_market",
       "status": "ok",
       "url": "sources/vancouver_farmers_market.json"
