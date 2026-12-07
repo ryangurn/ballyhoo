@@ -480,6 +480,25 @@
     },
     {
       "categories": [
+        "civic"
+      ],
+      "id": "oregon_metro:oregon-zoo-bond-oversight-committee-meeting-2026-12-18",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/oregon-zoo-bond-oversight-committee-meeting-2026-12-18",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2026-12-18T10:00:00-08:00",
+      "title": "Oregon Zoo Bond Oversight Committee meeting"
+    },
+    {
+      "categories": [
         "outdoors"
       ],
       "id": "oregon_metro:free-parking-day-metro-parks-2027-01-01",
@@ -3856,7 +3875,7 @@
       }
     }
   ],
-  "generated_at": "2026-12-07T08:45:07+00:00",
+  "generated_at": "2026-12-07T23:03:29+00:00",
   "source_id": "oregon_metro",
   "status": "ok"
 }
