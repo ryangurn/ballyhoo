@@ -3137,46 +3137,6 @@
       "venue": "Hillsdale Farmers Market"
     },
     {
-      "dropped": "obt:832",
-      "kept": "ticketmaster:Z7r9jZ1AAAkPY",
-      "start_at": "2026-12-06T14:00:00-08:00",
-      "title_dropped": "George Balanchine's The Nutcracker",
-      "title_kept": "Oregon Ballet w/ George Balanchine's The Nutcracker",
-      "venue": "Keller Auditorium"
-    },
-    {
-      "dropped": "obt:832",
-      "kept": "ticketmaster:Z7r9jZ1AAvzkf",
-      "start_at": "2026-12-06T14:00:00-08:00",
-      "title_dropped": "George Balanchine's The Nutcracker",
-      "title_kept": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
-      "venue": "Keller Auditorium"
-    },
-    {
-      "dropped": "willamette_week:20019942@2026-12-06T14:00",
-      "kept": "obt:832",
-      "start_at": "2026-12-06T14:00:00-08:00",
-      "title_dropped": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
-      "title_kept": "George Balanchine's The Nutcracker",
-      "venue": "Keller Auditorium"
-    },
-    {
-      "dropped": "willamette_week:19736231@2026-12-06T14:00",
-      "kept": "ticketmaster:Z7r9jZ1AAZYvN",
-      "start_at": "2026-12-06T14:00:00-08:00",
-      "title_dropped": "Annie",
-      "title_kept": "Annie (Touring)",
-      "venue": "Winningstad Theatre"
-    },
-    {
-      "dropped": "willamette_week:20169134@2026-12-06T14:00",
-      "kept": "ticketmaster:Z7r9jZ1AAvb3Z",
-      "start_at": "2026-12-06T14:00:00-08:00",
-      "title_dropped": "Little Shop of Horrors",
-      "title_kept": "Little Shop of Horrors",
-      "venue": "Portland Center Stage"
-    },
-    {
       "dropped": "willamette_week:18798133@2026-12-06T19:00",
       "kept": "ticketmaster:rZ7HnEZ1Afx6ZS",
       "start_at": "2026-12-06T19:00:00-08:00",
@@ -3279,6 +3239,30 @@
       "title_dropped": "Little Shop of Horrors",
       "title_kept": "Little Shop of Horrors",
       "venue": "Portland Center Stage"
+    },
+    {
+      "dropped": "willamette_week:19736231@2026-12-06T14:00",
+      "kept": "ticketmaster:Z7r9jZ1AAZYvN",
+      "start_at": "2026-12-06T14:00:00-08:00",
+      "title_dropped": "Annie",
+      "title_kept": "Annie (Touring)",
+      "venue": "Winningstad Theatre"
+    },
+    {
+      "dropped": "willamette_week:20169134@2026-12-06T14:00",
+      "kept": "ticketmaster:Z7r9jZ1AAvb3Z",
+      "start_at": "2026-12-06T14:00:00-08:00",
+      "title_dropped": "Little Shop of Horrors",
+      "title_kept": "Little Shop of Horrors",
+      "venue": "Portland Center Stage"
+    },
+    {
+      "dropped": "willamette_week:20019942@2026-12-06T14:00",
+      "kept": "ticketmaster:Z7r9jZ1AAAkPY",
+      "start_at": "2026-12-06T14:00:00-08:00",
+      "title_dropped": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
+      "title_kept": "Oregon Ballet w/ George Balanchine's The Nutcracker",
+      "venue": "Keller Auditorium"
     },
     {
       "dropped": "willamette_week:20019933@2026-12-06T18:00",
@@ -3449,9 +3433,9 @@
       "venue": "Showdown Saloon"
     }
   ],
-  "event_count": 4872,
-  "floor_check": "4872 events against a 4924-event baseline",
-  "generated_at": "2026-12-07T00:41:53+00:00",
+  "event_count": 4871,
+  "floor_check": "4871 events against a 4924-event baseline",
+  "generated_at": "2026-12-07T01:30:31+00:00",
   "problems": [],
   "sources": [
     "calagator",
