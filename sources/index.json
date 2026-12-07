@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:39:47+00:00",
+  "generated_at": "2026-12-07T00:41:53+00:00",
   "sources": [
     {
       "event_count": 28,
@@ -9,10 +9,10 @@
       "url": "sources/calagator.json"
     },
     {
-      "event_count": 994,
-      "last_run_at": "2026-12-06T18:09:20+00:00",
+      "event_count": 923,
+      "last_run_at": "2026-12-07T00:34:15+00:00",
       "source_id": "dopdx",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/dopdx.json"
     },
     {
