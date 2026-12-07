@@ -5,39 +5,6 @@
         "market",
         "food"
       ],
-      "end_at": "2026-12-05T14:00:00-08:00",
-      "id": "portland_farmers_market:psu-farmers-market-2026-2@2026-12-05",
-      "image_url": "https://www.portlandfarmersmarket.org/wp-content/uploads/2023/05/PSU-winter-2023.jpg",
-      "is_all_day": false,
-      "listing_url": "https://www.portlandfarmersmarket.org/event/psu-farmers-market-2026-2/2026-12-05/",
-      "organizer": "Portland Farmers Market",
-      "price": {
-        "currency": "USD",
-        "is_free": true,
-        "max": 0.0,
-        "min": 0.0
-      },
-      "source": {
-        "id": "portland_farmers_market",
-        "name": "Portland Farmers Market",
-        "url": "https://www.portlandfarmersmarket.org"
-      },
-      "start_at": "2026-12-05T09:00:00-08:00",
-      "summary": "Our year-round flagship farmers market at Portland State University average 90 local farmers and food producers every Saturday.",
-      "title": "PSU Farmers Market",
-      "venue": {
-        "address": "SW Park & Montgomery",
-        "city": "Portland",
-        "latitude": 45.5128932,
-        "longitude": -122.6853859,
-        "name": "PSU Farmers Market"
-      }
-    },
-    {
-      "categories": [
-        "market",
-        "food"
-      ],
       "end_at": "2026-12-12T14:00:00-08:00",
       "id": "portland_farmers_market:psu-farmers-market-2026-2@2026-12-12",
       "image_url": "https://www.portlandfarmersmarket.org/wp-content/uploads/2023/05/PSU-winter-2023.jpg",
@@ -529,7 +496,7 @@
       }
     }
   ],
-  "generated_at": "2026-12-06T20:22:39+00:00",
+  "generated_at": "2026-12-07T07:54:21+00:00",
   "source_id": "portland_farmers_market",
   "status": "ok"
 }
