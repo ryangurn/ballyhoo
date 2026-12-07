@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-07T11:42:31+00:00",
+  "generated_at": "2026-12-07T15:09:02+00:00",
   "sources": [
     {
       "event_count": 28,
       "last_run_at": "2026-12-07T07:52:10+00:00",
       "source_id": "calagator",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/calagator.json"
     },
     {
       "event_count": 923,
       "last_run_at": "2026-12-07T08:54:05+00:00",
       "source_id": "dopdx",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/dopdx.json"
     },
     {
       "event_count": 3,
       "last_run_at": "2026-12-07T07:55:22+00:00",
       "source_id": "hillsboro_farmers_markets",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/hillsboro_farmers_markets.json"
     },
     {
       "event_count": 9,
       "last_run_at": "2026-12-07T08:45:06+00:00",
       "source_id": "hollywood_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/hollywood_farmers_market.json"
     },
     {
       "event_count": 16,
       "last_run_at": "2026-12-07T08:42:18+00:00",
       "source_id": "neighborhood_markets",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/neighborhood_markets.json"
     },
     {
@@ -54,35 +54,35 @@
       "event_count": 179,
       "last_run_at": "2026-12-07T08:45:07+00:00",
       "source_id": "oregon_metro",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/oregon_metro.json"
     },
     {
       "event_count": 15,
       "last_run_at": "2026-12-07T07:54:21+00:00",
       "source_id": "portland_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/portland_farmers_market.json"
     },
     {
       "event_count": 0,
       "last_run_at": "2026-12-07T08:56:53+00:00",
       "source_id": "portland_parks",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/portland_parks.json"
     },
     {
-      "event_count": 806,
-      "last_run_at": "2026-12-07T03:24:24+00:00",
+      "event_count": 797,
+      "last_run_at": "2026-12-07T15:08:14+00:00",
       "source_id": "ticketmaster",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/ticketmaster.json"
     },
     {
       "event_count": 18,
       "last_run_at": "2026-12-07T05:59:04+00:00",
       "source_id": "vancouver_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/vancouver_farmers_market.json"
     },
     {
