@@ -665,22 +665,6 @@
       "venue": "Aladdin Theater"
     },
     {
-      "dropped": "dopdx:17586126",
-      "kept": "ticketmaster:Z7r9jZ1A7J6jJ",
-      "start_at": "2026-12-11T20:00:00-08:00",
-      "title_dropped": "Christmas with CeCe Winans",
-      "title_kept": "Christmas with CeCe Winans featuring Angie Winans & Debbie Winans",
-      "venue": "Arlene Schnitzer Concert Hall"
-    },
-    {
-      "dropped": "willamette_week:19449710@2026-12-11T20:00",
-      "kept": "dopdx:17586126",
-      "start_at": "2026-12-11T20:00:00-08:00",
-      "title_dropped": "Christmas with CeCe Winans featuring Angie Winans & Debbie Winans",
-      "title_kept": "Christmas with CeCe Winans",
-      "venue": "Arlene Schnitzer Concert Hall"
-    },
-    {
       "dropped": "dopdx:17637717",
       "kept": "ticketmaster:rZ7HnEZ1AfaE1f",
       "start_at": "2026-12-11T20:00:00-08:00",
@@ -695,6 +679,22 @@
       "title_dropped": "MARK GUILIANA",
       "title_kept": "Mark Guiliana",
       "venue": "Jack London Revue"
+    },
+    {
+      "dropped": "dopdx:17586126",
+      "kept": "ticketmaster:Z7r9jZ1A7J6jJ",
+      "start_at": "2026-12-11T20:00:00-08:00",
+      "title_dropped": "Christmas with CeCe Winans",
+      "title_kept": "Christmas with CeCe Winans featuring Angie Winans & Debbie Winans",
+      "venue": "Arlene Schnitzer Concert Hall"
+    },
+    {
+      "dropped": "willamette_week:19449710@2026-12-11T20:00",
+      "kept": "dopdx:17586126",
+      "start_at": "2026-12-11T20:00:00-08:00",
+      "title_dropped": "Christmas with CeCe Winans featuring Angie Winans & Debbie Winans",
+      "title_kept": "Christmas with CeCe Winans",
+      "venue": "Arlene Schnitzer Concert Hall"
     },
     {
       "dropped": "willamette_week:20098479@2026-12-11T20:00",
@@ -3345,9 +3345,9 @@
       "venue": "Showdown Saloon"
     }
   ],
-  "event_count": 4734,
-  "floor_check": "4734 events against a 4732-event baseline",
-  "generated_at": "2026-12-07T23:18:14+00:00",
+  "event_count": 4759,
+  "floor_check": "4759 events against a 4732-event baseline",
+  "generated_at": "2026-12-07T23:21:08+00:00",
   "problems": [],
   "sources": [
     "calagator",
