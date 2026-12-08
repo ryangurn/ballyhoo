@@ -129,14 +129,6 @@
       "venue": "Portland Center Stage"
     },
     {
-      "dropped": "dopdx:17831369",
-      "kept": "ticketmaster:Z7r9jZ1AAvE-z",
-      "start_at": "2026-12-07T18:30:00-08:00",
-      "title_dropped": "Taylor Tomlinson",
-      "title_kept": "Taylor Tomlinson",
-      "venue": "Helium Comedy Club - Portland"
-    },
-    {
       "dropped": "dopdx:17255428",
       "kept": "ticketmaster:Z7r9jZ1AAvNx4",
       "start_at": "2026-12-08T19:00:00-08:00",
@@ -1249,14 +1241,6 @@
       "venue": "Hawthorne Theatre"
     },
     {
-      "dropped": "dopdx:17533416",
-      "kept": "ticketmaster:rZ7HnEZ1AfF8f0",
-      "start_at": "2026-12-13T19:30:00-08:00",
-      "title_dropped": "Maria Mazzotta",
-      "title_kept": "MARIA MAZZOTTA with Andrea Algieri",
-      "venue": "Jack London Revue"
-    },
-    {
       "dropped": "willamette_week:19449711@2026-12-13T19:30",
       "kept": "dopdx:17533416",
       "start_at": "2026-12-13T19:30:00-08:00",
@@ -1829,7 +1813,7 @@
       "kept": "ticketmaster:rZ7HnEZ1A4eKZd",
       "start_at": "2026-12-19T18:00:00-08:00",
       "title_dropped": "FOR THE FOSTERS FEST with Portugal. The Man",
-      "title_kept": "FOR THE FOSTERS FEST with Portugal. The Man (special performance), Beautiful Freaks, Lord Lawrence, 2NDSON, Wayne Grey, & more",
+      "title_kept": "FOR THE FOSTERS FEST with John Gourley of Portugal. The Man (special performance), Beautiful Freaks, Lord Lawrence, 2NDSON, Wayne Grey, & more",
       "venue": "Star Theater"
     },
     {
@@ -3225,6 +3209,14 @@
       "venue": "Veterans Memorial Coliseum"
     },
     {
+      "dropped": "willamette_week:19469867@2027-01-03T21:00",
+      "kept": "ticketmaster:rZ7HnEZ1AfPw7d",
+      "start_at": "2027-01-03T21:00:00-08:00",
+      "title_dropped": "CHURCH OF HIVE",
+      "title_kept": "CHURCH OF HIVE",
+      "venue": "Star Theater"
+    },
+    {
       "dropped": "willamette_week:19679625@2027-01-04T19:00",
       "kept": "ticketmaster:vvG1HZ_83qdzHH",
       "start_at": "2027-01-04T19:00:00-08:00",
@@ -3297,9 +3289,9 @@
       "venue": "Keller Auditorium"
     }
   ],
-  "event_count": 4740,
-  "floor_check": "4740 events against a 4732-event baseline",
-  "generated_at": "2026-12-08T02:44:45+00:00",
+  "event_count": 4744,
+  "floor_check": "4744 events against a 4732-event baseline",
+  "generated_at": "2026-12-08T04:19:40+00:00",
   "problems": [],
   "sources": [
     "calagator",
