@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-08T19:15:55+00:00",
+  "generated_at": "2026-12-08T20:17:48+00:00",
   "sources": [
     {
       "event_count": 28,
-      "last_run_at": "2026-12-08T07:36:21+00:00",
+      "last_run_at": "2026-12-08T20:17:09+00:00",
       "source_id": "calagator",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/calagator.json"
     },
     {
@@ -89,7 +89,7 @@
       "event_count": 3070,
       "last_run_at": "2026-12-08T13:21:33+00:00",
       "source_id": "willamette_week",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/willamette_week.json"
     }
   ]
