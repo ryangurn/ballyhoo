@@ -129,76 +129,12 @@
       "venue": "Portland Center Stage"
     },
     {
-      "dropped": "willamette_week:19185833@2026-12-07T16:30",
-      "kept": "dopdx:17475442",
-      "start_at": "2026-12-07T16:30:00-08:00",
-      "title_dropped": "Foundations of Acting for Teens",
-      "title_kept": "Foundations of Acting for Teens",
-      "venue": "100 Lives Theatre"
-    },
-    {
       "dropped": "dopdx:17831369",
       "kept": "ticketmaster:Z7r9jZ1AAvE-z",
       "start_at": "2026-12-07T18:30:00-08:00",
       "title_dropped": "Taylor Tomlinson",
       "title_kept": "Taylor Tomlinson",
       "venue": "Helium Comedy Club - Portland"
-    },
-    {
-      "dropped": "willamette_week:19867868@2026-12-07T18:30",
-      "kept": "dopdx:17831369",
-      "start_at": "2026-12-07T18:30:00-08:00",
-      "title_dropped": "Special Event: Taylor Tomlinson",
-      "title_kept": "Taylor Tomlinson",
-      "venue": "Helium Comedy Club"
-    },
-    {
-      "dropped": "willamette_week:20170050@2026-12-07T18:30",
-      "kept": "dopdx:17523921",
-      "start_at": "2026-12-07T19:00:00-08:00",
-      "title_dropped": "Father of Peace",
-      "title_kept": "Father Of Peace – The Year Of Madness & The Mystery Century Tour",
-      "venue": "Holocene"
-    },
-    {
-      "dropped": "willamette_week:20517809@2026-12-07T19:00",
-      "kept": "dopdx:18121088",
-      "start_at": "2026-12-07T19:00:00-08:00",
-      "title_dropped": "Sleigh Rides on the Explorer",
-      "title_kept": "Sleigh Rides on the Explorer",
-      "venue": "Caruthers Landing Dock"
-    },
-    {
-      "dropped": "willamette_week:20591371@2026-12-07T19:00",
-      "kept": "dopdx:18158795",
-      "start_at": "2026-12-07T19:00:00-08:00",
-      "title_dropped": "Christmas Ship Dinner Cruise",
-      "title_kept": "Christmas Ship Dinner Cruise",
-      "venue": "Salmon Springs Dock"
-    },
-    {
-      "dropped": "willamette_week:19442195@2026-12-07T19:00",
-      "kept": "ticketmaster:rZ7HnEZ1AfGf0V",
-      "start_at": "2026-12-07T19:00:00-08:00",
-      "title_dropped": "Square Dancing / KARAOKE @ 9:30",
-      "title_kept": "Square Dancing w/ Caller Steph Noll / KARAOKE @ 9:30",
-      "venue": "Showdown Saloon"
-    },
-    {
-      "dropped": "willamette_week:19579503@2026-12-07T19:30",
-      "kept": "ticketmaster:Z7r9jZ1A7PIa8",
-      "start_at": "2026-12-07T19:30:00-08:00",
-      "title_dropped": "Tiny Habits w/ Marie Dresselhuis",
-      "title_kept": "Tiny Habits w/ Marie Dresselhuis",
-      "venue": "Wonder Ballroom"
-    },
-    {
-      "dropped": "willamette_week:17586570@2026-12-07T21:00",
-      "kept": "ticketmaster:rZ7HnEZ1AKPw8f",
-      "start_at": "2026-12-07T21:00:00-08:00",
-      "title_dropped": "Karaoke From Hell at Dante's Caffe Italiano",
-      "title_kept": "KARAOKE FROM HELL",
-      "venue": "Dante's"
     },
     {
       "dropped": "dopdx:17255428",
@@ -3201,14 +3137,6 @@
       "venue": "Portland Center Stage"
     },
     {
-      "dropped": "willamette_week:20428646@2026-12-07T20:00",
-      "kept": "dopdx:17985203",
-      "start_at": "2026-12-07T20:30:00-08:00",
-      "title_dropped": "The National Forest",
-      "title_kept": "The National Forest",
-      "venue": "Kelly's Olympian"
-    },
-    {
       "dropped": "willamette_week:18893389@2026-12-19T23:30",
       "kept": "ticketmaster:rZ7HnEZ1Afv307",
       "start_at": "2026-12-19T23:30:00-08:00",
@@ -3343,11 +3271,35 @@
       "title_dropped": "Madam Cooper's Country Cabaret",
       "title_kept": "Madam Cooper's Country Cabaret",
       "venue": "Showdown Saloon"
+    },
+    {
+      "dropped": "willamette_week:18893395@2027-01-07T19:00",
+      "kept": "ticketmaster:rZ7HnEZ1A4vJOd",
+      "start_at": "2027-01-07T19:00:00-08:00",
+      "title_dropped": "CHUCK ISRAELS JAZZ ORCH - Jazz Titan Thursdays",
+      "title_kept": "CHUCK ISRAELS JAZZ ORCH - Jazz Titan Thursdays",
+      "venue": "Jack London Revue"
+    },
+    {
+      "dropped": "willamette_week:18235591@2027-01-07T19:30",
+      "kept": "ticketmaster:Z7r9jZ1A7J7OZ",
+      "start_at": "2027-01-07T19:30:00-08:00",
+      "title_dropped": "Shostakovich & Rachmaninoff",
+      "title_kept": "Oregon Symphony presents Shostakovich & Rachmaninoff",
+      "venue": "Arlene Schnitzer Concert Hall"
+    },
+    {
+      "dropped": "willamette_week:17962710@2027-01-07T19:30",
+      "kept": "ticketmaster:Z7r9jZ1A7-z-s",
+      "start_at": "2027-01-07T19:30:00-08:00",
+      "title_dropped": "Disney Beauty and the Beast",
+      "title_kept": "Beauty And The Beast (Touring)",
+      "venue": "Keller Auditorium"
     }
   ],
-  "event_count": 4759,
-  "floor_check": "4759 events against a 4732-event baseline",
-  "generated_at": "2026-12-08T01:53:26+00:00",
+  "event_count": 4740,
+  "floor_check": "4740 events against a 4732-event baseline",
+  "generated_at": "2026-12-08T02:12:47+00:00",
   "problems": [],
   "sources": [
     "calagator",
