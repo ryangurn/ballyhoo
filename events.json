@@ -269,56 +269,6 @@
     },
     {
       "categories": [
-        "civic"
-      ],
-      "id": "oregon_metro:metro-council-work-session-2026-12-08",
-      "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/metro-council-work-session-2026-12-08",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "oregon_metro",
-        "name": "Oregon Metro",
-        "url": "https://www.oregonmetro.gov"
-      },
-      "start_at": "2026-12-08T11:00:00-08:00",
-      "title": "Metro Council work session",
-      "venue": {
-        "city": "Portland",
-        "latitude": 45.527,
-        "longitude": -122.66024,
-        "name": "Metro Regional Center"
-      }
-    },
-    {
-      "categories": [
-        "civic"
-      ],
-      "id": "oregon_metro:transit-oriented-development-steering-committee-meeting-2026-12-08",
-      "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/transit-oriented-development-steering-committee-meeting-2026-12-08",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "oregon_metro",
-        "name": "Oregon Metro",
-        "url": "https://www.oregonmetro.gov"
-      },
-      "start_at": "2026-12-08T15:00:00-08:00",
-      "title": "Transit-Oriented Development Steering Committee meeting",
-      "venue": {
-        "city": "Portland",
-        "latitude": 45.527,
-        "longitude": -122.66024,
-        "name": "Metro Regional Center"
-      }
-    },
-    {
-      "categories": [
         "film"
       ],
       "end_at": "2026-12-08T18:45:00-08:00",
@@ -428,25 +378,6 @@
         "longitude": -122.694307,
         "name": "Cinema 21 Theater"
       }
-    },
-    {
-      "categories": [
-        "civic"
-      ],
-      "id": "oregon_metro:community-led-sponsorships-workshop-2026-12-08-1",
-      "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/community-led-sponsorships-workshop-2026-12-08-1",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "oregon_metro",
-        "name": "Oregon Metro",
-        "url": "https://www.oregonmetro.gov"
-      },
-      "start_at": "2026-12-08T16:00:00-08:00",
-      "title": "Community-led sponsorships workshop"
     },
     {
       "categories": [
@@ -116103,6 +116034,25 @@
     },
     {
       "categories": [
+        "community"
+      ],
+      "id": "oregon_metro:regional-travel-options-general-grants-info-session-2027-01-15",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/regional-travel-options-general-grants-info-session-2027-01-15",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2027-01-15T10:00:00-08:00",
+      "title": "Regional Travel Options general grants info session"
+    },
+    {
+      "categories": [
         "arts"
       ],
       "id": "ticketmaster:vvG1HZ_phqP_nl",
@@ -130356,13 +130306,7 @@
         "url": "https://www.oregonmetro.gov"
       },
       "start_at": "2027-04-15T07:30:00-07:00",
-      "title": "Joint Policy Advisory Committee on Transportation meeting",
-      "venue": {
-        "city": "Portland",
-        "latitude": 45.527,
-        "longitude": -122.66024,
-        "name": "Metro Regional Center"
-      }
+      "title": "Joint Policy Advisory Committee on Transportation meeting"
     },
     {
       "categories": [
@@ -138305,5 +138249,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-09T05:35:56+00:00"
+  "generated_at": "2026-12-09T05:58:54+00:00"
 }
