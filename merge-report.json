@@ -17,6 +17,14 @@
       "venue": "Hawthorne Theatre"
     },
     {
+      "dropped": "willamette_week:20377411@2026-12-10T17:30",
+      "kept": "dopdx:17770440",
+      "start_at": "2026-12-10T17:30:00-08:00",
+      "title_dropped": "Michael Allen Harrison's Christmas at The Reser",
+      "title_kept": "Michael Allen Harrison’s Christmas at The Reser",
+      "venue": "Patricia Reser Center for the Arts"
+    },
+    {
       "dropped": "willamette_week:17914670@2026-12-12T10:00",
       "kept": "dopdx:17025045",
       "start_at": "2026-12-12T10:00:00-08:00",
@@ -199,14 +207,6 @@
       "title_dropped": "Whiskey Wednesday with Intermediate Two-Step Lessons and The Spare Parts",
       "title_kept": "Whiskey Wednesday with Intermediate Two-Step Lessons and The Spare Parts",
       "venue": "Showdown Saloon"
-    },
-    {
-      "dropped": "willamette_week:20377411@2026-12-10T17:30",
-      "kept": "dopdx:17770440",
-      "start_at": "2026-12-10T17:30:00-08:00",
-      "title_dropped": "Michael Allen Harrison's Christmas at The Reser",
-      "title_kept": "Michael Allen Harrison’s Christmas at The Reser",
-      "venue": "Patricia Reser Center for the Arts"
     },
     {
       "dropped": "willamette_week:20306931@2026-12-10T19:00",
@@ -3273,9 +3273,9 @@
       "venue": "Showdown Saloon"
     }
   ],
-  "event_count": 4693,
-  "floor_check": "4693 events against a 4734-event baseline",
-  "generated_at": "2026-12-09T03:41:42+00:00",
+  "event_count": 4692,
+  "floor_check": "4692 events against a 4728-event baseline",
+  "generated_at": "2026-12-09T05:35:56+00:00",
   "problems": [],
   "sources": [
     "calagator",
