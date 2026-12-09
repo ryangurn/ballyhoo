@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:44:26+00:00",
+  "generated_at": "2026-12-09T22:47:24+00:00",
   "sources": [
     {
       "event_count": 27,
@@ -37,10 +37,10 @@
       "url": "sources/neighborhood_markets.json"
     },
     {
-      "event_count": 46,
-      "last_run_at": "2026-12-09T07:12:04+00:00",
+      "event_count": 43,
+      "last_run_at": "2026-12-09T22:46:28+00:00",
       "source_id": "obt",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/obt.json"
     },
     {
@@ -75,7 +75,7 @@
       "event_count": 810,
       "last_run_at": "2026-12-09T16:29:22+00:00",
       "source_id": "ticketmaster",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/ticketmaster.json"
     },
     {
