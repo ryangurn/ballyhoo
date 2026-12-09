@@ -2,6 +2,33 @@
   "events": [
     {
       "categories": [
+        "community"
+      ],
+      "id": "willamette_week:19514571@2026-12-09T00:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/PUYzW5rx3E-jeE4sYBxH3A.large.png",
+      "is_all_day": true,
+      "listing_url": "https://www.portland.gov/events/bids",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-09T00:00:00-08:00",
+      "title": "Bids and proposals",
+      "venue": {
+        "address": "Events Past events Past meetings and hearings Open bids and proposals Displaying 1 - 10 of 10 Search bids and proposals Services 2246180914 Merchant Services and Payment Gateway Services June 8, 2026 through- August 17, 2026 Label: Bids and proposals Construction 2271748034 CBWTP Process Heating Replacement June 24, 2026 through- August 4, 2026 Label: Bids and proposals Services 2272064176",
+        "city": "Portland",
+        "latitude": 45.52345,
+        "longitude": -122.67621,
+        "name": "Event menu"
+      }
+    },
+    {
+      "categories": [
         "food"
       ],
       "id": "willamette_week:20534358@2026-12-09T00:00",
@@ -445,34 +472,6 @@
     },
     {
       "categories": [
-        "family"
-      ],
-      "end_at": "2026-12-09T10:30:00-08:00",
-      "id": "willamette_week:19355809@2026-12-09T09:30",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cd4d3735-2f32-495a-b3c2-96d7747b501c.large.png",
-      "is_all_day": false,
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-09T09:30:00-08:00",
-      "summary": "Enjoy bilingual fun stories, songs, and activities perfect for active and curious minds! ¡Disfruta de divertidas historias, canciones y actividades bilingües perfectas para mentes activas y curiosas! https://or-cornelius.civicplus.com/calendar.aspx?EID=2556",
-      "title": "Bilingual Family Storytime | Hora de cuentos bilingües para la familia",
-      "venue": {
-        "address": "1370 N Adair St",
-        "city": "Cornelius",
-        "latitude": 45.5197386178146,
-        "longitude": -123.05865727043835,
-        "name": "Cornelius Public Library"
-      }
-    },
-    {
-      "categories": [
         "civic"
       ],
       "id": "willamette_week:19512654@2026-12-09T09:30",
@@ -497,6 +496,34 @@
         "latitude": 45.515007,
         "longitude": -122.679101,
         "name": "City Council Chambers"
+      }
+    },
+    {
+      "categories": [
+        "family"
+      ],
+      "end_at": "2026-12-09T10:30:00-08:00",
+      "id": "willamette_week:19355809@2026-12-09T09:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cd4d3735-2f32-495a-b3c2-96d7747b501c.large.png",
+      "is_all_day": false,
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-09T09:30:00-08:00",
+      "summary": "Enjoy bilingual fun stories, songs, and activities perfect for active and curious minds! ¡Disfruta de divertidas historias, canciones y actividades bilingües perfectas para mentes activas y curiosas! https://or-cornelius.civicplus.com/calendar.aspx?EID=2556",
+      "title": "Bilingual Family Storytime | Hora de cuentos bilingües para la familia",
+      "venue": {
+        "address": "1370 N Adair St",
+        "city": "Cornelius",
+        "latitude": 45.5197386178146,
+        "longitude": -123.05865727043835,
+        "name": "Cornelius Public Library"
       }
     },
     {
@@ -1392,6 +1419,34 @@
     },
     {
       "categories": [
+        "civic"
+      ],
+      "id": "willamette_week:19512655@2026-12-09T14:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/2e0e8299-23ce-4db7-b413-87b88228110a.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.portland.gov/auditor/council-clerk/events/2026/12/9/city-council-work-session",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-09T14:00:00-08:00",
+      "summary": "Revenue Forecast \\+ Expenses \\+ Guidance",
+      "title": "City Council Work Session",
+      "venue": {
+        "address": "1221 SW Fourth Avenue",
+        "city": "Portland",
+        "latitude": 45.515007,
+        "longitude": -122.679101,
+        "name": "City Council Chambers"
+      }
+    },
+    {
+      "categories": [
         "film"
       ],
       "end_at": "2026-12-09T20:00:00-08:00",
@@ -1420,34 +1475,6 @@
         "latitude": 45.5262374878,
         "longitude": -122.6417236328,
         "name": "Pairings Portland Wine Shop"
-      }
-    },
-    {
-      "categories": [
-        "civic"
-      ],
-      "id": "willamette_week:19512655@2026-12-09T14:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/2e0e8299-23ce-4db7-b413-87b88228110a.large.png",
-      "is_all_day": false,
-      "listing_url": "https://www.portland.gov/auditor/council-clerk/events/2026/12/9/city-council-work-session",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-09T14:00:00-08:00",
-      "summary": "Revenue Forecast \\+ Expenses \\+ Guidance",
-      "title": "City Council Work Session",
-      "venue": {
-        "address": "1221 SW Fourth Avenue",
-        "city": "Portland",
-        "latitude": 45.515007,
-        "longitude": -122.679101,
-        "name": "City Council Chambers"
       }
     },
     {
@@ -3942,6 +3969,61 @@
     },
     {
       "categories": [
+        "food"
+      ],
+      "id": "willamette_week:20463551@2026-12-10T00:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/oVIrTvaelUSm8e6f5i-N-Q.large.png",
+      "is_all_day": true,
+      "listing_url": "https://www.willamettewines.com/event/thursday-night-dinner-at-tumwater-vineyard/32092/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-10T00:00:00-08:00",
+      "summary": "Join us at Tumwater Vineyard for Thursday Night Dinner, with a Pacific Northwest classic of salmon and Pinot Noir. Pomegranate-glazed salmon served with garlic and herb couscous and maple-roasted Brussels sprouts, paired with the 2021 DDL Pinot Noir. Light bites, wine by the glass or bottle, beer, cider, and non-alcoholic options are also available. Reservations recommended.",
+      "title": "Thursday Night Dinner at Tumwater Vineyard",
+      "venue": {
+        "address": "375 SW Barrel House Wy",
+        "city": "West Linn",
+        "latitude": 45.33555,
+        "longitude": -122.67914,
+        "name": "Tumwater Vineyard"
+      }
+    },
+    {
+      "categories": [
+        "community"
+      ],
+      "id": "willamette_week:19514571@2026-12-10T00:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/PUYzW5rx3E-jeE4sYBxH3A.large.png",
+      "is_all_day": true,
+      "listing_url": "https://www.portland.gov/events/bids",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-10T00:00:00-08:00",
+      "title": "Bids and proposals",
+      "venue": {
+        "address": "Events Past events Past meetings and hearings Open bids and proposals Displaying 1 - 10 of 10 Search bids and proposals Services 2246180914 Merchant Services and Payment Gateway Services June 8, 2026 through- August 17, 2026 Label: Bids and proposals Construction 2271748034 CBWTP Process Heating Replacement June 24, 2026 through- August 4, 2026 Label: Bids and proposals Services 2272064176",
+        "city": "Portland",
+        "latitude": 45.52345,
+        "longitude": -122.67621,
+        "name": "Event menu"
+      }
+    },
+    {
+      "categories": [
         "literary"
       ],
       "id": "willamette_week:20507588@2026-12-10T00:00",
@@ -4493,6 +4575,34 @@
     },
     {
       "categories": [
+        "civic"
+      ],
+      "id": "willamette_week:19515456@2026-12-10T09:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/bb98f80b-0b3e-4af5-a30e-fa5b197c87e8.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.portland.gov/auditor/council-clerk/events/2026/12/10/finance-and-governance-committee-whole-meeting",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-10T09:30:00-08:00",
+      "summary": "The Finance and Governance Committee of the Whole meets the first, second, and fourth Thursday of each month at 9:30 a.m. and the third Wednesday of each month at 2:00 p.m.",
+      "title": "Finance and Governance Committee of the Whole Meeting",
+      "venue": {
+        "address": "1221 SW Fourth Avenue",
+        "city": "Portland",
+        "latitude": 45.515007,
+        "longitude": -122.679101,
+        "name": "City Council Chambers"
+      }
+    },
+    {
+      "categories": [
         "family"
       ],
       "end_at": "2026-12-10T10:30:00-08:00",
@@ -4518,34 +4628,6 @@
         "latitude": 45.5197386178146,
         "longitude": -123.05865727043835,
         "name": "Cornelius Public Library"
-      }
-    },
-    {
-      "categories": [
-        "civic"
-      ],
-      "id": "willamette_week:19515456@2026-12-10T09:30",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/bb98f80b-0b3e-4af5-a30e-fa5b197c87e8.large.png",
-      "is_all_day": false,
-      "listing_url": "https://www.portland.gov/auditor/council-clerk/events/2026/12/10/finance-and-governance-committee-whole-meeting",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-10T09:30:00-08:00",
-      "summary": "The Finance and Governance Committee of the Whole meets the first, second, and fourth Thursday of each month at 9:30 a.m. and the third Wednesday of each month at 2:00 p.m.",
-      "title": "Finance and Governance Committee of the Whole Meeting",
-      "venue": {
-        "address": "1221 SW Fourth Avenue",
-        "city": "Portland",
-        "latitude": 45.515007,
-        "longitude": -122.679101,
-        "name": "City Council Chambers"
       }
     },
     {
@@ -5788,6 +5870,34 @@
         "latitude": 45.490504558338586,
         "longitude": -122.58224808281963,
         "name": "Holgate Library"
+      }
+    },
+    {
+      "categories": [
+        "civic"
+      ],
+      "id": "willamette_week:19512654@2026-12-10T15:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/c2c9ff38-bff8-40cd-b343-8787c7519187.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.portland.gov/auditor/council-clerk/events/2026/12/10/city-council-meeting",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-10T15:00:00-08:00",
+      "summary": "City Council holds regular meetings at 9:30 a.m. on the first, second, fourth and fifth Wednesday and 6:00 p.m. on the third Wednesday of each month. If there is sufficient business, additional meetings are held the following Thursday at 2:00 p.m.",
+      "title": "City Council Meeting",
+      "venue": {
+        "address": "1221 SW Fourth Avenue",
+        "city": "Portland",
+        "latitude": 45.515007,
+        "longitude": -122.679101,
+        "name": "City Council Chambers"
       }
     },
     {
@@ -8017,6 +8127,34 @@
     },
     {
       "categories": [
+        "film"
+      ],
+      "id": "willamette_week:19679534@2026-12-10T19:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/lD9zlvRas02zXHmDpqlngw.large.png",
+      "is_all_day": false,
+      "listing_url": "https://portland.heliumcomedy.com/events/141409",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-10T19:30:00-08:00",
+      "summary": "Biography Video Website Click Showtime To Purchase",
+      "title": "Special Event: Dave Attell",
+      "venue": {
+        "address": "1510 SE 9th Ave",
+        "city": "Portland",
+        "latitude": 45.5120477825,
+        "longitude": -122.6566256583,
+        "name": "Helium Comedy Club"
+      }
+    },
+    {
+      "categories": [
         "music"
       ],
       "end_at": "2026-12-10T21:30:00-08:00",
@@ -8258,34 +8396,6 @@
         "latitude": 45.5192951113,
         "longitude": -122.6524239779,
         "name": "Revolution Hall"
-      }
-    },
-    {
-      "categories": [
-        "film"
-      ],
-      "id": "willamette_week:19679534@2026-12-10T19:30",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/lD9zlvRas02zXHmDpqlngw.large.png",
-      "is_all_day": false,
-      "listing_url": "https://portland.heliumcomedy.com/events/141409",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-10T19:30:00-08:00",
-      "summary": "Biography Video Website Click Showtime To Purchase",
-      "title": "Special Event: Dave Attell",
-      "venue": {
-        "address": "1510 SE 9th Ave",
-        "city": "Portland",
-        "latitude": 45.5120477825,
-        "longitude": -122.6566256583,
-        "name": "Helium Comedy Club"
       }
     },
     {
@@ -8882,6 +8992,33 @@
       "categories": [
         "community"
       ],
+      "id": "willamette_week:19514571@2026-12-11T00:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/PUYzW5rx3E-jeE4sYBxH3A.large.png",
+      "is_all_day": true,
+      "listing_url": "https://www.portland.gov/events/bids",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-11T00:00:00-08:00",
+      "title": "Bids and proposals",
+      "venue": {
+        "address": "Events Past events Past meetings and hearings Open bids and proposals Displaying 1 - 10 of 10 Search bids and proposals Services 2246180914 Merchant Services and Payment Gateway Services June 8, 2026 through- August 17, 2026 Label: Bids and proposals Construction 2271748034 CBWTP Process Heating Replacement June 24, 2026 through- August 4, 2026 Label: Bids and proposals Services 2272064176",
+        "city": "Portland",
+        "latitude": 45.52345,
+        "longitude": -122.67621,
+        "name": "Event menu"
+      }
+    },
+    {
+      "categories": [
+        "community"
+      ],
       "id": "willamette_week:20605321@2026-12-11T00:00",
       "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/6d4f1a4d-5fa9-4dfe-b938-e0b4efd2fbbc.large.png",
       "is_all_day": true,
@@ -9068,33 +9205,6 @@
         "latitude": 45.52345,
         "longitude": -122.67621,
         "name": "Portland"
-      }
-    },
-    {
-      "categories": [
-        "community"
-      ],
-      "id": "willamette_week:19514571@2026-12-11T00:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/PUYzW5rx3E-jeE4sYBxH3A.large.png",
-      "is_all_day": true,
-      "listing_url": "https://www.portland.gov/events/bids",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-11T00:00:00-08:00",
-      "title": "Bids and proposals",
-      "venue": {
-        "address": "Events Past events Past meetings and hearings Open bids and proposals Displaying 1 - 10 of 10 Search bids and proposals Services 2246180914 Merchant Services and Payment Gateway Services June 8, 2026 through- August 17, 2026 Label: Bids and proposals Construction 2271748034 CBWTP Process Heating Replacement June 24, 2026 through- August 4, 2026 Label: Bids and proposals Services 2272064176",
-        "city": "Portland",
-        "latitude": 45.52345,
-        "longitude": -122.67621,
-        "name": "Event menu"
       }
     },
     {
@@ -10137,6 +10247,35 @@
       "categories": [
         "family"
       ],
+      "end_at": "2026-12-11T12:00:00-08:00",
+      "id": "willamette_week:20131152@2026-12-11T11:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/bBBdmzEgUUSzsaaeJe5jPw.large.png",
+      "is_all_day": false,
+      "listing_url": "https://multcolib.org/events-classes/toddler-storytime-1221",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-11T11:00:00-08:00",
+      "summary": "Toddlers \\(with a favorite adult\\) enjoy interactive stories, songs and games that encourage their emerging language skills. Attendance is limited and available on a first come, first served basis. Multnomah County Library storytimes are supported by gifts made to The Library Foundation .",
+      "title": "Toddler Storytime",
+      "venue": {
+        "address": "801 SW 10th Ave",
+        "city": "Portland",
+        "latitude": 45.5192273855,
+        "longitude": -122.6826296747,
+        "name": "Multnomah County Central Library"
+      }
+    },
+    {
+      "categories": [
+        "family"
+      ],
       "end_at": "2026-12-11T20:30:00-08:00",
       "id": "willamette_week:20609918@2026-12-11T11:00",
       "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/OMOs3C5UgEe6UjUz5Keccw.large.jpg",
@@ -10162,35 +10301,6 @@
         "latitude": 45.519972,
         "longitude": -122.679553,
         "name": "Mike Bennett's Dead Media Holiday Special & Snow Day Village!"
-      }
-    },
-    {
-      "categories": [
-        "family"
-      ],
-      "end_at": "2026-12-11T12:00:00-08:00",
-      "id": "willamette_week:20131152@2026-12-11T11:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/bBBdmzEgUUSzsaaeJe5jPw.large.png",
-      "is_all_day": false,
-      "listing_url": "https://multcolib.org/events-classes/toddler-storytime-1221",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-11T11:00:00-08:00",
-      "summary": "Toddlers \\(with a favorite adult\\) enjoy interactive stories, songs and games that encourage their emerging language skills. Attendance is limited and available on a first come, first served basis. Multnomah County Library storytimes are supported by gifts made to The Library Foundation .",
-      "title": "Toddler Storytime",
-      "venue": {
-        "address": "801 SW 10th Ave",
-        "city": "Portland",
-        "latitude": 45.5192273855,
-        "longitude": -122.6826296747,
-        "name": "Multnomah County Central Library"
       }
     },
     {
@@ -12375,6 +12485,35 @@
     },
     {
       "categories": [
+        "film"
+      ],
+      "end_at": "2026-12-11T21:15:00-08:00",
+      "id": "willamette_week:19679534@2026-12-11T19:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/lD9zlvRas02zXHmDpqlngw.large.png",
+      "is_all_day": false,
+      "listing_url": "https://portland.heliumcomedy.com/events/141409",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-11T19:00:00-08:00",
+      "summary": "Biography Video Website Click Showtime To Purchase",
+      "title": "Special Event: Dave Attell",
+      "venue": {
+        "address": "1510 SE 9th Ave",
+        "city": "Portland",
+        "latitude": 45.5120477825,
+        "longitude": -122.6566256583,
+        "name": "Helium Comedy Club"
+      }
+    },
+    {
+      "categories": [
         "arts"
       ],
       "end_at": "2026-12-11T20:30:00-08:00",
@@ -12884,35 +13023,6 @@
         "latitude": 45.513787,
         "longitude": -122.615964,
         "name": "Social Good Place"
-      }
-    },
-    {
-      "categories": [
-        "film"
-      ],
-      "end_at": "2026-12-11T21:15:00-08:00",
-      "id": "willamette_week:19679534@2026-12-11T19:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/lD9zlvRas02zXHmDpqlngw.large.png",
-      "is_all_day": false,
-      "listing_url": "https://portland.heliumcomedy.com/events/141409",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-11T19:00:00-08:00",
-      "summary": "Biography Video Website Click Showtime To Purchase",
-      "title": "Special Event: Dave Attell",
-      "venue": {
-        "address": "1510 SE 9th Ave",
-        "city": "Portland",
-        "latitude": 45.5120477825,
-        "longitude": -122.6566256583,
-        "name": "Helium Comedy Club"
       }
     },
     {
@@ -14569,6 +14679,34 @@
         "latitude": 45.5370750427,
         "longitude": -122.6202392578,
         "name": "Kickstand Comedy"
+      }
+    },
+    {
+      "categories": [
+        "food"
+      ],
+      "id": "willamette_week:20612399@2026-12-12T00:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/wfweS_btIEyWcBJvA6KtjQ.large.png",
+      "is_all_day": true,
+      "listing_url": "https://www.willamettewines.com/event/guest-winery-series%3a-rue-cler/32107/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-12T00:00:00-08:00",
+      "summary": "Join us for our next guest winery, Rue Cler Wine. Walk-ins welcome. Rue Cler will be pouring their Sparkling Brut Rose, a Willamette Valley White Pinot and Rocks District GSM and Syrah. Rue Cler is a small urban winery located in the heart of Downtown Hillsboro. A husband and wife team, crafting locally sourced wines made for community and connection. We're happy to host Aaron and Angela at this pop up wine tasting. Barrel and Wine Thief Photo by Shawn Linehan Photography.",
+      "title": "Guest Winery Series: Rue Cler",
+      "venue": {
+        "address": "10200 SW Eastridge St",
+        "city": "Dundee",
+        "latitude": 45.27817,
+        "longitude": -123.01094,
+        "name": "Stephen Goff Wines"
       }
     },
     {
@@ -18069,6 +18207,35 @@
     },
     {
       "categories": [
+        "sports"
+      ],
+      "end_at": "2026-12-12T16:00:00-08:00",
+      "id": "willamette_week:20522278@2026-12-12T14:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cd7fcb1c-2598-4537-95d4-c5aef83193b9.large.png",
+      "is_all_day": false,
+      "listing_url": "https://goviks.com/calendar.aspx?game_id=5902&amp;sport_id=3",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-12T14:00:00-08:00",
+      "summary": "Portland State University Men's Basketball vs George Fox - Holiday Spectacular Streaming Video: https://www.espn.com/watch/player/\\_/id/4cba57fd-ab91-411b-aeb4-8b6918acf5b7 Tickets: https://portlandstate.universitytickets.com/w/event.aspx?id=3579",
+      "title": "Portland State University Men's Basketball vs George Fox - Holiday Spectacular",
+      "venue": {
+        "address": "930 SW Hall St",
+        "city": "Portland",
+        "latitude": 45.51053261034869,
+        "longitude": -122.68625725650317,
+        "name": "Viking Pavilion"
+      }
+    },
+    {
+      "categories": [
         "community"
       ],
       "end_at": "2026-12-12T20:00:00-08:00",
@@ -18223,35 +18390,6 @@
         "latitude": 45.48309,
         "longitude": -123.0776,
         "name": "Sidereus Winery"
-      }
-    },
-    {
-      "categories": [
-        "sports"
-      ],
-      "end_at": "2026-12-12T16:00:00-08:00",
-      "id": "willamette_week:20522278@2026-12-12T14:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cd7fcb1c-2598-4537-95d4-c5aef83193b9.large.png",
-      "is_all_day": false,
-      "listing_url": "https://goviks.com/calendar.aspx?game_id=5902&amp;sport_id=3",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-12T14:00:00-08:00",
-      "summary": "Portland State University Men's Basketball vs George Fox - Holiday Spectacular Streaming Video: https://www.espn.com/watch/ Tickets: https://portlandstate.universitytickets.com/w/event.aspx?id=3579",
-      "title": "Portland State University Men's Basketball vs George Fox - Holiday Spectacular",
-      "venue": {
-        "address": "930 SW Hall St",
-        "city": "Portland",
-        "latitude": 45.51053261034869,
-        "longitude": -122.68625725650317,
-        "name": "Viking Pavilion"
       }
     },
     {
@@ -20534,6 +20672,35 @@
     },
     {
       "categories": [
+        "film"
+      ],
+      "end_at": "2026-12-12T21:30:00-08:00",
+      "id": "willamette_week:19679534@2026-12-12T19:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/lD9zlvRas02zXHmDpqlngw.large.png",
+      "is_all_day": false,
+      "listing_url": "https://portland.heliumcomedy.com/events/141409",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-12T19:00:00-08:00",
+      "summary": "Biography Video Website Click Showtime To Purchase",
+      "title": "Special Event: Dave Attell",
+      "venue": {
+        "address": "1510 SE 9th Ave",
+        "city": "Portland",
+        "latitude": 45.5120477825,
+        "longitude": -122.6566256583,
+        "name": "Helium Comedy Club"
+      }
+    },
+    {
+      "categories": [
         "music"
       ],
       "end_at": "2026-12-12T23:00:00-08:00",
@@ -21167,35 +21334,6 @@
         "latitude": 45.5312576294,
         "longitude": -122.6684036255,
         "name": "Moda Center"
-      }
-    },
-    {
-      "categories": [
-        "film"
-      ],
-      "end_at": "2026-12-12T21:30:00-08:00",
-      "id": "willamette_week:19679534@2026-12-12T19:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/lD9zlvRas02zXHmDpqlngw.large.png",
-      "is_all_day": false,
-      "listing_url": "https://portland.heliumcomedy.com/events/141409",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-12T19:00:00-08:00",
-      "summary": "Biography Video Website Click Showtime To Purchase",
-      "title": "Special Event: Dave Attell",
-      "venue": {
-        "address": "1510 SE 9th Ave",
-        "city": "Portland",
-        "latitude": 45.5120477825,
-        "longitude": -122.6566256583,
-        "name": "Helium Comedy Club"
       }
     },
     {
@@ -25076,6 +25214,35 @@
     },
     {
       "categories": [
+        "sports"
+      ],
+      "end_at": "2026-12-13T16:00:00-08:00",
+      "id": "willamette_week:19695915@2026-12-13T14:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cd7fcb1c-2598-4537-95d4-c5aef83193b9.large.png",
+      "is_all_day": false,
+      "listing_url": "https://goviks.com/calendar.aspx?game_id=5939&amp;sport_id=8",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-13T14:00:00-08:00",
+      "summary": "Portland State University Women's Basketball vs Western Oregon - Ornament Decorating Station / Ugly Sweater Photo Backdrop Streaming Video: https://www.espn.com/watch/player/\\_/id/1a95a225-64ce-40fe-96f9-1fd5a397a674 Tickets: https://portlandstate.universitytickets.com/w/event.aspx?id=3591",
+      "title": "Portland State University Women's Basketball vs Western Oregon",
+      "venue": {
+        "address": "930 SW Hall St",
+        "city": "Portland",
+        "latitude": 45.51053261034869,
+        "longitude": -122.68625725650317,
+        "name": "Viking Pavilion"
+      }
+    },
+    {
+      "categories": [
         "wellness"
       ],
       "end_at": "2026-12-13T16:00:00-08:00",
@@ -25164,35 +25331,6 @@
         "latitude": 45.516149999999996,
         "longitude": -122.683357,
         "name": "Portland Art Museum"
-      }
-    },
-    {
-      "categories": [
-        "sports"
-      ],
-      "end_at": "2026-12-13T16:00:00-08:00",
-      "id": "willamette_week:19695915@2026-12-13T14:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cd7fcb1c-2598-4537-95d4-c5aef83193b9.large.png",
-      "is_all_day": false,
-      "listing_url": "https://goviks.com/calendar.aspx?game_id=5939&amp;sport_id=8",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-13T14:00:00-08:00",
-      "summary": "Portland State University Women's Basketball vs Western Oregon - Ornament Decorating Station / Ugly Sweater Photo Backdrop Streaming Video: https://www.espn.com/watch/ Tickets: https://portlandstate.universitytickets.com/w/event.aspx?id=3591",
-      "title": "Portland State University Women's Basketball vs Western Oregon",
-      "venue": {
-        "address": "930 SW Hall St",
-        "city": "Portland",
-        "latitude": 45.51053261034869,
-        "longitude": -122.68625725650317,
-        "name": "Viking Pavilion"
       }
     },
     {
@@ -26101,6 +26239,35 @@
     },
     {
       "categories": [
+        "film"
+      ],
+      "end_at": "2026-12-13T19:00:00-08:00",
+      "id": "willamette_week:19679534@2026-12-13T16:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/lD9zlvRas02zXHmDpqlngw.large.png",
+      "is_all_day": false,
+      "listing_url": "https://portland.heliumcomedy.com/events/141409",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-13T16:00:00-08:00",
+      "summary": "Biography Video Website Click Showtime To Purchase",
+      "title": "Special Event: Dave Attell",
+      "venue": {
+        "address": "1510 SE 9th Ave",
+        "city": "Portland",
+        "latitude": 45.5120477825,
+        "longitude": -122.6566256583,
+        "name": "Helium Comedy Club"
+      }
+    },
+    {
+      "categories": [
         "arts"
       ],
       "id": "willamette_week:20518567@2026-12-13T16:00",
@@ -26939,6 +27106,34 @@
     },
     {
       "categories": [
+        "film"
+      ],
+      "id": "willamette_week:19679534@2026-12-13T19:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/lD9zlvRas02zXHmDpqlngw.large.png",
+      "is_all_day": false,
+      "listing_url": "https://portland.heliumcomedy.com/events/141409",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-13T19:00:00-08:00",
+      "summary": "Biography Video Website Click Showtime To Purchase",
+      "title": "Special Event: Dave Attell",
+      "venue": {
+        "address": "1510 SE 9th Ave",
+        "city": "Portland",
+        "latitude": 45.5120477825,
+        "longitude": -122.6566256583,
+        "name": "Helium Comedy Club"
+      }
+    },
+    {
+      "categories": [
         "music"
       ],
       "end_at": "2026-12-13T21:00:00-08:00",
@@ -27166,34 +27361,6 @@
         "latitude": 45.5175819397,
         "longitude": -122.6553573608,
         "name": "Holocene"
-      }
-    },
-    {
-      "categories": [
-        "film"
-      ],
-      "id": "willamette_week:19679534@2026-12-13T19:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/lD9zlvRas02zXHmDpqlngw.large.png",
-      "is_all_day": false,
-      "listing_url": "https://portland.heliumcomedy.com/events/141409",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-13T19:00:00-08:00",
-      "summary": "Biography Video Website Click Showtime To Purchase",
-      "title": "Special Event: Dave Attell",
-      "venue": {
-        "address": "1510 SE 9th Ave",
-        "city": "Portland",
-        "latitude": 45.5120477825,
-        "longitude": -122.6566256583,
-        "name": "Helium Comedy Club"
       }
     },
     {
@@ -29906,6 +30073,33 @@
       "categories": [
         "community"
       ],
+      "id": "willamette_week:19514571@2026-12-15T00:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/PUYzW5rx3E-jeE4sYBxH3A.large.png",
+      "is_all_day": true,
+      "listing_url": "https://www.portland.gov/events/bids",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-15T00:00:00-08:00",
+      "title": "Bids and proposals",
+      "venue": {
+        "address": "Events Past events Past meetings and hearings Open bids and proposals Displaying 1 - 10 of 10 Search bids and proposals Services 2246180914 Merchant Services and Payment Gateway Services June 8, 2026 through- August 17, 2026 Label: Bids and proposals Construction 2271748034 CBWTP Process Heating Replacement June 24, 2026 through- August 4, 2026 Label: Bids and proposals Services 2272064176",
+        "city": "Portland",
+        "latitude": 45.52345,
+        "longitude": -122.67621,
+        "name": "Event menu"
+      }
+    },
+    {
+      "categories": [
+        "community"
+      ],
       "id": "willamette_week:19595763@2026-12-15T00:00",
       "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/mtXjZUF7uEC6tGnkA_dmlQ.large.png",
       "is_all_day": true,
@@ -29922,7 +30116,7 @@
       "start_at": "2026-12-15T00:00:00-08:00",
       "title": "Tuesday Learners",
       "venue": {
-        "address": "42461 NW Market St",
+        "address": "42461 NW Market Street",
         "city": "Banks",
         "latitude": 45.619839,
         "longitude": -123.113832,
@@ -30035,33 +30229,6 @@
         "latitude": 45.52345,
         "longitude": -122.67621,
         "name": "Portland"
-      }
-    },
-    {
-      "categories": [
-        "community"
-      ],
-      "id": "willamette_week:19514571@2026-12-15T00:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/PUYzW5rx3E-jeE4sYBxH3A.large.png",
-      "is_all_day": true,
-      "listing_url": "https://www.portland.gov/events/bids",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-15T00:00:00-08:00",
-      "title": "Bids and proposals",
-      "venue": {
-        "address": "Events Past events Past meetings and hearings Open bids and proposals Displaying 1 - 10 of 10 Search bids and proposals Services 2246180914 Merchant Services and Payment Gateway Services June 8, 2026 through- August 17, 2026 Label: Bids and proposals Construction 2271748034 CBWTP Process Heating Replacement June 24, 2026 through- August 4, 2026 Label: Bids and proposals Services 2272064176",
-        "city": "Portland",
-        "latitude": 45.52345,
-        "longitude": -122.67621,
-        "name": "Event menu"
       }
     },
     {
@@ -30238,34 +30405,6 @@
     },
     {
       "categories": [
-        "music"
-      ],
-      "id": "willamette_week:20457704@2026-12-15T09:30",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/e0782eb3-427c-4248-bc6a-cca23f3901d4.large.png",
-      "is_all_day": false,
-      "listing_url": "http://www.ci.wilsonville.or.us/Calendar.aspx?EID=1506&month=11&year=2026&day=15&calType=0",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-15T09:30:00-08:00",
-      "summary": "Tuesday, December 15, 2026",
-      "title": "Ukulele Jam Group",
-      "venue": {
-        "address": "Wilsonville City Hall 29799 SW Town Center Loop E",
-        "city": "Wilsonville",
-        "latitude": 45.30471,
-        "longitude": -122.75995,
-        "name": "Event Location"
-      }
-    },
-    {
-      "categories": [
         "civic"
       ],
       "id": "willamette_week:19339967@2026-12-15T09:30",
@@ -30290,6 +30429,34 @@
         "latitude": 45.515007,
         "longitude": -122.679101,
         "name": "City Council Chambers"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "id": "willamette_week:20457704@2026-12-15T09:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/e0782eb3-427c-4248-bc6a-cca23f3901d4.large.png",
+      "is_all_day": false,
+      "listing_url": "http://www.ci.wilsonville.or.us/Calendar.aspx?EID=1506&month=11&year=2026&day=15&calType=0",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-15T09:30:00-08:00",
+      "summary": "Tuesday, December 15, 2026",
+      "title": "Ukulele Jam Group",
+      "venue": {
+        "address": "Wilsonville City Hall 29799 SW Town Center Loop E",
+        "city": "Wilsonville",
+        "latitude": 45.30471,
+        "longitude": -122.75995,
+        "name": "Event Location"
       }
     },
     {
@@ -31310,6 +31477,34 @@
     },
     {
       "categories": [
+        "civic"
+      ],
+      "id": "willamette_week:19514579@2026-12-15T14:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/9262f16d-9575-429e-a03f-df1f73c11f7f.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.portland.gov/auditor/council-clerk/events/2026/12/15/housing-and-permitting-committee-meeting",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-15T14:00:00-08:00",
+      "summary": "The Housing and Permitting Committee meets the first and third Tuesday of each month at 2:00 p.m.",
+      "title": "Housing and Permitting Committee Meeting",
+      "venue": {
+        "address": "1221 SW Fourth Avenue",
+        "city": "Portland",
+        "latitude": 45.515007,
+        "longitude": -122.679101,
+        "name": "City Council Chambers"
+      }
+    },
+    {
+      "categories": [
         "food"
       ],
       "end_at": "2026-12-15T20:00:00-08:00",
@@ -31368,34 +31563,6 @@
         "latitude": 45.51951806199975,
         "longitude": -122.47906864110425,
         "name": "Rockwood Library"
-      }
-    },
-    {
-      "categories": [
-        "civic"
-      ],
-      "id": "willamette_week:19514579@2026-12-15T14:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/9262f16d-9575-429e-a03f-df1f73c11f7f.large.png",
-      "is_all_day": false,
-      "listing_url": "https://www.portland.gov/auditor/council-clerk/events/2026/12/15/housing-and-permitting-committee-meeting",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-15T14:00:00-08:00",
-      "summary": "The Housing and Permitting Committee meets the first and third Tuesday of each month at 2:00 p.m.",
-      "title": "Housing and Permitting Committee Meeting",
-      "venue": {
-        "address": "1221 SW Fourth Avenue",
-        "city": "Portland",
-        "latitude": 45.515007,
-        "longitude": -122.679101,
-        "name": "City Council Chambers"
       }
     },
     {
@@ -32521,6 +32688,35 @@
     },
     {
       "categories": [
+        "sports"
+      ],
+      "end_at": "2026-12-15T21:00:00-08:00",
+      "id": "willamette_week:19695916@2026-12-15T19:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/71fb6e77-be06-4af3-87c9-8c3c6563f966.large.png",
+      "is_all_day": false,
+      "listing_url": "https://goviks.com/calendar.aspx?game_id=5940&amp;sport_id=8",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-15T19:00:00-08:00",
+      "summary": "Portland State University Women's Basketball vs Willamette Streaming Video: https://www.espn.com/watch/player/\\_/id/d3322efa-43ae-46b2-9947-402b745ebbc2 Tickets: https://portlandstate.universitytickets.com/w/event.aspx?id=3592",
+      "title": "Portland State University Women's Basketball vs Willamette",
+      "venue": {
+        "address": "930 SW Hall St",
+        "city": "Portland",
+        "latitude": 45.51053261034869,
+        "longitude": -122.68625725650317,
+        "name": "Viking Pavilion"
+      }
+    },
+    {
+      "categories": [
         "community"
       ],
       "end_at": "2026-12-15T21:30:00-08:00",
@@ -32849,35 +33045,6 @@
         "latitude": 45.484796,
         "longitude": -122.752605,
         "name": "Change Through Play: Improvisation & Training Studio"
-      }
-    },
-    {
-      "categories": [
-        "sports"
-      ],
-      "end_at": "2026-12-15T21:00:00-08:00",
-      "id": "willamette_week:19695916@2026-12-15T19:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/71fb6e77-be06-4af3-87c9-8c3c6563f966.large.png",
-      "is_all_day": false,
-      "listing_url": "https://goviks.com/calendar.aspx?game_id=5940&amp;sport_id=8",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-15T19:00:00-08:00",
-      "summary": "Portland State University Women's Basketball vs Willamette Streaming Video: https://www.espn.com/watch/ Tickets: https://portlandstate.universitytickets.com/w/event.aspx?id=3592",
-      "title": "Portland State University Women's Basketball vs Willamette",
-      "venue": {
-        "address": "930 SW Hall St",
-        "city": "Portland",
-        "latitude": 45.51053261034869,
-        "longitude": -122.68625725650317,
-        "name": "Viking Pavilion"
       }
     },
     {
@@ -33306,7 +33473,7 @@
       "start_at": "2026-12-16T00:00:00-08:00",
       "title": "Wednesday Wigglers",
       "venue": {
-        "address": "42461 NW Market St",
+        "address": "42461 NW Market Street",
         "city": "Banks",
         "latitude": 45.619839,
         "longitude": -123.113832,
@@ -34651,6 +34818,34 @@
     },
     {
       "categories": [
+        "civic"
+      ],
+      "id": "willamette_week:19515456@2026-12-16T13:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/bb98f80b-0b3e-4af5-a30e-fa5b197c87e8.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.portland.gov/auditor/council-clerk/events/2026/12/16/finance-and-governance-committee-whole-meeting",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-16T13:00:00-08:00",
+      "summary": "The Finance and Governance Committee of the Whole meets the first, second, and fourth Thursday of each month at 9:30 a.m. and the third Wednesday of each month at 2:00 p.m.",
+      "title": "Finance and Governance Committee of the Whole Meeting",
+      "venue": {
+        "address": "1221 SW Fourth Avenue",
+        "city": "Portland",
+        "latitude": 45.515007,
+        "longitude": -122.679101,
+        "name": "City Council Chambers"
+      }
+    },
+    {
+      "categories": [
         "food"
       ],
       "id": "willamette_week:20491093@2026-12-16T13:00",
@@ -34766,6 +34961,34 @@
     },
     {
       "categories": [
+        "civic"
+      ],
+      "id": "willamette_week:19515456@2026-12-16T14:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/bb98f80b-0b3e-4af5-a30e-fa5b197c87e8.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.portland.gov/auditor/council-clerk/events/2026/12/16/finance-and-governance-committee-whole-meeting",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-16T14:00:00-08:00",
+      "summary": "The Finance and Governance Committee of the Whole meets the first, second, and fourth Thursday of each month at 9:30 a.m. and the third Wednesday of each month at 2:00 p.m.",
+      "title": "Finance and Governance Committee of the Whole Meeting",
+      "venue": {
+        "address": "1221 SW Fourth Avenue",
+        "city": "Portland",
+        "latitude": 45.515007,
+        "longitude": -122.679101,
+        "name": "City Council Chambers"
+      }
+    },
+    {
+      "categories": [
         "food"
       ],
       "end_at": "2026-12-16T20:00:00-08:00",
@@ -34823,34 +35046,6 @@
         "latitude": 45.516677291858464,
         "longitude": -122.53848246502874,
         "name": "Midland Library"
-      }
-    },
-    {
-      "categories": [
-        "civic"
-      ],
-      "id": "willamette_week:19515456@2026-12-16T14:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/bb98f80b-0b3e-4af5-a30e-fa5b197c87e8.large.png",
-      "is_all_day": false,
-      "listing_url": "https://www.portland.gov/auditor/council-clerk/events/2026/12/16/finance-and-governance-committee-whole-meeting",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-16T14:00:00-08:00",
-      "summary": "The Finance and Governance Committee of the Whole meets the first, second, and fourth Thursday of each month at 9:30 a.m. and the third Wednesday of each month at 2:00 p.m.",
-      "title": "Finance and Governance Committee of the Whole Meeting",
-      "venue": {
-        "address": "1221 SW Fourth Avenue",
-        "city": "Portland",
-        "latitude": 45.515007,
-        "longitude": -122.679101,
-        "name": "City Council Chambers"
       }
     },
     {
@@ -35355,6 +35550,34 @@
     },
     {
       "categories": [
+        "civic"
+      ],
+      "id": "willamette_week:19512654@2026-12-16T18:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/c2c9ff38-bff8-40cd-b343-8787c7519187.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.portland.gov/auditor/council-clerk/events/2026/12/16/city-council-meeting",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-16T18:00:00-08:00",
+      "summary": "City Council holds regular meetings at 9:30 a.m. on the first, second, fourth and fifth Wednesday and 6:00 p.m. on the third Wednesday of each month. If there is sufficient business, additional meetings are held the following Thursday at 2:00 p.m.",
+      "title": "City Council Meeting",
+      "venue": {
+        "address": "1221 SW Fourth Avenue",
+        "city": "Portland",
+        "latitude": 45.515007,
+        "longitude": -122.679101,
+        "name": "City Council Chambers"
+      }
+    },
+    {
+      "categories": [
         "outdoors"
       ],
       "end_at": "2026-12-16T21:00:00-08:00",
@@ -35643,34 +35866,6 @@
         "latitude": 45.50252,
         "longitude": -122.57817,
         "name": "APANO"
-      }
-    },
-    {
-      "categories": [
-        "civic"
-      ],
-      "id": "willamette_week:19512654@2026-12-16T18:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/c2c9ff38-bff8-40cd-b343-8787c7519187.large.png",
-      "is_all_day": false,
-      "listing_url": "https://www.portland.gov/auditor/council-clerk/events/2026/12/16/city-council-meeting",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-16T18:00:00-08:00",
-      "summary": "City Council holds regular meetings at 9:30 a.m. on the first, second, fourth and fifth Wednesday and 6:00 p.m. on the third Wednesday of each month. If there is sufficient business, additional meetings are held the following Thursday at 2:00 p.m.",
-      "title": "City Council Meeting",
-      "venue": {
-        "address": "1221 SW Fourth Avenue",
-        "city": "Portland",
-        "latitude": 45.515007,
-        "longitude": -122.679101,
-        "name": "City Council Chambers"
       }
     },
     {
@@ -36932,6 +37127,33 @@
         "latitude": 45.501092,
         "longitude": -122.652817,
         "name": "Showdown Saloon"
+      }
+    },
+    {
+      "categories": [
+        "community"
+      ],
+      "id": "willamette_week:19514571@2026-12-17T00:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/PUYzW5rx3E-jeE4sYBxH3A.large.png",
+      "is_all_day": true,
+      "listing_url": "https://www.portland.gov/events/bids",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-17T00:00:00-08:00",
+      "title": "Bids and proposals",
+      "venue": {
+        "address": "Events Past events Past meetings and hearings Open bids and proposals Displaying 1 - 10 of 10 Search bids and proposals Services 2246180914 Merchant Services and Payment Gateway Services June 8, 2026 through- August 17, 2026 Label: Bids and proposals Construction 2271748034 CBWTP Process Heating Replacement June 24, 2026 through- August 4, 2026 Label: Bids and proposals Services 2272064176",
+        "city": "Portland",
+        "latitude": 45.52345,
+        "longitude": -122.67621,
+        "name": "Event menu"
       }
     },
     {
@@ -38539,6 +38761,34 @@
     },
     {
       "categories": [
+        "civic"
+      ],
+      "id": "willamette_week:18265638@2026-12-17T14:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/0edbe94b-9b8a-4c74-a802-194eca9cdb07.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.portland.gov/auditor/council-clerk/events/2026/12/17/city-council-meeting-tentative",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-17T14:00:00-08:00",
+      "summary": "City Council holds regular meetings at 9:30 a.m. on the first, second, fourth and fifth Wednesday and 6:00 p.m. on the third Wednesday of each month. If there is sufficient business, additional meetings are held the following Thursday at 2:00 p.m.",
+      "title": "City Council Meeting (tentative)",
+      "venue": {
+        "address": "1221 SW Fourth Avenue",
+        "city": "Portland",
+        "latitude": 45.515007,
+        "longitude": -122.679101,
+        "name": "City Council Chambers"
+      }
+    },
+    {
+      "categories": [
         "food"
       ],
       "end_at": "2026-12-17T20:00:00-08:00",
@@ -38595,34 +38845,6 @@
         "latitude": 45.5241737366,
         "longitude": -122.6816558838,
         "name": "Portland Center Stage"
-      }
-    },
-    {
-      "categories": [
-        "civic"
-      ],
-      "id": "willamette_week:18265638@2026-12-17T14:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/0edbe94b-9b8a-4c74-a802-194eca9cdb07.large.png",
-      "is_all_day": false,
-      "listing_url": "https://www.portland.gov/auditor/council-clerk/events/2026/12/17/city-council-meeting-tentative",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-17T14:00:00-08:00",
-      "summary": "City Council holds regular meetings at 9:30 a.m. on the first, second, fourth and fifth Wednesday and 6:00 p.m. on the third Wednesday of each month. If there is sufficient business, additional meetings are held the following Thursday at 2:00 p.m.",
-      "title": "City Council Meeting (tentative)",
-      "venue": {
-        "address": "1221 SW Fourth Avenue",
-        "city": "Portland",
-        "latitude": 45.515007,
-        "longitude": -122.679101,
-        "name": "City Council Chambers"
       }
     },
     {
@@ -41275,6 +41497,34 @@
     },
     {
       "categories": [
+        "film"
+      ],
+      "id": "willamette_week:20414136@2026-12-17T21:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/AiPvP9YADkCGEMLzywVNJw.large.png",
+      "is_all_day": false,
+      "listing_url": "https://omsi.edu/events/dune-part-three/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-17T21:00:00-08:00",
+      "summary": "$9 Adults, $8 Seniors, $7 Youth | OMSI Members receive 50% admission for this screening Member Empirical vouchers are not applicable.",
+      "title": "Dune: Part Three",
+      "venue": {
+        "address": "1945 SE Water Ave",
+        "city": "Portland",
+        "latitude": 45.508437953549475,
+        "longitude": -122.66602451429013,
+        "name": "OMSI"
+      }
+    },
+    {
+      "categories": [
         "music"
       ],
       "id": "willamette_week:20522358@2026-12-17T21:00",
@@ -41300,34 +41550,6 @@
         "latitude": 45.5483541638,
         "longitude": -122.675479576,
         "name": "Mississippi Pizza Pub"
-      }
-    },
-    {
-      "categories": [
-        "film"
-      ],
-      "id": "willamette_week:20414136@2026-12-17T21:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/AiPvP9YADkCGEMLzywVNJw.large.png",
-      "is_all_day": false,
-      "listing_url": "https://omsi.edu/events/dune-part-three/",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-17T21:00:00-08:00",
-      "summary": "$9 Adults, $8 Seniors, $7 Youth | OMSI Members receive 50% admission for this screening Member Empirical vouchers are not applicable.",
-      "title": "Dune: Part Three",
-      "venue": {
-        "address": "1945 SE Water Ave",
-        "city": "Portland",
-        "latitude": 45.508437953549475,
-        "longitude": -122.66602451429013,
-        "name": "OMSI"
       }
     },
     {
@@ -44275,6 +44497,34 @@
     },
     {
       "categories": [
+        "film"
+      ],
+      "id": "willamette_week:20414136@2026-12-18T19:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/AiPvP9YADkCGEMLzywVNJw.large.png",
+      "is_all_day": false,
+      "listing_url": "https://omsi.edu/events/dune-part-three/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-18T19:00:00-08:00",
+      "summary": "$9 Adults, $8 Seniors, $7 Youth | OMSI Members receive 50% admission for this screening Member Empirical vouchers are not applicable.",
+      "title": "Dune: Part Three",
+      "venue": {
+        "address": "1945 SE Water Ave",
+        "city": "Portland",
+        "latitude": 45.508437953549475,
+        "longitude": -122.66602451429013,
+        "name": "OMSI"
+      }
+    },
+    {
+      "categories": [
         "outdoors"
       ],
       "id": "willamette_week:20594440@2026-12-18T19:00",
@@ -44519,34 +44769,6 @@
         "latitude": 45.529256,
         "longitude": -122.676856,
         "name": "Wilf's Restaurant & Jazz Bar at Union Station"
-      }
-    },
-    {
-      "categories": [
-        "film"
-      ],
-      "id": "willamette_week:20414136@2026-12-18T19:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/AiPvP9YADkCGEMLzywVNJw.large.png",
-      "is_all_day": false,
-      "listing_url": "https://omsi.edu/events/dune-part-three/",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-18T19:00:00-08:00",
-      "summary": "$9 Adults, $8 Seniors, $7 Youth | OMSI Members receive 50% admission for this screening Member Empirical vouchers are not applicable.",
-      "title": "Dune: Part Three",
-      "venue": {
-        "address": "1945 SE Water Ave",
-        "city": "Portland",
-        "latitude": 45.508437953549475,
-        "longitude": -122.66602451429013,
-        "name": "OMSI"
       }
     },
     {
@@ -56092,6 +56314,34 @@
       "categories": [
         "music"
       ],
+      "id": "willamette_week:20612455@2026-12-20T20:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/5O7IVYqiTU6NobnnWRZTIw.large.png",
+      "is_all_day": false,
+      "listing_url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fvacilando-followed-by-sinferno-cabaret-dantes-tickets%252F15098163%26utm_medium%3daffiliate",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-20T20:30:00-08:00",
+      "ticket_url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fvacilando-followed-by-sinferno-cabaret-dantes-tickets%252F15098163%26utm_medium%3daffiliate",
+      "title": "VACILANDO followed by Sinferno Cabaret",
+      "venue": {
+        "address": "350 West Burnside",
+        "city": "Portland",
+        "latitude": 45.5230448395,
+        "longitude": -122.6738762856,
+        "name": "Dante's"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
       "id": "willamette_week:19469867@2026-12-20T21:00",
       "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/vuAXMbbHhUuCeQDOg7dL5A.large.png",
       "is_all_day": false,
@@ -56201,6 +56451,33 @@
         "latitude": 45.5233726501,
         "longitude": -122.6767425537,
         "name": "Star Theater"
+      }
+    },
+    {
+      "categories": [
+        "community"
+      ],
+      "id": "willamette_week:19514571@2026-12-21T00:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/PUYzW5rx3E-jeE4sYBxH3A.large.png",
+      "is_all_day": true,
+      "listing_url": "https://www.portland.gov/events/bids",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-21T00:00:00-08:00",
+      "title": "Bids and proposals",
+      "venue": {
+        "address": "Events Past events Past meetings and hearings Open bids and proposals Displaying 1 - 10 of 10 Search bids and proposals Services 2246180914 Merchant Services and Payment Gateway Services June 8, 2026 through- August 17, 2026 Label: Bids and proposals Construction 2271748034 CBWTP Process Heating Replacement June 24, 2026 through- August 4, 2026 Label: Bids and proposals Services 2272064176",
+        "city": "Portland",
+        "latitude": 45.52345,
+        "longitude": -122.67621,
+        "name": "Event menu"
       }
     },
     {
@@ -67658,6 +67935,35 @@
       "categories": [
         "music"
       ],
+      "end_at": "2026-12-26T21:30:00-08:00",
+      "id": "willamette_week:20453353@2026-12-26T19:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/iJly0KdEqECs19cAM6nolQ.large.png",
+      "is_all_day": false,
+      "listing_url": "https://portland.heliumcomedy.com/events/147126",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-26T19:00:00-08:00",
+      "summary": "Biography Video Click Showtime To Purchase",
+      "title": "Helium Presents: Stand-Up Confidential",
+      "venue": {
+        "address": "1510 SE 9th Ave",
+        "city": "Portland",
+        "latitude": 45.5120477825,
+        "longitude": -122.6566256583,
+        "name": "Helium Comedy Club"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
       "id": "willamette_week:20589011@2026-12-26T19:00",
       "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/osdXjY2_oE6KW-JE_PhrgA.large.png",
       "is_all_day": false,
@@ -67681,35 +67987,6 @@
         "latitude": 45.51954213114126,
         "longitude": -122.67727468051187,
         "name": "The Jack London Revue"
-      }
-    },
-    {
-      "categories": [
-        "food"
-      ],
-      "end_at": "2026-12-26T21:30:00-08:00",
-      "id": "willamette_week:20453353@2026-12-26T19:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/iJly0KdEqECs19cAM6nolQ.large.png",
-      "is_all_day": false,
-      "listing_url": "https://portland.heliumcomedy.com/events/147193",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-26T19:00:00-08:00",
-      "summary": "Biography Video Click Showtime To Purchase",
-      "title": "Helium Presents: Stand-Up Confidential",
-      "venue": {
-        "address": "1510 SE 9th Ave",
-        "city": "Portland",
-        "latitude": 45.5120477825,
-        "longitude": -122.6566256583,
-        "name": "Helium Comedy Club"
       }
     },
     {
@@ -69804,7 +70081,7 @@
     },
     {
       "categories": [
-        "food"
+        "music"
       ],
       "id": "willamette_week:20453353@2026-12-27T19:30",
       "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/iJly0KdEqECs19cAM6nolQ.large.png",
@@ -71660,7 +71937,7 @@
     },
     {
       "categories": [
-        "food"
+        "music"
       ],
       "id": "willamette_week:20453353@2026-12-28T20:00",
       "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/iJly0KdEqECs19cAM6nolQ.large.png",
@@ -75759,6 +76036,38 @@
     },
     {
       "categories": [
+        "arts"
+      ],
+      "end_at": "2026-12-30T23:00:00-08:00",
+      "id": "willamette_week:20612298@2026-12-30T20:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/rwsOEgL0ikifPF3YZDCk4w.large.jpg",
+      "is_all_day": false,
+      "listing_url": "http://monstershowformonsters.com",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 20.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-30T20:00:00-08:00",
+      "summary": "The variety show by monsters, for monsters! Puppetry, music, magic, burlesque, drag, comedy, poetry, storytelling, sideshow and more! This show is a fundraiser for the Sunday Community Free Store, 100% of ticket sales and tips will go directly to them.",
+      "ticket_url": "https://www.eventbrite.com/e/monster-show-for-monsters-portland-tickets-2005657583824?aff=oddtdtcreator",
+      "title": "Monster Show For Monsters",
+      "venue": {
+        "address": "1400 SE Morrison St",
+        "city": "Portland",
+        "latitude": 45.517046,
+        "longitude": -122.651421,
+        "name": "Peacock PDX"
+      }
+    },
+    {
+      "categories": [
         "music"
       ],
       "id": "willamette_week:20120096@2026-12-30T20:00",
@@ -78281,6 +78590,36 @@
         "latitude": 45.522775,
         "longitude": -122.658089,
         "name": "Nova PDX"
+      }
+    },
+    {
+      "categories": [
+        "nightlife"
+      ],
+      "end_at": "2027-01-01T01:00:00-08:00",
+      "id": "willamette_week:20612459@2026-12-31T21:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/368DdO0QdkWhQaaiMNiZyw.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.sickening.events/e/kiss-tell-new-years-eve?aff=cityspark",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-31T21:00:00-08:00",
+      "summary": "This New Years Eve, will you Kiss &amp; Tell? Join Harlow Quinzel for a night of dancing, drag, and delicious food and cocktails! December 31st at Aalto Lounge 9pm-1am",
+      "ticket_url": "https://www.sickening.events/e/kiss-tell-new-years-eve/tickets?aff=cityspark",
+      "title": "Kiss & Tell New Years Eve",
+      "venue": {
+        "address": "3356 SE Belmont St",
+        "city": "Portland",
+        "latitude": 45.516296,
+        "longitude": -122.629733,
+        "name": "Aalto Lounge"
       }
     },
     {
@@ -83427,6 +83766,33 @@
     },
     {
       "categories": [
+        "community"
+      ],
+      "id": "willamette_week:19514571@2027-01-04T00:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/PUYzW5rx3E-jeE4sYBxH3A.large.png",
+      "is_all_day": true,
+      "listing_url": "https://www.portland.gov/events/bids",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-04T00:00:00-08:00",
+      "title": "Bids and proposals",
+      "venue": {
+        "address": "Events Past events Past meetings and hearings Open bids and proposals Displaying 1 - 10 of 10 Search bids and proposals Services 2246180914 Merchant Services and Payment Gateway Services June 8, 2026 through- August 17, 2026 Label: Bids and proposals Construction 2271748034 CBWTP Process Heating Replacement June 24, 2026 through- August 4, 2026 Label: Bids and proposals Services 2272064176",
+        "city": "Portland",
+        "latitude": 45.52345,
+        "longitude": -122.67621,
+        "name": "Event menu"
+      }
+    },
+    {
+      "categories": [
         "family"
       ],
       "id": "willamette_week:20307657@2027-01-04T00:00",
@@ -84334,6 +84700,34 @@
     },
     {
       "categories": [
+        "civic"
+      ],
+      "id": "willamette_week:19339967@2027-01-05T09:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/9262f16d-9575-429e-a03f-df1f73c11f7f.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.portland.gov/auditor/council-clerk/events/2027/1/5/community-and-public-safety-committee-meeting",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-05T09:30:00-08:00",
+      "summary": "The Community and Public Safety Committee meets the first and third Tuesday of each month at 9:30 a.m.",
+      "title": "Community and Public Safety Committee Meeting",
+      "venue": {
+        "address": "1221 SW Fourth Avenue",
+        "city": "Portland",
+        "latitude": 45.515007,
+        "longitude": -122.679101,
+        "name": "City Council Chambers"
+      }
+    },
+    {
+      "categories": [
         "music"
       ],
       "id": "willamette_week:20457704@2027-01-05T09:30",
@@ -84619,6 +85013,34 @@
         "latitude": 45.30471,
         "longitude": -122.75995,
         "name": "Event Location"
+      }
+    },
+    {
+      "categories": [
+        "civic"
+      ],
+      "id": "willamette_week:19514579@2027-01-05T14:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/9262f16d-9575-429e-a03f-df1f73c11f7f.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.portland.gov/auditor/council-clerk/events/2027/1/5/housing-and-permitting-committee-meeting",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-05T14:00:00-08:00",
+      "summary": "The Housing and Permitting Committee meets the first and third Tuesday of each month at 2:00 p.m.",
+      "title": "Housing and Permitting Committee Meeting",
+      "venue": {
+        "address": "1221 SW Fourth Avenue",
+        "city": "Portland",
+        "latitude": 45.515007,
+        "longitude": -122.679101,
+        "name": "City Council Chambers"
       }
     },
     {
@@ -85181,6 +85603,33 @@
       "categories": [
         "community"
       ],
+      "id": "willamette_week:19595762@2027-01-06T00:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/KRzsaacRqUeRujVK3EyU6A.large.png",
+      "is_all_day": true,
+      "listing_url": "https://wccls.bibliocommons.com/v2/events?locations=7",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-06T00:00:00-08:00",
+      "title": "Wednesday Wigglers",
+      "venue": {
+        "address": "42461 NW Market Street",
+        "city": "Banks",
+        "latitude": 45.619839,
+        "longitude": -123.113832,
+        "name": "Banks Public Library"
+      }
+    },
+    {
+      "categories": [
+        "community"
+      ],
       "id": "willamette_week:19406981@2027-01-06T00:00",
       "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/kVvzjIZsOEunQX-z7zIA1w.large.png",
       "is_all_day": true,
@@ -85201,33 +85650,6 @@
         "latitude": 45.63873,
         "longitude": -122.66149,
         "name": "Vancouver"
-      }
-    },
-    {
-      "categories": [
-        "community"
-      ],
-      "id": "willamette_week:19595762@2027-01-06T00:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/KRzsaacRqUeRujVK3EyU6A.large.png",
-      "is_all_day": true,
-      "listing_url": "https://wccls.bibliocommons.com/v2/events?locations=7",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2027-01-06T00:00:00-08:00",
-      "title": "Wednesday Wigglers",
-      "venue": {
-        "address": "42461 NW Market St",
-        "city": "Banks",
-        "latitude": 45.619839,
-        "longitude": -123.113832,
-        "name": "Banks Public Library"
       }
     },
     {
@@ -85283,6 +85705,34 @@
         "latitude": 45.52345,
         "longitude": -122.67621,
         "name": "Portland"
+      }
+    },
+    {
+      "categories": [
+        "civic"
+      ],
+      "id": "willamette_week:19512654@2027-01-06T09:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/c2c9ff38-bff8-40cd-b343-8787c7519187.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.portland.gov/auditor/council-clerk/events/2027/1/6/city-council-meeting",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-06T09:30:00-08:00",
+      "summary": "City Council holds regular meetings at 9:30 a.m. on the first, second, fourth and fifth Wednesday and 6:00 p.m. on the third Wednesday of each month. If there is sufficient business, additional meetings are held the following Thursday at 2:00 p.m.",
+      "title": "City Council Meeting",
+      "venue": {
+        "address": "1221 SW Fourth Avenue",
+        "city": "Portland",
+        "latitude": 45.515007,
+        "longitude": -122.679101,
+        "name": "City Council Chambers"
       }
     },
     {
@@ -86396,6 +86846,34 @@
     },
     {
       "categories": [
+        "civic"
+      ],
+      "id": "willamette_week:19515456@2027-01-07T09:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/bb98f80b-0b3e-4af5-a30e-fa5b197c87e8.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.portland.gov/auditor/council-clerk/events/2027/1/7/finance-and-governance-committee-whole-meeting",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-07T09:30:00-08:00",
+      "summary": "The Finance and Governance Committee of the Whole meets the first, second, and fourth Thursday of each month at 9:30 a.m. and the third Wednesday of each month at 2:00 p.m.",
+      "title": "Finance and Governance Committee of the Whole Meeting",
+      "venue": {
+        "address": "1221 SW Fourth Avenue",
+        "city": "Portland",
+        "latitude": 45.515007,
+        "longitude": -122.679101,
+        "name": "City Council Chambers"
+      }
+    },
+    {
+      "categories": [
         "music"
       ],
       "id": "willamette_week:20584162@2027-01-07T10:00",
@@ -86748,6 +87226,34 @@
         "latitude": 45.30471,
         "longitude": -122.75995,
         "name": "Wilsonville"
+      }
+    },
+    {
+      "categories": [
+        "civic"
+      ],
+      "id": "willamette_week:18265638@2027-01-07T14:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/0edbe94b-9b8a-4c74-a802-194eca9cdb07.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.portland.gov/auditor/council-clerk/events/2027/1/7/city-council-meeting-tentative",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-07T14:00:00-08:00",
+      "summary": "City Council holds regular meetings at 9:30 a.m. on the first, second, fourth and fifth Wednesday and 6:00 p.m. on the third Wednesday of each month. If there is sufficient business, additional meetings are held the following Thursday at 2:00 p.m.",
+      "title": "City Council Meeting (tentative)",
+      "venue": {
+        "address": "1221 SW Fourth Avenue",
+        "city": "Portland",
+        "latitude": 45.515007,
+        "longitude": -122.679101,
+        "name": "City Council Chambers"
       }
     },
     {
@@ -87157,7 +87663,7 @@
       "summary": "DETAILS COMING SOON! Book Title: The School for Good Mothers by Jessmine Chan",
       "title": "Banks Community Book Club",
       "venue": {
-        "address": "42461 NW Market St",
+        "address": "42461 NW Market Street",
         "city": "Banks",
         "latitude": 45.619839,
         "longitude": -123.113832,
@@ -88969,7 +89475,7 @@
       }
     }
   ],
-  "generated_at": "2026-12-09T00:48:17+00:00",
+  "generated_at": "2026-12-09T12:52:33+00:00",
   "source_id": "willamette_week",
   "status": "ok"
 }
