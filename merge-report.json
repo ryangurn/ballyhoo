@@ -121,38 +121,6 @@
       "venue": "Portland Center Stage"
     },
     {
-      "dropped": "dopdx:17255428",
-      "kept": "ticketmaster:Z7r9jZ1AAvNx4",
-      "start_at": "2026-12-08T19:00:00-08:00",
-      "title_dropped": "In the Christmas Mood with the Glenn Miller Orchestra",
-      "title_kept": "In The Christmas Mood w/ Glenn Miller Orchestra",
-      "venue": "Newmark Theatre"
-    },
-    {
-      "dropped": "dopdx:17492966",
-      "kept": "ticketmaster:Z7r9jZ1AAvbfV",
-      "start_at": "2026-12-08T20:00:00-08:00",
-      "title_dropped": "Yaelokre",
-      "title_kept": "Yaelokre",
-      "venue": "McMenamins Crystal Ballroom"
-    },
-    {
-      "dropped": "dopdx:17720353",
-      "kept": "ticketmaster:Z7r9jZ1AAZY_M",
-      "start_at": "2026-12-08T20:00:00-08:00",
-      "title_dropped": "Miss May I x Born Of Osiris",
-      "title_kept": "Miss May I x Born Of Osiris - Ages 21+",
-      "venue": "Hawthorne Theatre"
-    },
-    {
-      "dropped": "dopdx:17411335",
-      "kept": "ticketmaster:Z7r9jZ1A70zoV",
-      "start_at": "2026-12-08T20:00:00-08:00",
-      "title_dropped": "Strawberry Guy",
-      "title_kept": "Strawberry Guy",
-      "venue": "Revolution Hall - Portland"
-    },
-    {
       "dropped": "willamette_week:20322832@2026-12-09T19:00",
       "kept": "dopdx:17984120",
       "start_at": "2026-12-09T19:30:00-08:00",
@@ -833,6 +801,22 @@
       "venue": "Helium Comedy Club - Portland"
     },
     {
+      "dropped": "dopdx:18172701",
+      "kept": "ticketmaster:Z7r9jZ1A7J38_",
+      "start_at": "2026-12-12T19:30:00-08:00",
+      "title_dropped": "Holiday Pops Spectacular - Click for showtimes",
+      "title_kept": "Oregon Symphony presents Holiday Pops Spectacular",
+      "venue": "Arlene Schnitzer Concert Hall"
+    },
+    {
+      "dropped": "willamette_week:18235588@2026-12-12T19:30",
+      "kept": "dopdx:18172701",
+      "start_at": "2026-12-12T19:30:00-08:00",
+      "title_dropped": "Holiday Pops Spectacular",
+      "title_kept": "Holiday Pops Spectacular - Click for showtimes",
+      "venue": "Arlene Schnitzer Concert Hall"
+    },
+    {
       "dropped": "obt:856",
       "kept": "ticketmaster:Z7r9jZ1AAAkPS",
       "start_at": "2026-12-12T19:30:00-08:00",
@@ -863,14 +847,6 @@
       "title_dropped": "Annie",
       "title_kept": "Annie (Touring)",
       "venue": "Winningstad Theatre"
-    },
-    {
-      "dropped": "willamette_week:18235588@2026-12-12T19:30",
-      "kept": "ticketmaster:Z7r9jZ1A7J38_",
-      "start_at": "2026-12-12T19:30:00-08:00",
-      "title_dropped": "Holiday Pops Spectacular",
-      "title_kept": "Oregon Symphony presents Holiday Pops Spectacular",
-      "venue": "Arlene Schnitzer Concert Hall"
     },
     {
       "dropped": "willamette_week:20169134@2026-12-12T19:30",
@@ -1609,20 +1585,28 @@
       "venue": "Showdown Saloon"
     },
     {
+      "dropped": "dopdx:18173269",
+      "kept": "ticketmaster:rZ7HnEZ1A4eeZd",
+      "start_at": "2026-12-18T20:30:00-08:00",
+      "title_dropped": "Tribute night to Pixies, The Clash, Interpol",
+      "title_kept": "THE PRIXIES (Pixies tribuite) with Radio Clash (The Clash tribute) & The Bright Lights (Interpol tribute)",
+      "venue": "Dante's"
+    },
+    {
+      "dropped": "willamette_week:20553243@2026-12-18T20:30",
+      "kept": "dopdx:18173269",
+      "start_at": "2026-12-18T20:00:00-08:00",
+      "title_dropped": "THE PRIXIES",
+      "title_kept": "Tribute night to Pixies, The Clash, Interpol",
+      "venue": "Dante's"
+    },
+    {
       "dropped": "willamette_week:20550762@2026-12-18T20:30",
       "kept": "dopdx:17907913",
       "start_at": "2026-12-18T20:30:00-08:00",
       "title_dropped": "Heart Throb: The Dream Date Show",
       "title_kept": "Heart Throb: The Dream Date Show",
       "venue": "Kickstand Comedy"
-    },
-    {
-      "dropped": "willamette_week:20553243@2026-12-18T20:30",
-      "kept": "ticketmaster:rZ7HnEZ1A4eeZd",
-      "start_at": "2026-12-18T20:30:00-08:00",
-      "title_dropped": "THE PRIXIES",
-      "title_kept": "THE PRIXIES (Pixies tribuite) with Radio Clash (The Clash tribute) & The Bright Lights (Interpol tribute)",
-      "venue": "Dante's"
     },
     {
       "dropped": "willamette_week:20322894@2026-12-18T22:00",
@@ -3273,9 +3257,9 @@
       "venue": "Showdown Saloon"
     }
   ],
-  "event_count": 4690,
-  "floor_check": "4690 events against a 4722-event baseline",
-  "generated_at": "2026-12-09T06:09:18+00:00",
+  "event_count": 4675,
+  "floor_check": "4675 events against a 4722-event baseline",
+  "generated_at": "2026-12-09T06:11:26+00:00",
   "problems": [],
   "sources": [
     "calagator",
