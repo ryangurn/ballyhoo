@@ -9,14 +9,6 @@
       "venue": "Helium Comedy Club - Portland"
     },
     {
-      "dropped": "willamette_week:19867868@2026-12-08T18:30",
-      "kept": "dopdx:17831370",
-      "start_at": "2026-12-08T18:30:00-08:00",
-      "title_dropped": "Special Event: Taylor Tomlinson",
-      "title_kept": "Taylor Tomlinson",
-      "venue": "Helium Comedy Club"
-    },
-    {
       "dropped": "willamette_week:19867868@2026-12-09T18:30",
       "kept": "dopdx:17831371",
       "start_at": "2026-12-09T18:30:00-08:00",
@@ -137,30 +129,6 @@
       "venue": "Newmark Theatre"
     },
     {
-      "dropped": "willamette_week:20530364@2026-12-08T19:00",
-      "kept": "dopdx:18063898",
-      "start_at": "2026-12-08T19:00:00-08:00",
-      "title_dropped": "\"Cello, Is This Thing On?\"-An Evening with Alexander Hersh",
-      "title_kept": "“Cello, Is This Thing On?”—An Evening with Alexander Hersh",
-      "venue": "Curious Comedy Theater"
-    },
-    {
-      "dropped": "willamette_week:19533233@2026-12-08T19:30",
-      "kept": "dopdx:17633660",
-      "start_at": "2026-12-08T19:30:00-08:00",
-      "title_dropped": "The Moth Mainstage",
-      "title_kept": "The Moth Mainstage in Portland",
-      "venue": "Arlene Schnitzer Concert Hall"
-    },
-    {
-      "dropped": "willamette_week:20095175@2026-12-08T19:30",
-      "kept": "ticketmaster:rZ7HnEZ1Af8P-V",
-      "start_at": "2026-12-08T19:30:00-08:00",
-      "title_dropped": "Two-Step Tuesday with Shorty and the Mustangs and Dance Lessons with Peggy",
-      "title_kept": "Two-Step Tuesday with Shorty and the Mustangs and Dance Lessons with Peggy",
-      "venue": "Showdown Saloon"
-    },
-    {
       "dropped": "dopdx:17492966",
       "kept": "ticketmaster:Z7r9jZ1AAvbfV",
       "start_at": "2026-12-08T20:00:00-08:00",
@@ -177,36 +145,12 @@
       "venue": "Hawthorne Theatre"
     },
     {
-      "dropped": "willamette_week:19736174@2026-12-08T20:00",
-      "kept": "dopdx:17720353",
-      "start_at": "2026-12-08T20:00:00-08:00",
-      "title_dropped": "Miss May I x Born of Osiris: The Perpetural Iron Tour",
-      "title_kept": "Miss May I x Born Of Osiris",
-      "venue": "Hawthorne Theatre"
-    },
-    {
       "dropped": "dopdx:17411335",
       "kept": "ticketmaster:Z7r9jZ1A70zoV",
       "start_at": "2026-12-08T20:00:00-08:00",
       "title_dropped": "Strawberry Guy",
       "title_kept": "Strawberry Guy",
       "venue": "Revolution Hall - Portland"
-    },
-    {
-      "dropped": "willamette_week:19579504@2026-12-08T20:00",
-      "kept": "dopdx:17411335",
-      "start_at": "2026-12-08T20:00:00-08:00",
-      "title_dropped": "Strawberry Guy",
-      "title_kept": "Strawberry Guy",
-      "venue": "Revolution Hall"
-    },
-    {
-      "dropped": "willamette_week:20586585@2026-12-08T20:00",
-      "kept": "dopdx:18144597",
-      "start_at": "2026-12-08T20:00:00-08:00",
-      "title_dropped": "The Bechdel Set: An Inclusive, Feminist Comedy Show",
-      "title_kept": "The Bechdel Set: An Inclusive, Feminist Comedy Show",
-      "venue": "Haymaker"
     },
     {
       "dropped": "willamette_week:20322832@2026-12-09T19:00",
@@ -3303,11 +3247,43 @@
       "title_dropped": "Disney Beauty and the Beast",
       "title_kept": "Beauty And The Beast (Touring)",
       "venue": "Keller Auditorium"
+    },
+    {
+      "dropped": "willamette_week:20522346@2027-01-08T18:30",
+      "kept": "ticketmaster:rZ7HnEZ1A4vE0d",
+      "start_at": "2027-01-08T18:30:00-08:00",
+      "title_dropped": "WINTERFEST 2027 - DAY 1",
+      "title_kept": "WINTERFEST 2027 - DAY 1",
+      "venue": "Dante's"
+    },
+    {
+      "dropped": "willamette_week:19145077@2027-01-08T19:00",
+      "kept": "ticketmaster:vvG1HZ_G3wvj7Q",
+      "start_at": "2027-01-08T19:00:00-08:00",
+      "title_dropped": "Brad Williams: The Big & Small Tour",
+      "title_kept": "Brad Williams: The Big & Small Tour",
+      "venue": "Arlene Schnitzer Concert Hall"
+    },
+    {
+      "dropped": "willamette_week:17962710@2027-01-08T19:30",
+      "kept": "ticketmaster:Z7r9jZ1A7-z-w",
+      "start_at": "2027-01-08T19:30:00-08:00",
+      "title_dropped": "Disney Beauty and the Beast",
+      "title_kept": "Beauty And The Beast (Touring)",
+      "venue": "Keller Auditorium"
+    },
+    {
+      "dropped": "willamette_week:20522347@2027-01-08T20:00",
+      "kept": "ticketmaster:rZ7HnEZ1A4v90S",
+      "start_at": "2027-01-08T20:00:00-08:00",
+      "title_dropped": "Rose Gerber and The Lowtimers",
+      "title_kept": "Rose Gerber and The Lowtimers",
+      "venue": "Showdown Saloon"
     }
   ],
-  "event_count": 4744,
-  "floor_check": "4744 events against a 4737-event baseline",
-  "generated_at": "2026-12-08T23:02:30+00:00",
+  "event_count": 4684,
+  "floor_check": "4684 events against a 4740-event baseline",
+  "generated_at": "2026-12-09T00:49:53+00:00",
   "problems": [],
   "sources": [
     "calagator",
