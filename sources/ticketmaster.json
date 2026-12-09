@@ -2,34 +2,6 @@
   "events": [
     {
       "categories": [
-        "arts"
-      ],
-      "id": "ticketmaster:Z7r9jZ1AAvE0Z",
-      "image_url": "https://s1.ticketm.net/dam/a/6e2/74b2b000-d29c-480b-b172-f40cfc3de6e2_RETINA_LANDSCAPE_16_9.jpg",
-      "is_all_day": false,
-      "listing_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvE0Z",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "ticketmaster",
-        "name": "Ticketmaster",
-        "url": "https://www.ticketmaster.com"
-      },
-      "start_at": "2026-12-08T18:30:00-08:00",
-      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvE0Z",
-      "title": "Taylor Tomlinson",
-      "venue": {
-        "address": "1510 SE 9th Ave",
-        "city": "Portland",
-        "latitude": 45.513901,
-        "longitude": -122.642799,
-        "name": "Helium Comedy Club - Portland"
-      }
-    },
-    {
-      "categories": [
         "music"
       ],
       "id": "ticketmaster:Z7r9jZ1AAvNx4",
@@ -2072,7 +2044,7 @@
         "url": "https://www.ticketmaster.com"
       },
       "start_at": "2026-12-13T21:00:00-08:00",
-      "summary": "CHURCH OF HIVEgothic - industrial - darkwave - dance party 9pm : $5 : 21+",
+      "summary": "CHURCH OF HIVE gothic - industrial - darkwave - dance party OWEN 9pm : $5 : 21+",
       "ticket_url": "https://www.ticketweb.com/event/church-of-hive-star-theater-tickets/14971853",
       "title": "CHURCH OF HIVE",
       "venue": {
@@ -7396,6 +7368,35 @@
       "categories": [
         "arts"
       ],
+      "id": "ticketmaster:vvG1HZ_bKBmjK5",
+      "image_url": "https://s1.ticketm.net/dam/a/f77/86ff3f6c-5a81-4c89-a149-0da887652f77_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://portland5.evenue.net/cgi-bin/ncommerce3/SEGetEventInfo?ticketCode=GS%3APCPA%3APCPA26%3ANT0121B%3A&linkID=pcpa&shopperContext=&pc=&caller=&appCode=&groupCode=IGLAZER&cgc=",
+      "organizer": "LIVE NATION MUSIC",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-01-21T21:30:00-08:00",
+      "ticket_url": "https://portland5.evenue.net/cgi-bin/ncommerce3/SEGetEventInfo?ticketCode=GS%3APCPA%3APCPA26%3ANT0121B%3A&linkID=pcpa&shopperContext=&pc=&caller=&appCode=&groupCode=IGLAZER&cgc=",
+      "title": "Ilana Glazer Live!",
+      "venue": {
+        "address": "1111 S.W. Broadway",
+        "city": "Portland",
+        "latitude": 45.5044355,
+        "longitude": -122.6855578,
+        "name": "Newmark Theatre"
+      }
+    },
+    {
+      "categories": [
+        "arts"
+      ],
       "id": "ticketmaster:Z7r9jZ1AA7AFK",
       "image_url": "https://s1.ticketm.net/dam/a/f2a/0235db04-17df-477f-83f9-a9959e03ff2a_RETINA_LANDSCAPE_16_9.jpg",
       "is_all_day": false,
@@ -9925,6 +9926,37 @@
         "latitude": 45.53118896,
         "longitude": -122.66645813,
         "name": "Moda Center"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "id": "ticketmaster:rZ7HnEZ1A4ek1K",
+      "image_url": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketweb.com/event/neros-day-at-disneyland-star-theater-tickets/15086293",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-02-06T21:00:00-08:00",
+      "summary": "Nero's Day at DisneylandDoors: 8:00pm Show: 9:00pm All Ages Nero's Day at Disneyland is the cult experimental electronic project of Los Angeles-based composer and producer Lauren Bousfield. Emerging in the mid-2000s, the project developed a singular collision of breakcore, digital hardcore, synth-punk, classical composition, distorted pop melodies, and manic, almost theatrical electronics. The project's landmark 2009 album From Rotting Fantasylands became an underground classic, building a devoted following around Bousfield's hyper-detailed production and surreal vision of consumer culture, collapsing technology, and American fantasy. Years before hyperpop became a defined movement, Nero's Day at Disneyland was already pushing electronic music toward the chaotic, maximalist sound that would increasingly define the following generation. After Nero's Day at Disneyland, Bousfield continued releasing acclaimed experimental electronic music under her own name while working as a composer and sound designer across film, television, and video games. In the years since, the original project has found a new generation of listeners online, sitting naturally alongside artists like Machine Girl, femtanyl, Black Dresses, and the wider resurgence of breakcore and internet-born experimental pop. In August 2026, Nero's Day at Disneyland released , \"rdquo\" -> ∅Babylon,\" bringing the project into its newest chapter nearly two decades after it first appeared.",
+      "ticket_url": "https://www.ticketweb.com/event/neros-day-at-disneyland-star-theater-tickets/15086293",
+      "title": "Nero's Day at Disneyland",
+      "venue": {
+        "address": "13 NW Sixth Avenue",
+        "city": "Portland",
+        "latitude": 45.523588,
+        "longitude": -122.676857,
+        "name": "Star Theater"
       }
     },
     {
@@ -16549,6 +16581,37 @@
       "categories": [
         "music"
       ],
+      "id": "ticketmaster:rZ7HnEZ1A4eaqN",
+      "image_url": "https://s1.ticketm.net/dam/c/bea/03d47f66-d37b-4aca-aa17-0135be64dbea_105801_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketweb.com/event/okonski-star-theater-tickets/15089763",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 33.45,
+        "min": 33.45
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-03-31T20:00:00-07:00",
+      "summary": "Doors: 7:00pm Show: 8:00pm Ages: 21+ , \"rdquo\" -> There's a charm to Okonski's stripped-down performances that hides vivid composition and knowing arrangements\" - Jazzwise , \"rdquo\" -> Okonski's Entrance Music runs for a blissful half hour that just leaves the listener wanting more of its quiet, subtly intense luminescence\"﻿ - Glide Magazine Okonski is the eponymous piano trio led by Asheville, North Carolina--based pianist Steve Okonski, featuring Michael Isvara Montgomery on upright bass and Aaron Frazer on drums. Often recording fully improvised performances directly to tape, the trio's music has been described as meditative, introspective, and ethereal. Okonski's compositions emphasize space and melody, pairing expressive piano lines with subtle rhythm and texture. A longtime collaborator with Durand Jones & The Indications, he has also worked with Say She She, BJ the Chicago Kid, and Scott McMicken, among others. All three Okonski releases, including 2025's Entrance Music are out now on Colemine Records.",
+      "ticket_url": "https://www.ticketweb.com/event/okonski-star-theater-tickets/15089763",
+      "title": "Okonski",
+      "venue": {
+        "address": "13 NW Sixth Avenue",
+        "city": "Portland",
+        "latitude": 45.523588,
+        "longitude": -122.676857,
+        "name": "Star Theater"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
       "id": "ticketmaster:Z7r9jZ1AA7Y80",
       "image_url": "https://s1.ticketm.net/dam/c/f51/ee785ed6-f806-4195-98f4-69f67e09df51_106201_RETINA_LANDSCAPE_16_9.jpg",
       "is_all_day": false,
@@ -17726,6 +17789,68 @@
     },
     {
       "categories": [
+        "music"
+      ],
+      "id": "ticketmaster:rZ7HnEZ1A4e3AS",
+      "image_url": "https://s1.ticketm.net/dam/c/bea/03d47f66-d37b-4aca-aa17-0135be64dbea_105801_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketweb.com/event/avishai-cohen-big-vicious-jack-london-revue-tickets/15092173",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 237.39,
+        "min": 31.39
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-04-13T19:00:00-07:00",
+      "summary": "Avishai Cohen Big Vicious - EARLY SHOWSoul'd Out Presents: Avishai Cohen Big Vicious EARLY SHOW Doors: 6:00pm Show: 7:00pm 21+ Big Vicious, led by trumpeter Avishai Cohen, is a band of long-time friends steeped in deep musical understanding and shared heritage. Together they create an intricate atmosphere of textures from ambient music, electronic music, and psychedelia woven with grooves from alternative rock, trip-hop and more. In April 2027, the band is set to release their highly anticipated sophomore release on ECM, Is It Really Happening. Avishai Cohen is globally recognized as a musician with an individual sound and a questing spirit, an ever-creative player-composer open to multiple strains of jazz and active as a leader, co-leader, and sideman. Aside from the acclaimed work with his quartet over the last several years, and previously his trio work under the moniker Triveni, the trumpeter has also recorded and toured the world as part of the Mark Turner Quartet, the SFJAZZ Collective, Jazz100, Zakir Hussain, and the 3 Cohens Sextet -- with his sister, clarinetist-saxophonist Anat, and brother, saxophonist Yuval. In 2024, Cohen released the acclaimed acoustic quartet album, Ashes to Gold, a deeply introspective and richly textured exploration of life's transitions and renewal. The album showcases Cohen's ability to blend lyrical beauty with technical brilliance, further solidifying his reputation as a boundary-pushing innovator in contemporary jazz. JLR Seating Map Notes: For this show, you may reserve individual tables on the map pictured. Note that some tables have limited sightlines as noted. General Admission ticket holders note that seating and sightlines are limted and may be standing room only. All table reservations include admission. Instructions: For Table Reservations: Note the relative location of the stage and bar on the map. Then click a table number to see prices, or click \"Show All Tickets\". Click the + button to add a specific table to your cart. For General Admission tickets: click the \"GA Standing\" area. Click the + button to add additional tickets. Click \"Agree & Checkout\"",
+      "ticket_url": "https://www.ticketweb.com/event/avishai-cohen-big-vicious-jack-london-revue-tickets/15092173",
+      "title": "Avishai Cohen Big Vicious - EARLY SHOW",
+      "venue": {
+        "address": "529 SW 4th Ave.",
+        "city": "Portland",
+        "latitude": 45.519452,
+        "longitude": -122.676291,
+        "name": "Jack London Revue"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "id": "ticketmaster:rZ7HnEZ1A4e3kd",
+      "image_url": "https://s1.ticketm.net/dam/c/bea/03d47f66-d37b-4aca-aa17-0135be64dbea_105801_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketweb.com/event/avishai-cohen-big-vicious-jack-london-revue-tickets/15092183",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 237.39,
+        "min": 31.39
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-04-13T21:30:00-07:00",
+      "summary": "Avishai Cohen Big Vicious - Late ShowSoul'd Out Presents: Avishai Cohen Big Vicious LATE SHOW Doors: 9:00pm Show: 9:30pm 21+ Big Vicious, led by trumpeter Avishai Cohen, is a band of long-time friends steeped in deep musical understanding and shared heritage. Together they create an intricate atmosphere of textures from ambient music, electronic music, and psychedelia woven with grooves from alternative rock, trip-hop and more. In April 2027, the band is set to release their highly anticipated sophomore release on ECM, Is It Really Happening. Avishai Cohen is globally recognized as a musician with an individual sound and a questing spirit, an ever-creative player-composer open to multiple strains of jazz and active as a leader, co-leader, and sideman. Aside from the acclaimed work with his quartet over the last several years, and previously his trio work under the moniker Triveni, the trumpeter has also recorded and toured the world as part of the Mark Turner Quartet, the SFJAZZ Collective, Jazz100, Zakir Hussain, and the 3 Cohens Sextet -- with his sister, clarinetist-saxophonist Anat, and brother, saxophonist Yuval. In 2024, Cohen released the acclaimed acoustic quartet album, Ashes to Gold, a deeply introspective and richly textured exploration of life's transitions and renewal. The album showcases Cohen's ability to blend lyrical beauty with technical brilliance, further solidifying his reputation as a boundary-pushing innovator in contemporary jazz. JLR Seating Map Notes: For this show, you may reserve individual tables on the map pictured. Note that some tables have limited sightlines as noted. General Admission ticket holders note that seating and sightlines are limted and may be standing room only. All table reservations include admission. Instructions: For Table Reservations: Note the relative location of the stage and bar on the map. Then click a table number to see prices, or click \"Show All Tickets\". Click the + button to add a specific table to your cart. For General Admission tickets: click the \"GA Standing\" area. Click the + button to add additional tickets. Click \"Agree & Checkout\"",
+      "ticket_url": "https://www.ticketweb.com/event/avishai-cohen-big-vicious-jack-london-revue-tickets/15092183",
+      "title": "Avishai Cohen Big Vicious - Late Show",
+      "venue": {
+        "address": "529 SW 4th Ave.",
+        "city": "Portland",
+        "latitude": 45.519452,
+        "longitude": -122.676291,
+        "name": "Jack London Revue"
+      }
+    },
+    {
+      "categories": [
         "sports"
       ],
       "id": "ticketmaster:Z7r9jZ1AA70Gg",
@@ -18460,6 +18585,37 @@
         "latitude": 45.5201,
         "longitude": -122.6884,
         "name": "Arlene Schnitzer Concert Hall"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "id": "ticketmaster:rZ7HnEZ1A4eajS",
+      "image_url": "https://s1.ticketm.net/dam/a/b5f/3fadd6c7-b756-444d-9bf5-ecbdebcfdb5f_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketweb.com/event/forager-star-theater-tickets/15089733",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 27.27,
+        "min": 27.27
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-04-24T20:00:00-07:00",
+      "summary": "FORAGERDoors: 7:00pm Show: 8:00pm 21+ FORAGER is Shyamala, Jack Broza, & Colum Enrique.",
+      "ticket_url": "https://www.ticketweb.com/event/forager-star-theater-tickets/15089733",
+      "title": "FORAGER",
+      "venue": {
+        "address": "13 NW Sixth Avenue",
+        "city": "Portland",
+        "latitude": 45.523588,
+        "longitude": -122.676857,
+        "name": "Star Theater"
       }
     },
     {
@@ -19513,6 +19669,34 @@
     },
     {
       "categories": [
+        "music"
+      ],
+      "id": "ticketmaster:Z7r9jZ1AAAze9",
+      "image_url": "https://s1.ticketm.net/dam/a/92e/d9f90b55-96c0-4d83-8f1a-7cb875fa792e_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAze9",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-05-10T19:30:00-07:00",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAze9",
+      "title": "Panchiko - All Ages to Enter, 21 & Over to Drink",
+      "venue": {
+        "address": "1310 NE 9th Ave",
+        "city": "Portland",
+        "latitude": 45.5289,
+        "longitude": -122.6436,
+        "name": "Stumptown Music Hall - OR"
+      }
+    },
+    {
+      "categories": [
         "sports"
       ],
       "id": "ticketmaster:Z7r9jZ1AA70G_",
@@ -20385,6 +20569,34 @@
         "latitude": 45.497799,
         "longitude": -122.693703,
         "name": "Keller Auditorium"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "id": "ticketmaster:Z7r9jZ1AAAz7x",
+      "image_url": "https://s1.ticketm.net/dam/a/29b/313d9036-7439-46ed-ad10-39e861dfe29b_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAz7x",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-05-16T20:00:00-07:00",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAz7x",
+      "title": "Two Door Cinema Club",
+      "venue": {
+        "address": "1310 NE 9th Ave",
+        "city": "Portland",
+        "latitude": 45.5289,
+        "longitude": -122.6436,
+        "name": "Stumptown Music Hall - OR"
       }
     },
     {
@@ -22333,6 +22545,34 @@
     },
     {
       "categories": [
+        "music"
+      ],
+      "id": "ticketmaster:Z7r9jZ1AAAzeA",
+      "image_url": "https://s1.ticketm.net/dam/a/9f4/b74e92f6-13ad-4480-8b6c-ba73df9259f4_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzeA",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-07-23T19:00:00-07:00",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzeA",
+      "title": "All Time Low w/ 3OH!3",
+      "venue": {
+        "address": "1310 NE 9th Ave",
+        "city": "Portland",
+        "latitude": 45.5289,
+        "longitude": -122.6436,
+        "name": "Stumptown Music Hall - OR"
+      }
+    },
+    {
+      "categories": [
         "sports"
       ],
       "id": "ticketmaster:Z7r9jZ1AA70j7",
@@ -23264,7 +23504,7 @@
       }
     }
   ],
-  "generated_at": "2026-12-08T16:37:21+00:00",
+  "generated_at": "2026-12-09T02:32:51+00:00",
   "source_id": "ticketmaster",
   "status": "ok"
 }
