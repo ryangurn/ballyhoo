@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:50:30+00:00",
+  "generated_at": "2026-12-09T12:15:40+00:00",
   "sources": [
     {
       "event_count": 27,
@@ -12,7 +12,7 @@
       "event_count": 917,
       "last_run_at": "2026-12-09T06:03:45+00:00",
       "source_id": "dopdx",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/dopdx.json"
     },
     {
@@ -45,16 +45,16 @@
     },
     {
       "event_count": 10,
-      "last_run_at": "2026-12-08T19:15:08+00:00",
+      "last_run_at": "2026-12-09T12:14:54+00:00",
       "source_id": "oregon_city_farmers_market",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/oregon_city_farmers_market.json"
     },
     {
       "event_count": 184,
       "last_run_at": "2026-12-09T05:56:45+00:00",
       "source_id": "oregon_metro",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/oregon_metro.json"
     },
     {
@@ -68,7 +68,7 @@
       "event_count": 0,
       "last_run_at": "2026-12-09T06:08:32+00:00",
       "source_id": "portland_parks",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/portland_parks.json"
     },
     {
