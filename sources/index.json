@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:53:40+00:00",
+  "generated_at": "2026-12-09T16:30:14+00:00",
   "sources": [
     {
       "event_count": 27,
@@ -40,7 +40,7 @@
       "event_count": 46,
       "last_run_at": "2026-12-09T07:12:04+00:00",
       "source_id": "obt",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/obt.json"
     },
     {
@@ -72,17 +72,17 @@
       "url": "sources/portland_parks.json"
     },
     {
-      "event_count": 811,
-      "last_run_at": "2026-12-09T02:32:51+00:00",
+      "event_count": 810,
+      "last_run_at": "2026-12-09T16:29:22+00:00",
       "source_id": "ticketmaster",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/ticketmaster.json"
     },
     {
       "event_count": 18,
       "last_run_at": "2026-12-09T09:25:07+00:00",
       "source_id": "vancouver_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/vancouver_farmers_market.json"
     },
     {
