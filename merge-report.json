@@ -2609,6 +2609,14 @@
       "venue": "Kelly's Olympian"
     },
     {
+      "dropped": "willamette_week:20620174@2026-12-28T19:00",
+      "kept": "ticketmaster:rZ7HnEZ1A47vPK",
+      "start_at": "2026-12-28T19:00:00-08:00",
+      "title_dropped": "Square Dancing with Caller Jane Palmieri and Alexander Muñoz with Forty Drop Few/Karaoke @ 9:30",
+      "title_kept": "Square Dancing with Caller Jane Palmieri and Alexander Muñoz with Forty Drop Few/Karaoke @ 9:30",
+      "venue": "Showdown Saloon"
+    },
+    {
       "dropped": "willamette_week:20534660@2026-12-28T19:30",
       "kept": "dopdx:18072528",
       "start_at": "2026-12-28T20:00:00-08:00",
@@ -3145,6 +3153,14 @@
       "venue": "Jack London Revue"
     },
     {
+      "dropped": "willamette_week:20620183@2027-01-07T19:00",
+      "kept": "ticketmaster:rZ7HnEZ1A47vJd",
+      "start_at": "2027-01-07T19:00:00-08:00",
+      "title_dropped": "Line Dancing Lessons with Kat",
+      "title_kept": "Line Dancing Lessons with Kat",
+      "venue": "Showdown Saloon"
+    },
+    {
       "dropped": "willamette_week:18235591@2027-01-07T19:30",
       "kept": "ticketmaster:Z7r9jZ1A7J7OZ",
       "start_at": "2027-01-07T19:30:00-08:00",
@@ -3257,9 +3273,9 @@
       "venue": "Revolution Hall - Portland"
     }
   ],
-  "event_count": 4611,
-  "floor_check": "4611 events against a 4689-event baseline",
-  "generated_at": "2026-12-10T14:20:08+00:00",
+  "event_count": 4664,
+  "floor_check": "4664 events against a 4682-event baseline",
+  "generated_at": "2026-12-10T19:48:27+00:00",
   "problems": [],
   "sources": [
     "calagator",
