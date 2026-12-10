@@ -1,22 +1,6 @@
 {
   "duplicates_merged": [
     {
-      "dropped": "willamette_week:19867868@2026-12-09T18:30",
-      "kept": "dopdx:17831371",
-      "start_at": "2026-12-09T18:30:00-08:00",
-      "title_dropped": "Special Event: Taylor Tomlinson",
-      "title_kept": "Taylor Tomlinson",
-      "venue": "Helium Comedy Club"
-    },
-    {
-      "dropped": "willamette_week:19570883@2026-12-09T19:00",
-      "kept": "dopdx:17634654",
-      "start_at": "2026-12-09T19:00:00-08:00",
-      "title_dropped": "Suicide Silence",
-      "title_kept": "Suicide Silence: REMINDERS OF HELL TOUR",
-      "venue": "Hawthorne Theatre"
-    },
-    {
       "dropped": "willamette_week:20377411@2026-12-10T17:30",
       "kept": "dopdx:17770440",
       "start_at": "2026-12-10T17:30:00-08:00",
@@ -121,14 +105,6 @@
       "venue": "Portland Center Stage"
     },
     {
-      "dropped": "willamette_week:20322832@2026-12-09T19:00",
-      "kept": "dopdx:17984120",
-      "start_at": "2026-12-09T19:30:00-08:00",
-      "title_dropped": "Slow Joy",
-      "title_kept": "Slow Joy",
-      "venue": "The High Limit Room"
-    },
-    {
       "dropped": "dopdx:17262350",
       "kept": "ticketmaster:Z7r9jZ1A7J38E",
       "start_at": "2026-12-09T19:30:00-08:00",
@@ -137,44 +113,12 @@
       "venue": "Arlene Schnitzer Concert Hall"
     },
     {
-      "dropped": "willamette_week:19533185@2026-12-09T19:30",
-      "kept": "dopdx:17262350",
-      "start_at": "2026-12-09T19:30:00-08:00",
-      "title_dropped": "Merry-achi Christmas with Mariachi Sol de México® de José Hernández",
-      "title_kept": "Merry-achi Christmas with Mariachi Sol de México® de José Hernández",
-      "venue": "Arlene Schnitzer Concert Hall"
-    },
-    {
-      "dropped": "willamette_week:20169134@2026-12-09T19:30",
-      "kept": "ticketmaster:Z7r9jZ1AAvboz",
-      "start_at": "2026-12-09T19:30:00-08:00",
-      "title_dropped": "Little Shop of Horrors",
-      "title_kept": "Little Shop of Horrors",
-      "venue": "Portland Center Stage"
-    },
-    {
       "dropped": "dopdx:17873686",
       "kept": "ticketmaster:Z7r9jZ1AAe7OZ",
       "start_at": "2026-12-09T20:00:00-08:00",
       "title_dropped": "Spike and the Gimme Gimmes",
       "title_kept": "Spike and the Gimme Gimmes w/ Riverboat Gamblers",
       "venue": "McMenamins Crystal Ballroom"
-    },
-    {
-      "dropped": "willamette_week:19053291@2026-12-09T20:00",
-      "kept": "dopdx:17352828",
-      "start_at": "2026-12-09T20:00:00-08:00",
-      "title_dropped": "The Bobby Lees",
-      "title_kept": "The Bobby Lees",
-      "venue": "Aladdin Theater"
-    },
-    {
-      "dropped": "willamette_week:20438124@2026-12-09T20:30",
-      "kept": "ticketmaster:rZ7HnEZ1AfoeuV",
-      "start_at": "2026-12-09T20:30:00-08:00",
-      "title_dropped": "Whiskey Wednesday with Intermediate Two-Step Lessons and The Spare Parts",
-      "title_kept": "Whiskey Wednesday with Intermediate Two-Step Lessons and The Spare Parts",
-      "venue": "Showdown Saloon"
     },
     {
       "dropped": "willamette_week:20306931@2026-12-10T19:00",
@@ -3263,11 +3207,75 @@
       "title_dropped": "Rose Gerber and The Lowtimers",
       "title_kept": "Rose Gerber and The Lowtimers",
       "venue": "Showdown Saloon"
+    },
+    {
+      "dropped": "willamette_week:17962710@2027-01-09T14:00",
+      "kept": "ticketmaster:Z7r9jZ1A7-z-V",
+      "start_at": "2027-01-09T14:00:00-08:00",
+      "title_dropped": "Disney Beauty and the Beast",
+      "title_kept": "Beauty And The Beast (Touring)",
+      "venue": "Keller Auditorium"
+    },
+    {
+      "dropped": "willamette_week:20522348@2027-01-09T18:30",
+      "kept": "ticketmaster:rZ7HnEZ1A4vE0N",
+      "start_at": "2027-01-09T18:30:00-08:00",
+      "title_dropped": "WINTERFEST 2027 - DAY 2",
+      "title_kept": "WINTERFEST 2027 - DAY 2",
+      "venue": "Dante's"
+    },
+    {
+      "dropped": "willamette_week:19679626@2027-01-09T19:00",
+      "kept": "ticketmaster:vvG1HZ_83qAIWA",
+      "start_at": "2027-01-09T19:00:00-08:00",
+      "title_dropped": "Portland Trail Blazers vs. Charlotte Hornets",
+      "title_kept": "Portland Trail Blazers vs. Charlotte Hornets",
+      "venue": "Moda Center"
+    },
+    {
+      "dropped": "willamette_week:18235591@2027-01-09T19:30",
+      "kept": "ticketmaster:Z7r9jZ1A7J7Ov",
+      "start_at": "2027-01-09T19:30:00-08:00",
+      "title_dropped": "Shostakovich & Rachmaninoff",
+      "title_kept": "Oregon Symphony presents Shostakovich & Rachmaninoff",
+      "venue": "Arlene Schnitzer Concert Hall"
+    },
+    {
+      "dropped": "willamette_week:17962710@2027-01-09T19:30",
+      "kept": "ticketmaster:Z7r9jZ1A7-z-S",
+      "start_at": "2027-01-09T19:30:00-08:00",
+      "title_dropped": "Disney Beauty and the Beast",
+      "title_kept": "Beauty And The Beast (Touring)",
+      "venue": "Keller Auditorium"
+    },
+    {
+      "dropped": "willamette_week:20498761@2027-01-09T20:00",
+      "kept": "ticketmaster:rZ7HnEZ1A4vOrd",
+      "start_at": "2027-01-09T20:00:00-08:00",
+      "title_dropped": "Grandifolia",
+      "title_kept": "GRANDIFOLIA",
+      "venue": "Jack London Revue"
+    },
+    {
+      "dropped": "willamette_week:20128965@2027-01-09T20:00",
+      "kept": "ticketmaster:rZ7HnEZ1AfuZ3f",
+      "start_at": "2027-01-09T20:00:00-08:00",
+      "title_dropped": "Shannon McNally",
+      "title_kept": "Shannon McNally",
+      "venue": "Showdown Saloon"
+    },
+    {
+      "dropped": "willamette_week:20341782@2027-01-09T20:00",
+      "kept": "ticketmaster:Z7r9jZ1AA7MAy",
+      "start_at": "2027-01-09T20:00:00-08:00",
+      "title_dropped": "Dogs In A Pile",
+      "title_kept": "Dogs In A Pile",
+      "venue": "Revolution Hall - Portland"
     }
   ],
-  "event_count": 4699,
-  "floor_check": "4699 events against a 4690-event baseline",
-  "generated_at": "2026-12-10T03:53:07+00:00",
+  "event_count": 4659,
+  "floor_check": "4659 events against a 4690-event baseline",
+  "generated_at": "2026-12-10T04:15:46+00:00",
   "problems": [],
   "sources": [
     "calagator",
