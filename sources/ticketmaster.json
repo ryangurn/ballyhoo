@@ -2,34 +2,6 @@
   "events": [
     {
       "categories": [
-        "arts"
-      ],
-      "id": "ticketmaster:Z7r9jZ1AAvb3f",
-      "image_url": "https://s1.ticketm.net/dam/a/2c8/212bcfc5-dba6-4537-b62e-d63d6ceac2c8_RETINA_LANDSCAPE_16_9.jpg",
-      "is_all_day": false,
-      "listing_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvb3f",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "ticketmaster",
-        "name": "Ticketmaster",
-        "url": "https://www.ticketmaster.com"
-      },
-      "start_at": "2026-12-10T14:00:00-08:00",
-      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvb3f",
-      "title": "Little Shop of Horrors",
-      "venue": {
-        "address": "128 NW 11th Ave",
-        "city": "Portland",
-        "latitude": 45.5303,
-        "longitude": -122.684799,
-        "name": "Portland Center Stage"
-      }
-    },
-    {
-      "categories": [
         "music"
       ],
       "id": "ticketmaster:rZ7HnEZ1Af-x8S",
@@ -526,7 +498,7 @@
       "id": "ticketmaster:rZ7HnEZ1Af8AOf",
       "image_url": "https://s1.ticketm.net/dam/c/677/c58dd0af-cda8-49b2-bdaf-068540c3a677_106541_RETINA_LANDSCAPE_16_9.jpg",
       "is_all_day": false,
-      "listing_url": "https://www.ticketweb.com/event/fluff-gravy-records-15th-showdown-saloon-tickets/14405814",
+      "listing_url": "https://www.ticketweb.com/event/fluff-and-gravy-records-15th-showdown-saloon-tickets/14405814",
       "price": {
         "currency": "USD",
         "is_free": false,
@@ -540,8 +512,8 @@
       },
       "start_at": "2026-12-11T19:30:00-08:00",
       "summary": "This event is 21 and over. Any ticket holder unable to present valid identification indicating that they are at least 21 years of age will not be admitted to this event, and will not be eligible for a refund.",
-      "ticket_url": "https://www.ticketweb.com/event/fluff-gravy-records-15th-showdown-saloon-tickets/14405814",
-      "title": "FLUFF & GRAVY RECORDS 15TH ANNIVERSARY ~ NIGHT 2",
+      "ticket_url": "https://www.ticketweb.com/event/fluff-and-gravy-records-15th-showdown-saloon-tickets/14405814",
+      "title": "Fluff and Gravy Records 15th Anniversary Celebration Night Two featuring Alela Diane, Anna Tivel, and more",
       "venue": {
         "address": "1195 SE Powell Blvd",
         "city": "Portland",
@@ -2450,6 +2422,37 @@
         "latitude": 45.523,
         "longitude": -122.67443,
         "name": "Dante's"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "id": "ticketmaster:rZ7HnEZ1A47AaS",
+      "image_url": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketweb.com/event/twirl-star-theater-tickets/15105273",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 23.15,
+        "min": 23.15
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2026-12-18T21:00:00-08:00",
+      "summary": "Twirl - Holigay CelebrationJoin us Friday, 12/18 for Twirl: A PDX Queer Disco! 9:00pm , Ages 21+. This month we're celebrating the Holigays and can't wait to see you shake it down all night with us at Star Theater! This month we're excited to debut guest Connie Kway-Lewd, an incredible vinyl disco dj who recently moved from Chicago, where his own Disco party, Funkstick, was adored and revered by the Chicago LGBTQ community. He's enjoyed Twirl as a dancer but now he gets to showcase his knowledge and library of gems guaranteed to get you moving and groovin' throughout the evening. Sounds: Disco / Funk / Boogie / Nu Disco & House Guest dj ~ Connie Kway-Lewd Resident dj ~ LéMix With two special guest performances from newcomer Mer Charmm, as well as Portland powerhouse and multi-hyphenate, Lyta Blunt, your entertainment is covered! They'll be bringing glitz, glamour and humor to your holiday festivities. (don't forget cash for tipping performers!) Looks always encouraged! All shades of Red and Green are welcome, keep it classy or make it tacky, whatever feels fun and festive to you:) This month we're raising funds for Rose Haven, an incredible day shelter for women, children, and gender diverse folks experiencing homelessness and poverty in PDX. We'll have a donation jar at the door and any amount is helpful to support this wonderful organization during the winter months. Fri 12/18 ~ 9pm ~ $18* ~ 21+ Tickets available at the door via Venmo, Cash app, or cash money:) *no one turned away for lack of funds* This is a LGBTQIA+ event where these identities are centered and celebrated! Queer joy ftw! Consent is essential. Be friendly, be kind, leave the patriarchy behind! Bring a friend or just yourself, just don't forget the groove in your heart! Now let's Twirl girl! More info on IG @twirl.pdx",
+      "ticket_url": "https://www.ticketweb.com/event/twirl-star-theater-tickets/15105273",
+      "title": "TWIRL",
+      "venue": {
+        "address": "13 NW Sixth Avenue",
+        "city": "Portland",
+        "latitude": 45.523588,
+        "longitude": -122.676857,
+        "name": "Star Theater"
       }
     },
     {
@@ -23528,7 +23531,7 @@
       }
     }
   ],
-  "generated_at": "2026-12-10T06:48:31+00:00",
+  "generated_at": "2026-12-11T00:03:05+00:00",
   "source_id": "ticketmaster",
   "status": "ok"
 }
