@@ -1,20 +1,28 @@
 {
   "duplicates_merged": [
     {
-      "dropped": "willamette_week:20377411@2026-12-10T17:30",
-      "kept": "dopdx:17770440",
-      "start_at": "2026-12-10T17:30:00-08:00",
-      "title_dropped": "Michael Allen Harrison's Christmas at The Reser",
-      "title_kept": "Michael Allen Harrison’s Christmas at The Reser",
-      "venue": "Patricia Reser Center for the Arts"
-    },
-    {
       "dropped": "willamette_week:17914670@2026-12-12T10:00",
       "kept": "dopdx:17025045",
       "start_at": "2026-12-12T10:00:00-08:00",
       "title_dropped": "5k Beer Run - Deschutes & Backwoods | 2026 OR Brewery Running Series",
       "title_kept": "5k Beer Run - Deschutes & Backwoods | 2026 OR Brewery Running Series",
       "venue": "Deschutes Brewery Portland Public House"
+    },
+    {
+      "dropped": "willamette_week:18676764@2026-12-14T18:30",
+      "kept": "dopdx:18086190",
+      "start_at": "2026-12-14T19:00:00-08:00",
+      "title_dropped": "A Strange Salon",
+      "title_kept": "Bradley Tucson // Lexie",
+      "venue": "Alberta Street Pub"
+    },
+    {
+      "dropped": "willamette_week:19957031@2026-12-14T19:00",
+      "kept": "ticketmaster:rZ7HnEZ1AfGfP7",
+      "start_at": "2026-12-14T19:00:00-08:00",
+      "title_dropped": "Square Dancing with Miss Praline's Whip Lodge Tenderstrokes",
+      "title_kept": "Square Dancing with Caller Amy Hofer and Forty Drop Few with Alexander Muñoz/ KARAOKE @ 9:30",
+      "venue": "Showdown Saloon"
     },
     {
       "dropped": "willamette_week:18830904@2026-12-17T19:30",
@@ -103,6 +111,14 @@
       "title_dropped": "Little Shop of Horrors",
       "title_kept": "Little Shop of Horrors",
       "venue": "Portland Center Stage"
+    },
+    {
+      "dropped": "willamette_week:20377411@2026-12-10T17:30",
+      "kept": "dopdx:17770440",
+      "start_at": "2026-12-10T17:30:00-08:00",
+      "title_dropped": "Michael Allen Harrison's Christmas at The Reser",
+      "title_kept": "Michael Allen Harrison’s Christmas at The Reser",
+      "venue": "Patricia Reser Center for the Arts"
     },
     {
       "dropped": "willamette_week:20306931@2026-12-10T19:00",
@@ -1159,22 +1175,6 @@
       "title_dropped": "Foundations of Acting for Teens",
       "title_kept": "Foundations of Acting for Teens",
       "venue": "100 Lives Theatre"
-    },
-    {
-      "dropped": "willamette_week:18676764@2026-12-14T18:30",
-      "kept": "dopdx:18086190",
-      "start_at": "2026-12-14T19:00:00-08:00",
-      "title_dropped": "A Strange Salon",
-      "title_kept": "Bradley Tucson // Lexie",
-      "venue": "Alberta Street Pub"
-    },
-    {
-      "dropped": "willamette_week:19957031@2026-12-14T19:00",
-      "kept": "ticketmaster:rZ7HnEZ1AfGfP7",
-      "start_at": "2026-12-14T19:00:00-08:00",
-      "title_dropped": "Square Dancing with Miss Praline's Whip Lodge Tenderstrokes",
-      "title_kept": "Square Dancing with Caller Amy Hofer and Forty Drop Few with Alexander Muñoz/ KARAOKE @ 9:30",
-      "venue": "Showdown Saloon"
     },
     {
       "dropped": "willamette_week:20322864@2026-12-14T19:30",
@@ -3265,9 +3265,9 @@
       "venue": "Revolution Hall - Portland"
     }
   ],
-  "event_count": 4665,
-  "floor_check": "4665 events against a 4674-event baseline",
-  "generated_at": "2026-12-11T00:34:08+00:00",
+  "event_count": 4664,
+  "floor_check": "4664 events against a 4669-event baseline",
+  "generated_at": "2026-12-11T03:19:08+00:00",
   "problems": [],
   "sources": [
     "calagator",
