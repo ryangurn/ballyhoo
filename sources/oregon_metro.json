@@ -4,119 +4,6 @@
       "categories": [
         "civic"
       ],
-      "id": "oregon_metro:metro-council-meeting-and-work-session-2026-12-10",
-      "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/metro-council-meeting-and-work-session-2026-12-10",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "oregon_metro",
-        "name": "Oregon Metro",
-        "url": "https://www.oregonmetro.gov"
-      },
-      "start_at": "2026-12-10T10:00:00-08:00",
-      "title": "Metro Council meeting and work session",
-      "venue": {
-        "city": "Portland",
-        "latitude": 45.527,
-        "longitude": -122.66024,
-        "name": "Metro Regional Center"
-      }
-    },
-    {
-      "categories": [
-        "civic"
-      ],
-      "id": "oregon_metro:community-led-sponsorships-workshop-2026-12-10",
-      "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/community-led-sponsorships-workshop-2026-12-10",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "oregon_metro",
-        "name": "Oregon Metro",
-        "url": "https://www.oregonmetro.gov"
-      },
-      "start_at": "2026-12-10T12:00:00-08:00",
-      "title": "Community-led sponsorships workshop"
-    },
-    {
-      "categories": [
-        "civic"
-      ],
-      "id": "oregon_metro:community-led-sponsorships-workshop-2026-12-10-0",
-      "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/community-led-sponsorships-workshop-2026-12-10-0",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "oregon_metro",
-        "name": "Oregon Metro",
-        "url": "https://www.oregonmetro.gov"
-      },
-      "start_at": "2026-12-10T14:00:00-08:00",
-      "title": "Community-led sponsorships workshop"
-    },
-    {
-      "categories": [
-        "community"
-      ],
-      "id": "oregon_metro:2040-planning-and-development-grants-open-house-2026-12-10",
-      "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/2040-planning-and-development-grants-open-house-2026-12-10",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "oregon_metro",
-        "name": "Oregon Metro",
-        "url": "https://www.oregonmetro.gov"
-      },
-      "start_at": "2026-12-10T15:30:00-08:00",
-      "title": "2040 planning and development grants open house",
-      "venue": {
-        "city": "Portland",
-        "latitude": 45.527,
-        "longitude": -122.66024,
-        "name": "Metro Regional Center"
-      }
-    },
-    {
-      "categories": [
-        "civic"
-      ],
-      "id": "oregon_metro:future-vision-commission-meeting-2026-12-10",
-      "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/future-vision-commission-meeting-2026-12-10",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "oregon_metro",
-        "name": "Oregon Metro",
-        "url": "https://www.oregonmetro.gov"
-      },
-      "start_at": "2026-12-10T17:00:00-08:00",
-      "title": "Future Vision Commission meeting",
-      "venue": {
-        "city": "Portland",
-        "latitude": 45.527,
-        "longitude": -122.66024,
-        "name": "Metro Regional Center"
-      }
-    },
-    {
-      "categories": [
-        "civic"
-      ],
       "id": "oregon_metro:metro-council-work-session-2026-12-15",
       "is_all_day": false,
       "listing_url": "https://www.oregonmetro.gov/events/metro-council-work-session-2026-12-15",
@@ -401,7 +288,13 @@
         "url": "https://www.oregonmetro.gov"
       },
       "start_at": "2027-01-12T15:00:00-08:00",
-      "title": "Transit-Oriented Development Steering Committee meeting"
+      "title": "Transit-Oriented Development Steering Committee meeting",
+      "venue": {
+        "city": "Portland",
+        "latitude": 45.527,
+        "longitude": -122.66024,
+        "name": "Metro Regional Center"
+      }
     },
     {
       "categories": [
@@ -1098,31 +991,6 @@
     },
     {
       "categories": [
-        "outdoors"
-      ],
-      "id": "oregon_metro:stewardship-day-glendoveer-2027-02-20",
-      "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/stewardship-day-glendoveer-2027-02-20",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "oregon_metro",
-        "name": "Oregon Metro",
-        "url": "https://www.oregonmetro.gov"
-      },
-      "start_at": "2027-02-20T10:30:00-08:00",
-      "title": "Stewardship day at Glendoveer",
-      "venue": {
-        "city": "Portland",
-        "latitude": 45.53345,
-        "longitude": -122.51152,
-        "name": "Glendoveer Nature Trail"
-      }
-    },
-    {
-      "categories": [
         "civic"
       ],
       "id": "oregon_metro:affordable-housing-bond-oversight-committee-meeting-2027-02-22",
@@ -1623,25 +1491,6 @@
         "longitude": -122.66024,
         "name": "Metro Regional Center"
       }
-    },
-    {
-      "categories": [
-        "civic"
-      ],
-      "id": "oregon_metro:quarterly-trails-forum-2027-04-14",
-      "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/quarterly-trails-forum-2027-04-14",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "oregon_metro",
-        "name": "Oregon Metro",
-        "url": "https://www.oregonmetro.gov"
-      },
-      "start_at": "2027-04-14T10:00:00-07:00",
-      "title": "Quarterly Trails Forum"
     },
     {
       "categories": [
@@ -3882,7 +3731,7 @@
       }
     }
   ],
-  "generated_at": "2026-12-10T09:51:52+00:00",
+  "generated_at": "2026-12-11T03:39:32+00:00",
   "source_id": "oregon_metro",
   "status": "ok"
 }
