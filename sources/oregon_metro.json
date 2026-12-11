@@ -991,6 +991,31 @@
     },
     {
       "categories": [
+        "outdoors"
+      ],
+      "id": "oregon_metro:stewardship-day-glendoveer-2027-02-20",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/stewardship-day-glendoveer-2027-02-20",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2027-02-20T10:30:00-08:00",
+      "title": "Stewardship day at Glendoveer",
+      "venue": {
+        "city": "Portland",
+        "latitude": 45.53345,
+        "longitude": -122.51152,
+        "name": "Glendoveer Nature Trail"
+      }
+    },
+    {
+      "categories": [
         "civic"
       ],
       "id": "oregon_metro:affordable-housing-bond-oversight-committee-meeting-2027-02-22",
@@ -1491,6 +1516,25 @@
         "longitude": -122.66024,
         "name": "Metro Regional Center"
       }
+    },
+    {
+      "categories": [
+        "civic"
+      ],
+      "id": "oregon_metro:quarterly-trails-forum-2027-04-14",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/quarterly-trails-forum-2027-04-14",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2027-04-14T10:00:00-07:00",
+      "title": "Quarterly Trails Forum"
     },
     {
       "categories": [
@@ -3731,7 +3775,7 @@
       }
     }
   ],
-  "generated_at": "2026-12-11T03:39:32+00:00",
+  "generated_at": "2026-12-11T21:06:15+00:00",
   "source_id": "oregon_metro",
   "status": "ok"
 }
