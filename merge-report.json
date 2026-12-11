@@ -2825,62 +2825,6 @@
       "venue": "Keller Auditorium"
     },
     {
-      "dropped": "willamette_week:19013731@2026-12-10T19:00",
-      "kept": "ticketmaster:rZ7HnEZ1Af-x8S",
-      "start_at": "2026-12-10T19:00:00-08:00",
-      "title_dropped": "MEL BROWN B3 ORGAN GROUP - Jazz Titan Thursdays",
-      "title_kept": "MEL BROWN B3 ORGAN GROUP - with special guests Sean Holmes on vocals and Chance Hayden on guitar.",
-      "venue": "Jack London Revue"
-    },
-    {
-      "dropped": "willamette_week:20169134@2026-12-10T19:30",
-      "kept": "ticketmaster:Z7r9jZ1AAvboV",
-      "start_at": "2026-12-10T19:30:00-08:00",
-      "title_dropped": "Little Shop of Horrors",
-      "title_kept": "Little Shop of Horrors",
-      "venue": "Portland Center Stage"
-    },
-    {
-      "dropped": "willamette_week:19657448@2026-12-10T19:30",
-      "kept": "ticketmaster:Z7r9jZ1AAZYfN",
-      "start_at": "2026-12-10T19:30:00-08:00",
-      "title_dropped": "Live Wire with Pattie Gonia, Ophira Eisenberg, and Team Dresch",
-      "title_kept": "Luke Burbank w/ Pattie Gonia",
-      "venue": "Revolution Hall - Portland"
-    },
-    {
-      "dropped": "willamette_week:20077309@2026-12-10T20:00",
-      "kept": "ticketmaster:rZ7HnEZ1Afufbf",
-      "start_at": "2026-12-10T20:00:00-08:00",
-      "title_dropped": "TEMPER CITY ~ 94/7fm December 2 Remember",
-      "title_kept": "DECEMBER TO REMEMBER: TEMPER CITY with Pretty Deadly",
-      "venue": "Dante's"
-    },
-    {
-      "dropped": "willamette_week:20296162@2026-12-10T20:00",
-      "kept": "ticketmaster:rZ7HnEZ1Af8AbV",
-      "start_at": "2026-12-10T20:00:00-08:00",
-      "title_dropped": "Holiday Variety Show Featuring FC Community Choir & Chamber Orchestra",
-      "title_kept": "Holiday Variety Show Featuring FC Community Choir & Chamber Orchestra, Max Marcos, Big Spender, Katy & the Null Sets, and more",
-      "venue": "Showdown Saloon"
-    },
-    {
-      "dropped": "willamette_week:19484588@2026-12-10T20:00",
-      "kept": "ticketmaster:vvG1HZ_CxE4kcn",
-      "start_at": "2026-12-10T20:00:00-08:00",
-      "title_dropped": "Mannheim Steamroller Christmas",
-      "title_kept": "Mannheim Steamroller Christmas",
-      "venue": "Ilani Cowlitz Ballroom"
-    },
-    {
-      "dropped": "willamette_week:19679617@2026-12-10T20:30",
-      "kept": "ticketmaster:rZ7HnEZ1A4ZEed",
-      "start_at": "2026-12-10T20:30:00-08:00",
-      "title_dropped": "MISSIO: Love & Heartbreak Tour w/ Ryan Oakes, Wrung",
-      "title_kept": "MISSIO: Love & Heartbreak Tour  w/ Ryan Oakes, Wrung",
-      "venue": "Star Theater"
-    },
-    {
       "dropped": "willamette_week:18893389@2026-12-19T23:30",
       "kept": "ticketmaster:rZ7HnEZ1Afv307",
       "start_at": "2026-12-19T23:30:00-08:00",
@@ -3151,11 +3095,35 @@
       "title_dropped": "Dogs In A Pile",
       "title_kept": "Dogs In A Pile",
       "venue": "Revolution Hall - Portland"
+    },
+    {
+      "dropped": "willamette_week:17962710@2027-01-10T13:00",
+      "kept": "ticketmaster:Z7r9jZ1A7-z-g",
+      "start_at": "2027-01-10T13:00:00-08:00",
+      "title_dropped": "Disney Beauty and the Beast",
+      "title_kept": "Beauty And The Beast (Touring)",
+      "venue": "Keller Auditorium"
+    },
+    {
+      "dropped": "willamette_week:18235591@2027-01-10T14:00",
+      "kept": "ticketmaster:Z7r9jZ1A7J7Oe",
+      "start_at": "2027-01-10T14:00:00-08:00",
+      "title_dropped": "Shostakovich & Rachmaninoff",
+      "title_kept": "Oregon Symphony presents Shostakovich & Rachmaninoff",
+      "venue": "Arlene Schnitzer Concert Hall"
+    },
+    {
+      "dropped": "willamette_week:17962710@2027-01-10T18:30",
+      "kept": "ticketmaster:Z7r9jZ1A7-z-U",
+      "start_at": "2027-01-10T18:30:00-08:00",
+      "title_dropped": "Disney Beauty and the Beast",
+      "title_kept": "Beauty And The Beast (Touring)",
+      "venue": "Keller Auditorium"
     }
   ],
-  "event_count": 4618,
-  "floor_check": "4618 events against a 4664-event baseline",
-  "generated_at": "2026-12-11T09:09:39+00:00",
+  "event_count": 4492,
+  "floor_check": "4492 events against a 4663-event baseline",
+  "generated_at": "2026-12-11T10:21:29+00:00",
   "problems": [],
   "sources": [
     "calagator",
