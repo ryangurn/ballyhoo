@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:44:23+00:00",
+  "generated_at": "2026-12-11T21:08:17+00:00",
   "sources": [
     {
       "event_count": 24,
@@ -51,10 +51,10 @@
       "url": "sources/oregon_city_farmers_market.json"
     },
     {
-      "event_count": 174,
-      "last_run_at": "2026-12-11T03:39:32+00:00",
+      "event_count": 176,
+      "last_run_at": "2026-12-11T21:06:15+00:00",
       "source_id": "oregon_metro",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/oregon_metro.json"
     },
     {
@@ -75,7 +75,7 @@
       "event_count": 800,
       "last_run_at": "2026-12-11T14:57:34+00:00",
       "source_id": "ticketmaster",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/ticketmaster.json"
     },
     {
