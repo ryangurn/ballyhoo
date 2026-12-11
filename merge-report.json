@@ -1809,20 +1809,20 @@
       "venue": "Helium Comedy Club"
     },
     {
-      "dropped": "willamette_week:19736104@2026-12-20T19:30",
-      "kept": "dopdx:17678511",
-      "start_at": "2026-12-20T19:00:00-08:00",
-      "title_dropped": "The Neon Room at Helium: Heather Pasternak",
-      "title_kept": "Timmy No Brakes",
-      "venue": "Helium Comedy Club"
-    },
-    {
       "dropped": "willamette_week:20475314@2026-12-20T19:00",
       "kept": "dopdx:17453799",
       "start_at": "2026-12-20T19:00:00-08:00",
       "title_dropped": "Cedric Watson Creole Christmas",
       "title_kept": "Cedric Watson Creole Christmas",
       "venue": "Patricia Reser Center for the Arts"
+    },
+    {
+      "dropped": "willamette_week:19736104@2026-12-20T19:30",
+      "kept": "dopdx:17678511",
+      "start_at": "2026-12-20T19:00:00-08:00",
+      "title_dropped": "The Neon Room at Helium: Heather Pasternak",
+      "title_kept": "Timmy No Brakes",
+      "venue": "Helium Comedy Club"
     },
     {
       "dropped": "obt:861",
@@ -3121,9 +3121,9 @@
       "venue": "Keller Auditorium"
     }
   ],
-  "event_count": 4484,
-  "floor_check": "4484 events against a 4618-event baseline",
-  "generated_at": "2026-12-11T21:30:48+00:00",
+  "event_count": 4486,
+  "floor_check": "4486 events against a 4618-event baseline",
+  "generated_at": "2026-12-11T22:28:12+00:00",
   "problems": [],
   "sources": [
     "calagator",

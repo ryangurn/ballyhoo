@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:30:48+00:00",
+  "generated_at": "2026-12-11T22:28:12+00:00",
   "sources": [
     {
       "event_count": 24,
@@ -9,10 +9,10 @@
       "url": "sources/calagator.json"
     },
     {
-      "event_count": 831,
-      "last_run_at": "2026-12-11T04:40:41+00:00",
+      "event_count": 833,
+      "last_run_at": "2026-12-11T22:19:19+00:00",
       "source_id": "dopdx",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/dopdx.json"
     },
     {
@@ -26,7 +26,7 @@
       "event_count": 10,
       "last_run_at": "2026-12-11T15:32:52+00:00",
       "source_id": "hollywood_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/hollywood_farmers_market.json"
     },
     {
@@ -47,7 +47,7 @@
       "event_count": 10,
       "last_run_at": "2026-12-11T15:59:32+00:00",
       "source_id": "oregon_city_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/oregon_city_farmers_market.json"
     },
     {
