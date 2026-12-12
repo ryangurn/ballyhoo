@@ -113,14 +113,6 @@
       "venue": "Portland Center Stage"
     },
     {
-      "dropped": "dopdx:17339155",
-      "kept": "ticketmaster:rZ7HnEZ1Af03_S",
-      "start_at": "2026-12-11T23:55:00-08:00",
-      "title_dropped": "Hotwax Disco~Glam~Metal~Punk~Hiphop",
-      "title_kept": "HOTWAX disco~glam~metal~punk~hiphop",
-      "venue": "Dante's"
-    },
-    {
       "dropped": "obt:833",
       "kept": "dopdx:17555764",
       "start_at": "2026-12-12T14:00:00-08:00",
@@ -762,10 +754,10 @@
     },
     {
       "dropped": "willamette_week:19867866@2026-12-15T19:30",
-      "kept": "dopdx:17816315",
+      "kept": "dopdx:18185646",
       "start_at": "2026-12-15T19:30:00-08:00",
       "title_dropped": "Special Event: Tommy Armstrong",
-      "title_kept": "Tommy Armstrong",
+      "title_kept": "Tommy Armstrong Live",
       "venue": "Helium Comedy Club"
     },
     {
@@ -778,10 +770,10 @@
     },
     {
       "dropped": "willamette_week:19867867@2026-12-15T20:00",
-      "kept": "dopdx:17816315",
+      "kept": "dopdx:18185646",
       "start_at": "2026-12-15T19:30:00-08:00",
       "title_dropped": "Open Mic Night",
-      "title_kept": "Tommy Armstrong",
+      "title_kept": "Tommy Armstrong Live",
       "venue": "Helium Comedy Club"
     },
     {
@@ -959,6 +951,14 @@
       "title_dropped": "Classy Brassy Holiday Show",
       "title_kept": "CLASSY BRASSY with Clodewerks | Waffle Taco | Couch Brass",
       "venue": "Alberta Street Pub"
+    },
+    {
+      "dropped": "willamette_week:20423888@2026-12-18T18:30",
+      "kept": "dopdx:18069836",
+      "start_at": "2026-12-18T18:30:00-08:00",
+      "title_dropped": "Can Can's 'Twas the Night Before Nutcracker",
+      "title_kept": "Can Can's 'Twas the Night Before Nutcracker",
+      "venue": "Can Can's Paris Theatre"
     },
     {
       "dropped": "willamette_week:19679535@2026-12-18T19:00",
@@ -2849,9 +2849,9 @@
       "venue": "Keller Auditorium"
     }
   ],
-  "event_count": 4365,
-  "floor_check": "4365 events against a 4482-event baseline",
-  "generated_at": "2026-12-12T11:32:20+00:00",
+  "event_count": 4292,
+  "floor_check": "4292 events against a 4482-event baseline",
+  "generated_at": "2026-12-12T12:03:35+00:00",
   "problems": [],
   "sources": [
     "calagator",

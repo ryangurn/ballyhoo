@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:32:20+00:00",
+  "generated_at": "2026-12-12T12:03:35+00:00",
   "sources": [
     {
       "event_count": 25,
@@ -9,17 +9,17 @@
       "url": "sources/calagator.json"
     },
     {
-      "event_count": 833,
-      "last_run_at": "2026-12-11T22:19:19+00:00",
+      "event_count": 760,
+      "last_run_at": "2026-12-12T11:57:08+00:00",
       "source_id": "dopdx",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/dopdx.json"
     },
     {
       "event_count": 3,
       "last_run_at": "2026-12-12T05:47:15+00:00",
       "source_id": "hillsboro_farmers_markets",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/hillsboro_farmers_markets.json"
     },
     {
@@ -61,7 +61,7 @@
       "event_count": 15,
       "last_run_at": "2026-12-12T05:46:15+00:00",
       "source_id": "portland_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/portland_farmers_market.json"
     },
     {
