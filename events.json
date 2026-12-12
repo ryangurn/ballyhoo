@@ -23576,9 +23576,9 @@
       "categories": [
         "civic"
       ],
-      "id": "oregon_metro:metro-council-work-session-2026-12-15",
+      "id": "oregon_metro:metro-council-meeting-2026-12-15",
       "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/metro-council-work-session-2026-12-15",
+      "listing_url": "https://www.oregonmetro.gov/events/metro-council-meeting-2026-12-15",
       "price": {
         "currency": "USD",
         "is_free": false
@@ -23589,7 +23589,7 @@
         "url": "https://www.oregonmetro.gov"
       },
       "start_at": "2026-12-15T10:00:00-08:00",
-      "title": "Metro Council work session",
+      "title": "Metro Council meeting",
       "venue": {
         "city": "Portland",
         "latitude": 45.527,
@@ -34329,6 +34329,25 @@
         "longitude": -122.6302851,
         "name": "Kennedy School"
       }
+    },
+    {
+      "categories": [
+        "civic"
+      ],
+      "id": "oregon_metro:community-led-sponsorships-workshop-2026-12-17",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/community-led-sponsorships-workshop-2026-12-17",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2026-12-17T13:00:00-08:00",
+      "title": "Community-led sponsorships workshop"
     },
     {
       "categories": [
@@ -106535,25 +106554,6 @@
       "categories": [
         "civic"
       ],
-      "id": "oregon_metro:nature-neighborhoods-community-grants-review-committee-meeting-2027-01-21",
-      "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/nature-neighborhoods-community-grants-review-committee-meeting-2027-01-21",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "oregon_metro",
-        "name": "Oregon Metro",
-        "url": "https://www.oregonmetro.gov"
-      },
-      "start_at": "2027-01-21T13:00:00-08:00",
-      "title": "Nature in Neighborhoods community grants review committee meeting"
-    },
-    {
-      "categories": [
-        "civic"
-      ],
       "id": "oregon_metro:committee-racial-equity-meeting-2027-01-21",
       "is_all_day": false,
       "listing_url": "https://www.oregonmetro.gov/events/committee-racial-equity-meeting-2027-01-21",
@@ -106931,6 +106931,31 @@
         "latitude": 45.6261,
         "longitude": -122.67574,
         "name": "Vancouver Farmers Market"
+      }
+    },
+    {
+      "categories": [
+        "outdoors"
+      ],
+      "id": "oregon_metro:planting-scouters-mountain-2027-01-23",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/planting-scouters-mountain-2027-01-23",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2027-01-23T10:30:00-08:00",
+      "title": "Planting at Scouters Mountain",
+      "venue": {
+        "city": "Portland",
+        "latitude": 45.44707,
+        "longitude": -122.50858,
+        "name": "Scouters Mountain Nature Park"
       }
     },
     {
@@ -107702,6 +107727,25 @@
       "categories": [
         "civic"
       ],
+      "id": "oregon_metro:nature-neighborhoods-community-grants-review-committee-meeting-2027-01-28",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/nature-neighborhoods-community-grants-review-committee-meeting-2027-01-28",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2027-01-28T13:00:00-08:00",
+      "title": "Nature in Neighborhoods community grants review committee meeting"
+    },
+    {
+      "categories": [
+        "civic"
+      ],
       "id": "oregon_metro:regional-waste-advisory-committee-meeting-2027-01-28",
       "is_all_day": false,
       "listing_url": "https://www.oregonmetro.gov/events/regional-waste-advisory-committee-meeting-2027-01-28",
@@ -108194,6 +108238,31 @@
     },
     {
       "categories": [
+        "outdoors"
+      ],
+      "id": "oregon_metro:fly-fishing-learn-basics-2027-01-30",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/fly-fishing-learn-basics-2027-01-30",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2027-01-30T10:00:00-08:00",
+      "title": "Fly fishing: Learn the basics",
+      "venue": {
+        "city": "Portland",
+        "latitude": 45.55596,
+        "longitude": -122.45242,
+        "name": "Blue Lake Regional Park"
+      }
+    },
+    {
+      "categories": [
         "market",
         "food"
       ],
@@ -108221,6 +108290,31 @@
         "latitude": 45.6261,
         "longitude": -122.67574,
         "name": "Vancouver Farmers Market"
+      }
+    },
+    {
+      "categories": [
+        "outdoors"
+      ],
+      "id": "oregon_metro:fly-fishing-learn-basics-2027-01-30-0",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/fly-fishing-learn-basics-2027-01-30-0",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2027-01-30T12:30:00-08:00",
+      "title": "Fly fishing: Learn the basics",
+      "venue": {
+        "city": "Portland",
+        "latitude": 45.55596,
+        "longitude": -122.45242,
+        "name": "Blue Lake Regional Park"
       }
     },
     {
@@ -110568,6 +110662,29 @@
     },
     {
       "categories": [
+        "outdoors"
+      ],
+      "id": "oregon_metro:introduction-wildlife-photography-2027-02-13",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/introduction-wildlife-photography-2027-02-13",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2027-02-13T10:00:00-08:00",
+      "title": "Introduction to wildlife photography",
+      "venue": {
+        "city": "Portland",
+        "name": "Orenco Woods Nature Park"
+      }
+    },
+    {
+      "categories": [
         "market",
         "food"
       ],
@@ -110595,6 +110712,29 @@
         "latitude": 45.6261,
         "longitude": -122.67574,
         "name": "Vancouver Farmers Market"
+      }
+    },
+    {
+      "categories": [
+        "outdoors"
+      ],
+      "id": "oregon_metro:introduction-wildlife-photography-2027-02-13-0",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/introduction-wildlife-photography-2027-02-13-0",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2027-02-13T12:30:00-08:00",
+      "title": "Introduction to wildlife photography",
+      "venue": {
+        "city": "Portland",
+        "name": "Orenco Woods Nature Park"
       }
     },
     {
@@ -112084,6 +112224,29 @@
     },
     {
       "categories": [
+        "outdoors"
+      ],
+      "id": "oregon_metro:forest-bathing-walk-2027-02-20",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/forest-bathing-walk-2027-02-20",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2027-02-20T13:00:00-08:00",
+      "title": "Forest bathing walk",
+      "venue": {
+        "city": "Portland",
+        "name": "Smith and Bybee Wetlands Natural Area"
+      }
+    },
+    {
+      "categories": [
         "arts"
       ],
       "id": "obt:925",
@@ -113251,6 +113414,31 @@
     },
     {
       "categories": [
+        "outdoors"
+      ],
+      "id": "oregon_metro:forest-bathing-walk-2027-02-27",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/forest-bathing-walk-2027-02-27",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2027-02-27T13:00:00-08:00",
+      "title": "Forest bathing walk",
+      "venue": {
+        "city": "Portland",
+        "latitude": 45.55596,
+        "longitude": -122.45242,
+        "name": "Blue Lake Regional Park"
+      }
+    },
+    {
+      "categories": [
         "music"
       ],
       "id": "ticketmaster:Z7r9jZ1A7J38P",
@@ -114298,6 +114486,29 @@
         "latitude": 45.53118896,
         "longitude": -122.66645813,
         "name": "Moda Center"
+      }
+    },
+    {
+      "categories": [
+        "outdoors"
+      ],
+      "id": "oregon_metro:forest-bathing-walk-2027-03-06",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/forest-bathing-walk-2027-03-06",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2027-03-06T13:00:00-08:00",
+      "title": "Forest bathing walk",
+      "venue": {
+        "city": "Portland",
+        "name": "Smith and Bybee Wetlands Natural Area"
       }
     },
     {
@@ -115804,6 +116015,29 @@
     },
     {
       "categories": [
+        "outdoors"
+      ],
+      "id": "oregon_metro:forest-bathing-walk-2027-03-13",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/forest-bathing-walk-2027-03-13",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2027-03-13T13:00:00-08:00",
+      "title": "Forest bathing walk",
+      "venue": {
+        "city": "Portland",
+        "name": "Chehalem Ridge Nature Park"
+      }
+    },
+    {
+      "categories": [
         "arts"
       ],
       "id": "ticketmaster:Z7r9jZ1AA7A1F",
@@ -116336,25 +116570,6 @@
         "longitude": -122.642799,
         "name": "Hawthorne Theatre"
       }
-    },
-    {
-      "categories": [
-        "civic"
-      ],
-      "id": "oregon_metro:nature-neighborhoods-community-grants-review-committee-meeting-2027-03-16",
-      "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/nature-neighborhoods-community-grants-review-committee-meeting-2027-03-16",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "oregon_metro",
-        "name": "Oregon Metro",
-        "url": "https://www.oregonmetro.gov"
-      },
-      "start_at": "2027-03-16T12:00:00-07:00",
-      "title": "Nature in Neighborhoods community grants review committee meeting"
     },
     {
       "categories": [
@@ -121215,6 +121430,25 @@
         "longitude": -122.954498,
         "name": "Hillsboro Ballpark"
       }
+    },
+    {
+      "categories": [
+        "civic"
+      ],
+      "id": "oregon_metro:nature-neighborhoods-community-grants-review-committee-meeting-2027-04-29",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/nature-neighborhoods-community-grants-review-committee-meeting-2027-04-29",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2027-04-29T13:00:00-07:00",
+      "title": "Nature in Neighborhoods community grants review committee meeting"
     },
     {
       "categories": [
@@ -128280,5 +128514,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-12T10:59:45+00:00"
+  "generated_at": "2026-12-12T11:16:58+00:00"
 }
