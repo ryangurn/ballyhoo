@@ -1,14 +1,6 @@
 {
   "duplicates_merged": [
     {
-      "dropped": "willamette_week:17914670@2026-12-12T10:00",
-      "kept": "dopdx:17025045",
-      "start_at": "2026-12-12T10:00:00-08:00",
-      "title_dropped": "5k Beer Run - Deschutes & Backwoods | 2026 OR Brewery Running Series",
-      "title_kept": "5k Beer Run - Deschutes & Backwoods | 2026 OR Brewery Running Series",
-      "venue": "Deschutes Brewery Portland Public House"
-    },
-    {
       "dropped": "willamette_week:18676764@2026-12-14T18:30",
       "kept": "dopdx:18086190",
       "start_at": "2026-12-14T19:00:00-08:00",
@@ -111,6 +103,22 @@
       "title_dropped": "Little Shop of Horrors",
       "title_kept": "Little Shop of Horrors",
       "venue": "Portland Center Stage"
+    },
+    {
+      "dropped": "willamette_week:18235591@2027-01-10T14:00",
+      "kept": "ticketmaster:Z7r9jZ1A7J7Oe",
+      "start_at": "2027-01-10T14:00:00-08:00",
+      "title_dropped": "Shostakovich & Rachmaninoff",
+      "title_kept": "Oregon Symphony presents Shostakovich & Rachmaninoff",
+      "venue": "Arlene Schnitzer Concert Hall"
+    },
+    {
+      "dropped": "willamette_week:17914670@2026-12-12T10:00",
+      "kept": "dopdx:17025045",
+      "start_at": "2026-12-12T10:00:00-08:00",
+      "title_dropped": "5k Beer Run - Deschutes & Backwoods | 2026 OR Brewery Running Series",
+      "title_kept": "5k Beer Run - Deschutes & Backwoods | 2026 OR Brewery Running Series",
+      "venue": "Deschutes Brewery Portland Public House"
     },
     {
       "dropped": "obt:833",
@@ -2793,14 +2801,6 @@
       "venue": "Keller Auditorium"
     },
     {
-      "dropped": "willamette_week:18235591@2027-01-10T14:00",
-      "kept": "ticketmaster:Z7r9jZ1A7J7Oe",
-      "start_at": "2027-01-10T14:00:00-08:00",
-      "title_dropped": "Shostakovich & Rachmaninoff",
-      "title_kept": "Oregon Symphony presents Shostakovich & Rachmaninoff",
-      "venue": "Arlene Schnitzer Concert Hall"
-    },
-    {
       "dropped": "willamette_week:17962710@2027-01-10T18:30",
       "kept": "ticketmaster:Z7r9jZ1A7-z-U",
       "start_at": "2027-01-10T18:30:00-08:00",
@@ -2809,9 +2809,9 @@
       "venue": "Keller Auditorium"
     }
   ],
-  "event_count": 4290,
-  "floor_check": "4290 events against a 4365-event baseline",
-  "generated_at": "2026-12-13T00:28:39+00:00",
+  "event_count": 4289,
+  "floor_check": "4289 events against a 4365-event baseline",
+  "generated_at": "2026-12-13T02:47:00+00:00",
   "problems": [],
   "sources": [
     "calagator",
