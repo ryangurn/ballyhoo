@@ -121,36 +121,12 @@
       "venue": "Keller Auditorium"
     },
     {
-      "dropped": "dopdx:17555764",
-      "kept": "ticketmaster:Z7r9jZ1AAAkPw",
-      "start_at": "2026-12-12T14:00:00-08:00",
-      "title_dropped": "George Balanchine’s The Nutcracker® - Click for showtimes",
-      "title_kept": "Oregon Ballet w/ George Balanchine's The Nutcracker",
-      "venue": "Keller Auditorium"
-    },
-    {
-      "dropped": "dopdx:17555764",
-      "kept": "ticketmaster:Z7r9jZ1AAvzk9",
-      "start_at": "2026-12-12T14:00:00-08:00",
-      "title_dropped": "George Balanchine’s The Nutcracker® - Click for showtimes",
-      "title_kept": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
-      "venue": "Keller Auditorium"
-    },
-    {
       "dropped": "willamette_week:20019942@2026-12-12T14:00",
       "kept": "dopdx:17555764",
       "start_at": "2026-12-12T14:00:00-08:00",
       "title_dropped": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
       "title_kept": "George Balanchine’s The Nutcracker® - Click for showtimes",
       "venue": "Keller Auditorium"
-    },
-    {
-      "dropped": "dopdx:17262351",
-      "kept": "ticketmaster:Z7r9jZ1A7J38b",
-      "start_at": "2026-12-12T14:00:00-08:00",
-      "title_dropped": "Holiday Pops Spectacular - Click for showtimes",
-      "title_kept": "Oregon Symphony presents Holiday Pops Spectacular",
-      "venue": "Arlene Schnitzer Concert Hall"
     },
     {
       "dropped": "willamette_week:18235588@2026-12-12T14:00",
@@ -161,28 +137,12 @@
       "venue": "Arlene Schnitzer Concert Hall"
     },
     {
-      "dropped": "dopdx:17387407",
-      "kept": "ticketmaster:Z7r9jZ1AAvAp7",
-      "start_at": "2026-12-12T14:00:00-08:00",
-      "title_dropped": "Annie - Click for showtimes",
-      "title_kept": "Annie (Touring)",
-      "venue": "Winningstad Theatre"
-    },
-    {
       "dropped": "willamette_week:19736231@2026-12-12T14:00",
       "kept": "dopdx:17387407",
       "start_at": "2026-12-12T14:00:00-08:00",
       "title_dropped": "Annie",
       "title_kept": "Annie - Click for showtimes",
       "venue": "Winningstad Theatre"
-    },
-    {
-      "dropped": "willamette_week:20169134@2026-12-12T14:00",
-      "kept": "ticketmaster:Z7r9jZ1AAvboU",
-      "start_at": "2026-12-12T14:00:00-08:00",
-      "title_dropped": "Little Shop of Horrors",
-      "title_kept": "Little Shop of Horrors",
-      "venue": "Portland Center Stage"
     },
     {
       "dropped": "willamette_week:20377412@2026-12-12T15:00",
@@ -2849,9 +2809,9 @@
       "venue": "Keller Auditorium"
     }
   ],
-  "event_count": 4292,
-  "floor_check": "4292 events against a 4481-event baseline",
-  "generated_at": "2026-12-12T21:59:56+00:00",
+  "event_count": 4290,
+  "floor_check": "4290 events against a 4423-event baseline",
+  "generated_at": "2026-12-13T00:00:40+00:00",
   "problems": [],
   "sources": [
     "calagator",
