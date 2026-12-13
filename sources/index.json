@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T05:00:25+00:00",
+  "generated_at": "2026-12-13T08:41:26+00:00",
   "sources": [
     {
       "event_count": 24,
@@ -75,7 +75,7 @@
       "event_count": 793,
       "last_run_at": "2026-12-13T00:00:05+00:00",
       "source_id": "ticketmaster",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/ticketmaster.json"
     },
     {
@@ -86,10 +86,10 @@
       "url": "sources/vancouver_farmers_market.json"
     },
     {
-      "event_count": 2749,
-      "last_run_at": "2026-12-12T19:44:47+00:00",
+      "event_count": 2496,
+      "last_run_at": "2026-12-13T08:40:33+00:00",
       "source_id": "willamette_week",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/willamette_week.json"
     }
   ]
