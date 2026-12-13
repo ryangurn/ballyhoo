@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:31:23+00:00",
+  "generated_at": "2026-12-13T20:23:15+00:00",
   "sources": [
     {
       "event_count": 24,
@@ -10,16 +10,16 @@
     },
     {
       "event_count": 673,
-      "last_run_at": "2026-12-13T04:50:23+00:00",
+      "last_run_at": "2026-12-13T20:16:01+00:00",
       "source_id": "dopdx",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/dopdx.json"
     },
     {
       "event_count": 2,
       "last_run_at": "2026-12-13T13:15:06+00:00",
       "source_id": "hillsboro_farmers_markets",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/hillsboro_farmers_markets.json"
     },
     {
@@ -61,7 +61,7 @@
       "event_count": 15,
       "last_run_at": "2026-12-13T13:13:58+00:00",
       "source_id": "portland_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/portland_farmers_market.json"
     },
     {
@@ -75,7 +75,7 @@
       "event_count": 775,
       "last_run_at": "2026-12-13T13:18:05+00:00",
       "source_id": "ticketmaster",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/ticketmaster.json"
     },
     {
