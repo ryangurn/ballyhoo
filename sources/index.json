@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T03:18:00+00:00",
+  "generated_at": "2026-12-13T03:20:14+00:00",
   "sources": [
     {
       "event_count": 24,
@@ -37,10 +37,10 @@
       "url": "sources/neighborhood_markets.json"
     },
     {
-      "event_count": 42,
-      "last_run_at": "2026-12-12T11:31:30+00:00",
+      "event_count": 41,
+      "last_run_at": "2026-12-13T03:19:31+00:00",
       "source_id": "obt",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/obt.json"
     },
     {
