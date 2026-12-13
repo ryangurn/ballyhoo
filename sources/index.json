@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T20:52:31+00:00",
+  "generated_at": "2026-12-13T22:01:51+00:00",
   "sources": [
     {
       "event_count": 24,
@@ -30,10 +30,10 @@
       "url": "sources/hollywood_farmers_market.json"
     },
     {
-      "event_count": 16,
-      "last_run_at": "2026-12-13T04:45:11+00:00",
+      "event_count": 15,
+      "last_run_at": "2026-12-13T22:00:40+00:00",
       "source_id": "neighborhood_markets",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/neighborhood_markets.json"
     },
     {
