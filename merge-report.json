@@ -113,14 +113,6 @@
       "venue": "Arlene Schnitzer Concert Hall"
     },
     {
-      "dropped": "dopdx:17918391",
-      "kept": "ticketmaster:rZ7HnEZ1AfFY07",
-      "start_at": "2026-12-13T22:00:00-08:00",
-      "title_dropped": "Sinferno Cabaret",
-      "title_kept": "SINFERNO CABARET",
-      "venue": "Dante's"
-    },
-    {
       "dropped": "willamette_week:19185833@2026-12-14T16:30",
       "kept": "dopdx:17475442",
       "start_at": "2026-12-14T16:30:00-08:00",
@@ -2305,9 +2297,9 @@
       "venue": "Dante's"
     }
   ],
-  "event_count": 3883,
-  "floor_check": "3883 events against a 3970-event baseline",
-  "generated_at": "2026-12-14T08:19:12+00:00",
+  "event_count": 3823,
+  "floor_check": "3823 events against a 3970-event baseline",
+  "generated_at": "2026-12-14T09:12:05+00:00",
   "problems": [],
   "sources": [
     "calagator",
