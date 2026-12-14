@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-14T12:16:05+00:00",
+  "generated_at": "2026-12-14T14:39:21+00:00",
   "sources": [
     {
       "event_count": 24,
       "last_run_at": "2026-12-14T07:42:53+00:00",
       "source_id": "calagator",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/calagator.json"
     },
     {
@@ -19,7 +19,7 @@
       "event_count": 2,
       "last_run_at": "2026-12-14T07:44:58+00:00",
       "source_id": "hillsboro_farmers_markets",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/hillsboro_farmers_markets.json"
     },
     {
@@ -30,17 +30,17 @@
       "url": "sources/hollywood_farmers_market.json"
     },
     {
-      "event_count": 15,
-      "last_run_at": "2026-12-13T22:00:40+00:00",
+      "event_count": 14,
+      "last_run_at": "2026-12-14T14:38:19+00:00",
       "source_id": "neighborhood_markets",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/neighborhood_markets.json"
     },
     {
       "event_count": 39,
       "last_run_at": "2026-12-14T08:18:23+00:00",
       "source_id": "obt",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/obt.json"
     },
     {
@@ -54,21 +54,21 @@
       "event_count": 186,
       "last_run_at": "2026-12-14T08:03:44+00:00",
       "source_id": "oregon_metro",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/oregon_metro.json"
     },
     {
       "event_count": 15,
       "last_run_at": "2026-12-14T07:44:39+00:00",
       "source_id": "portland_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/portland_farmers_market.json"
     },
     {
       "event_count": 0,
       "last_run_at": "2026-12-14T08:16:44+00:00",
       "source_id": "portland_parks",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/portland_parks.json"
     },
     {
