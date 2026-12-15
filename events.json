@@ -2,68 +2,6 @@
   "events": [
     {
       "categories": [
-        "community"
-      ],
-      "end_at": "2026-12-20T20:30:00-08:00",
-      "id": "dopdx:18121088",
-      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35671609/814378eb-8a93-410b-bd33-6c72d1104d00.jpg",
-      "is_all_day": false,
-      "listing_url": "https://dopdx.com/events/2026/12/7/sleigh-rides-on-the-explorer-tickets",
-      "organizer": "Portland Spirit",
-      "price": {
-        "currency": "USD",
-        "is_free": false,
-        "max": 72.0,
-        "min": 72.0
-      },
-      "source": {
-        "id": "dopdx",
-        "name": "DoPDX",
-        "url": "https://dopdx.com"
-      },
-      "start_at": "2026-12-07T19:00:00-08:00",
-      "summary": "Join us for the 72nd annual Christmas Ship Parade ! This one-and-a-half-hour cruise on the Explorer Jetboat runs during Portland’s Christmas Ship Parade and comes with hot chocolate, cookies and warm wool blankets. We’ll take you as close as it gets to the iconic ships, almost as if you’re in the parade! 2026 Christmas Ship Dates Monday, 12/7 Tuesday, 12/8 Wednesday, 12/9 Friday, 12/11 Tuesday, 12/15 Wednesday, 12/16 Thursday, 12/17 Friday, 12/18 Saturday, 12/19^ Sunday, 12/20* Boarding: 6:45 pm Cruising: 7:00 pm – 8:30 pm ^ This date boards at 5:45 pm and cruises 6:00 pm – 7:30 pm * This date boards at 4:45 pm and cruises 5:00 pm – 6:30 pm",
-      "title": "Sleigh Rides on the Explorer",
-      "venue": {
-        "address": "110 SE Caruthers St",
-        "city": "Portland",
-        "name": "Caruthers Landing Dock"
-      }
-    },
-    {
-      "categories": [
-        "food"
-      ],
-      "end_at": "2026-12-20T09:30:00-08:00",
-      "id": "dopdx:18158795",
-      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35832734/8b23612b-4f55-47ab-9520-5db1040c208b.jpg",
-      "is_all_day": false,
-      "listing_url": "https://dopdx.com/events/2026/12/7/christmas-ship-dinner-cruise-tickets",
-      "organizer": "Portland Spirit",
-      "price": {
-        "currency": "USD",
-        "is_free": false,
-        "max": 125.0,
-        "min": 125.0
-      },
-      "source": {
-        "id": "dopdx",
-        "name": "DoPDX",
-        "url": "https://dopdx.com"
-      },
-      "start_at": "2026-12-07T19:00:00-08:00",
-      "summary": "Join us for a dinner cruise during the 72nd annual Christmas Ship Parade ! You’ll enjoy a 2 ½ hour cruise on the Willamette River, a three-course dinner prepared fresh on board, live piano music and, of course, a great view of the Christmas Ships! 2026 Christmas Ship Dates Monday, 12/7 ^ Tuesday, 12/8 ^ Wednesday, 12/9 Friday, 12/11 Tuesday, 12/15 Wednesday, 12/16 Thursday, 12/17 Friday, 12/18 Saturday, 12/19* Sunday, 12/20* ^ Boarding: 6:30 pm Cruising: 7 pm – 9:30 pm * This date boards at 6 pm and cruises 6:30 pm – 9:00 pm ^ This date boards from the Caruthers Landing Dock",
-      "title": "Christmas Ship Dinner Cruise",
-      "venue": {
-        "address": "1010 SW Naito Parkway",
-        "city": "Portland",
-        "latitude": 45.515153,
-        "longitude": -122.673362,
-        "name": "Salmon Springs Dock"
-      }
-    },
-    {
-      "categories": [
         "film"
       ],
       "id": "dopdx:18013654",
@@ -185,6 +123,35 @@
         "latitude": 45.508613,
         "longitude": -122.666308,
         "name": "Oregon Museum of Science & Industry (OMSI)"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "end_at": "2027-01-31T22:00:00-08:00",
+      "id": "dopdx:18188973",
+      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35969490/8c68661e-a300-4450-8a78-f4ca934ed384.jpg",
+      "is_all_day": false,
+      "listing_url": "https://dopdx.com/events/2026/12/12/when-the-lights-go-down-gallery-exhibition-tickets",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "dopdx",
+        "name": "DoPDX",
+        "url": "https://dopdx.com"
+      },
+      "start_at": "2026-12-12T17:30:00-08:00",
+      "summary": "When the Lights Go Down by Tristan Perrotti There's a moment in every dance when the dancer stops thinking and simply moves: when the music takes over and the body answers before the mind can catch up. When the Lights Go Down lives in that moment. Drawn from the world of The Nutcracker, these paintings show figures swept up in motion, spinning, leaping, and falling into the music. They are express",
+      "title": "When The Lights Go Down - Gallery Exhibition",
+      "venue": {
+        "address": "1422 SW 11th Ave",
+        "city": "Portland",
+        "latitude": 45.515067,
+        "longitude": -122.685714,
+        "name": "The Old Church Concert Hall"
       }
     },
     {
@@ -1123,34 +1090,6 @@
     },
     {
       "categories": [
-        "film"
-      ],
-      "id": "dopdx:18173554",
-      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35901223/e846bd6b-747b-4a68-8bac-a0cf04722396.png",
-      "is_all_day": false,
-      "listing_url": "https://dopdx.com/events/2026/12/14/digger-tickets",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "dopdx",
-        "name": "DoPDX",
-        "url": "https://dopdx.com"
-      },
-      "start_at": "2026-12-14T12:45:00-08:00",
-      "summary": "(128) Running time: 128 minutes The most powerful man in the world embarks on a frantic mission to prove he is humanity's saviour before the disaster he’s unleashed destroys everything.",
-      "title": "Digger",
-      "venue": {
-        "address": "5736 NE 33rd Ave",
-        "city": "Portland",
-        "latitude": 45.5644833,
-        "longitude": -122.6302851,
-        "name": "Kennedy School"
-      }
-    },
-    {
-      "categories": [
         "community"
       ],
       "id": "willamette_week:20383956@2026-12-14T13:00",
@@ -1387,62 +1326,6 @@
     },
     {
       "categories": [
-        "film"
-      ],
-      "id": "dopdx:18173564",
-      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35901273/0122023e-63fa-436a-b392-7e2b23bbf713.png",
-      "is_all_day": false,
-      "listing_url": "https://dopdx.com/events/2026/12/14/the-polar-express-tickets",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "dopdx",
-        "name": "DoPDX",
-        "url": "https://dopdx.com"
-      },
-      "start_at": "2026-12-14T16:00:00-08:00",
-      "summary": "(G) Running time: 100 minutes A young boy embarks on a magical adventure to the North Pole on the Polar Express. During his adventure he learns about friendship, bravery, and the spirit of Christmas.",
-      "title": "The Polar Express",
-      "venue": {
-        "address": "5736 NE 33rd Ave",
-        "city": "Portland",
-        "latitude": 45.5644833,
-        "longitude": -122.6302851,
-        "name": "Kennedy School"
-      }
-    },
-    {
-      "categories": [
-        "film"
-      ],
-      "id": "dopdx:18135565",
-      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35730700/32381ae1-8093-4cc0-9492-52df305e4713.png",
-      "is_all_day": false,
-      "listing_url": "https://dopdx.com/events/2026/12/14/godzilla-minus-zero-click-for-showtimes-tickets",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "dopdx",
-        "name": "DoPDX",
-        "url": "https://dopdx.com"
-      },
-      "start_at": "2026-12-14T16:00:00-08:00",
-      "summary": "Showtimes: 16:00, 19:00 War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
-      "title": "Godzilla Minus Zero (Click for showtimes)",
-      "venue": {
-        "address": "2012 SE Hawthorne",
-        "city": "Portland",
-        "latitude": 45.511931,
-        "longitude": -122.644945,
-        "name": "Cinemagic Theater"
-      }
-    },
-    {
-      "categories": [
         "family"
       ],
       "end_at": "2026-12-14T17:00:00-08:00",
@@ -1609,43 +1492,6 @@
     },
     {
       "categories": [
-        "community"
-      ],
-      "end_at": "2026-12-14T18:30:00-08:00",
-      "id": "dopdx:17475442",
-      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/32687050/7b655940-5518-4149-925c-8f3244df163e.jpg",
-      "is_all_day": false,
-      "listing_url": "https://dopdx.com/events/weekly/mon/foundations-of-acting-for-teens-tickets",
-      "merged_sources": [
-        "dopdx",
-        "willamette_week"
-      ],
-      "organizer": "100 Lives Rep Education",
-      "price": {
-        "currency": "USD",
-        "is_free": false,
-        "max": 180.0,
-        "min": 180.0
-      },
-      "source": {
-        "id": "dopdx",
-        "name": "DoPDX",
-        "url": "https://dopdx.com"
-      },
-      "start_at": "2026-12-14T16:30:00-08:00",
-      "summary": "Ongoing Class begins August 2026 | Mon 430pm-630pm The core of the Teen Program at 100 Lives Rep, this class gives young actors a strong, practical understanding of what acting actually is while helping them find their own creative voice. It’s a community where teens can explore who they are as actors while encouraging one another’s growth. Students learn to warm up their voice and body, develop spontaneity through improv, and learn basic acting tools through scene work and emotional exercises. Register at anniekehoe.com or 100livesrep.org/education",
-      "ticket_url": "https://100livesrep.org/actingclassesforteens",
-      "title": "Foundations of Acting for Teens",
-      "venue": {
-        "address": "2025 SE 7th Ave.",
-        "city": "Portland",
-        "latitude": 45.508224,
-        "longitude": -122.65919,
-        "name": "100 Lives Theatre"
-      }
-    },
-    {
-      "categories": [
         "family"
       ],
       "end_at": "2026-12-14T17:30:00-08:00",
@@ -1706,31 +1552,34 @@
     },
     {
       "categories": [
-        "music"
+        "family"
       ],
-      "end_at": "2026-12-14T20:00:00-08:00",
-      "id": "dopdx:18086189",
-      "image_url": "https://cloudinary-assets.dostuffmedia.com/res/dostuff-media/image/upload/metro-bkg_1-19/1610385111.jpg",
+      "end_at": "2026-12-14T18:30:00-08:00",
+      "id": "willamette_week:19185833@2026-12-14T16:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/icJIvE2NIEKXzyA2A1ThlA.large.jpg",
       "is_all_day": false,
-      "listing_url": "https://dopdx.com/events/2026/12/14/comedy-monday-night-football-hosted-by-hazel-dell-hottie-tickets",
+      "listing_url": "https://100livesrep.org/actingclassesforteens",
       "price": {
         "currency": "USD",
-        "is_free": false
+        "is_free": false,
+        "max": 180.0,
+        "min": 180.0
       },
       "source": {
-        "id": "dopdx",
-        "name": "DoPDX",
-        "url": "https://dopdx.com"
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
       },
-      "start_at": "2026-12-14T17:00:00-08:00",
-      "summary": "FREE EVENT ON OUR HEATED PATIO",
-      "title": "Comedy & Monday Night Football Hosted by Hazel Dell Hottie",
+      "start_at": "2026-12-14T16:30:00-08:00",
+      "summary": "Foundations of Acting for Teens Ongoing series | Ages 13–18 This class is the core of the Teen Program at 100 Lives Rep, where our goal is to give young actors a strong practical understanding of what acting actually is and how to approach the work, while helping them find their own voice within their creative community. Where: 100 Lives Theatre | 2025 SE 7th Ave. Portland When: Begins August 2026 | choose Mondays 430-630pm or Saturdays 130-330pm More info: 100lives.rep/org/education",
+      "ticket_url": "https://100livesrep.org/actingclassesforteens",
+      "title": "Foundations of Acting for Teens",
       "venue": {
-        "address": "1036 NE Alberta St",
+        "address": "2025 SE 7th Ave.",
         "city": "Portland",
-        "latitude": 45.558931,
-        "longitude": -122.654833,
-        "name": "Alberta Street Pub"
+        "latitude": 45.508273,
+        "longitude": -122.659054,
+        "name": "100 Lives Theatre"
       }
     },
     {
@@ -1906,65 +1755,6 @@
     },
     {
       "categories": [
-        "music"
-      ],
-      "end_at": "2026-12-14T21:00:00-08:00",
-      "id": "dopdx:17799093",
-      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34219473/f9f1d9b8-c893-4801-a010-d25eed16fedb.jpg",
-      "is_all_day": false,
-      "listing_url": "https://dopdx.com/events/2026/12/14/the-sugar-roots-blues-jam-tickets",
-      "price": {
-        "currency": "USD",
-        "is_free": false,
-        "max": 5.0,
-        "min": 5.0
-      },
-      "source": {
-        "id": "dopdx",
-        "name": "DoPDX",
-        "url": "https://dopdx.com"
-      },
-      "start_at": "2026-12-14T18:00:00-08:00",
-      "summary": "McMenamins and the White Eagle proudly present a weekly Monday night Blues Jam hosted by Portland Bluesmen, Chad Rupp and the Sugar Roots! Please Join us for our weekly blues jam session at The Sugar Roots Blues Jam every Monday in this legendary Portland venue!",
-      "title": "The Sugar Roots Blues Jam",
-      "venue": {
-        "address": "836 N Russell St",
-        "city": "Portland",
-        "latitude": 45.54075599999999,
-        "longitude": -122.6754525,
-        "name": "White Eagle Saloon"
-      }
-    },
-    {
-      "categories": [
-        "nightlife"
-      ],
-      "end_at": "2026-12-14T21:30:00-08:00",
-      "id": "dopdx:18145512",
-      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35774436/b8c1ed8f-2e25-4d85-93ae-6b916caad54a.png",
-      "is_all_day": false,
-      "listing_url": "https://dopdx.com/events/2026/12/14/open-mic-night-every-month-tickets",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "dopdx",
-        "name": "DoPDX",
-        "url": "https://dopdx.com"
-      },
-      "start_at": "2026-12-14T18:00:00-08:00",
-      "summary": "Each month we embark on a journey together at Rae Loft where you showcase your talents. Whether you are a signer/songwriter or a poet or a solo instrumentalist, we give you the opportunity to shine on our stage. Feel free to start a jam as well! The stage is yours. COME JAM WITH US EACH MONTH ON THE SECOND MONDAY OF THE MONTH. Featuring our special guest and host, Joshua Bennett. Each second Monday of the Month, Rae Loft’s FREE Open Mic demonstrates the best up &amp; coming talents of Portland. Sign ups for ~ 10 minute time slots begin and the bar opens at 6:00 pm. The show begins at 6:30 pm. We go till 10:00 ish or whenever people are done playing lovely music! All ages and all abilities accepted! Full Bar - elevated snack menu - table games (while you wait? / to calm the nerves?) - and our friendly dog named Kevin. Tip your server! Rae Loft is located at 2222 NE Oregon Street. Suite 207 (upstairs), Portland, OR 97232 Please no outside food or drink - this is a struggling business with an operating full bar. OPEN MIC NIGHT",
-      "title": "Open Mic Night - Every Month!",
-      "venue": {
-        "address": "2222 NE Oregon St Suite 207, Portland, OR 97232",
-        "latitude": 45.528436,
-        "longitude": -122.64291,
-        "name": "Rae Loft At The Bakery Building"
-      }
-    },
-    {
-      "categories": [
         "community"
       ],
       "end_at": "2026-12-14T20:00:00-08:00",
@@ -2050,65 +1840,6 @@
         "latitude": 45.52345,
         "longitude": -122.67621,
         "name": "Portland"
-      }
-    },
-    {
-      "categories": [
-        "arts"
-      ],
-      "id": "dopdx:17827757",
-      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34352974/7e8ee229-87ed-49bc-95c8-7ca6268ef48e.jpg",
-      "is_all_day": false,
-      "listing_url": "https://dopdx.com/events/2026/12/14/the-sixth-annual-brown-branch-big-band-holiday-show-tickets",
-      "price": {
-        "currency": "USD",
-        "is_free": false,
-        "max": 40.0,
-        "min": 40.0
-      },
-      "source": {
-        "id": "dopdx",
-        "name": "DoPDX",
-        "url": "https://dopdx.com"
-      },
-      "start_at": "2026-12-14T18:30:00-08:00",
-      "summary": "Celebrate this holiday season with the Brown Branch Big Band Jazz at Portland Center Stage. Now in its sixth season, this two-night celebration features directors Domo Branch and Charlie Brown III guiding a heavy 15-piece lineup of regional and national musicians. With their signature blend of original compositions and reimagined classics, the group is keeping our city's big band tradition alive. This year's featured vocalist is LaRhonda Steele. The big band's lineup includes saxophonists Hailey Niswanger, Nicole McCabe, Max Roark, Leon Cotter, and Mieke Bruggeman; trombonists Kyle Molitor, James Powers, and Adriana Wagner; trumpeters Noah Simpson, Abner Deitle, Austin Ford, and Justin Copeland; bassist Finn Jones; as well as band directors Domo Branch on drums; and Charlie Brown III on piano. A Portland native, Charlie Brown III is a musical director, producer, and keyboardist whose work has gained international renown in recent years. Brown has gained wider exposure when producing for mainstream rap artist, Aminé, and has since become a fixture in the tight-knit live unit supporting Memphis-based bass guitar prodigy, MonoNeon. Pushing the boundaries of jazz and new music, Brown does so with a unique knack for both composition and improvisation in the studio. He currently splits time producing and performing with his group Greaterkind in Portland, as well as hitting the international touring circuit with a variety of acts. A Portland native now hailing from Manhattan, Domo Branch is a drummer, composer, and educator alum from the Manhattan School of Music. He has quickly established himself as one of the world’s top up-and-coming drummers, having performed with Wynton Marsalis and the Jazz at Lincoln Center Orchestra, Sean Jones, Stefon Harris, Catherine Russell, Terance Blanchard, and Taylor Eigsti. He has performed at Carnegie Hall, Konzerthaus Berlin, Monterey Jazz Festival, Caramoor Jazz Festival, Rose Hall Jazz at Lincoln Center, Blue Note New York, Angra Jazz Festival, Ronnie Scott's, Moda Center and more. He has provided jazz workshops and instruction for students of all ages from around the world. LaRhonda Steele, a Blues and gospel singer and songwriter, Music Hall of Fame awardee, Cascade Blues Association Hall of Fame, Traditional Culture Keeper with the Oregon Historical Society, is recognized as one the region's best rhythm and blues vocalists. She has been dubbed \"The First Lady of Portland Blues”—a title of leadership that she lives up to as she shares songs that carry forth directly from her soul and spiritual life-force. LaRhonda enjoys performing with her band at local festivals, theaters, private parties and clubs. Working as a Vocal Coach she enjoys helping others find their voice. Her Discography includes: Artistic Differences 2009, My Souls Song 2010, Yes Please 2015, Rock me Baby 2016, Spirit of Freedom 2018. Albina Music Trust is the only full service community archive in the United States, dedicated to the restoration of a Black community's historic musical culture. Our programs amplify the legacy of Albina's musicians through intergenerational community-building that expands access to the arts. The Albina Community Archive preserves Albina’s arts and culture legacy, serving as a living resource for education and creative engagement. KMHD Jazz Radio has been a staple of the Portland music scene since 1984. KMHD celebrates a diverse array of the rich history of recorded jazz and its related sub-genres, ensuring that this uniquely American art form continues to thrive in our region and beyond.",
-      "title": "The Sixth Annual Brown Branch Big Band Holiday Show",
-      "venue": {
-        "address": "128 NW 11th Ave",
-        "city": "Portland",
-        "latitude": 45.524172,
-        "longitude": -122.681828,
-        "name": "Portland Center Stage at The Armory"
-      }
-    },
-    {
-      "categories": [
-        "music"
-      ],
-      "id": "dopdx:18094861",
-      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35554192/a2e1895b-5f13-40a0-9016-0875dd82690a.jpg",
-      "is_all_day": false,
-      "listing_url": "https://dopdx.com/events/2026/12/14/portland-songwriters-open-mic-tickets",
-      "organizer": "The Atlantis Lounge",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "dopdx",
-        "name": "DoPDX",
-        "url": "https://dopdx.com"
-      },
-      "start_at": "2026-12-14T18:30:00-08:00",
-      "summary": "Doors open at 6:30. Sign-ups 6:30-7:00 or until full. Suggested donation at the door of $5-$10. Portland Songwriters and Atlantis Lounge: Songwriters Open Mic. Join other songwriters in and around Portland for a monthly event to showcase your original music, meet other songwriters, music makers, and creatives, and build community. Performers are drawn at random. We take names from 6:30 to 7:00 or until full. This open mic is played “In The Round”. We host three songwriters on stage at a time. Each writer plays 2 songs each. All writers who are not selected to play the round will be prioritized to play the next month. We typically have time for 5 rounds each month (15 total performers). We provide a house keyboard. Please bring your own guitar or instrument. **Atlantis Lounge is All Ages until 9:00 PM, at that time any minors will be asked to leave the space. Thanks for your understanding!",
-      "title": "Portland Songwriters Open Mic",
-      "venue": {
-        "address": "3552 N Mississippi Ave",
-        "city": "Portland",
-        "latitude": 45.548622,
-        "longitude": -122.675283,
-        "name": "Atlantis Lounge"
       }
     },
     {
@@ -2257,140 +1988,11 @@
       "categories": [
         "music"
       ],
-      "id": "dopdx:17851094",
-      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34461634/c2476c65-7a4c-434d-8d97-1da22e1f4b76.jpg",
+      "end_at": "2026-12-14T21:55:00-08:00",
+      "id": "willamette_week:18676764@2026-12-14T18:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/wp1tjKlvaU-mF-s1ITwSkQ.large.jpg",
       "is_all_day": false,
-      "listing_url": "https://dopdx.com/events/2026/12/14/the-moth-storyslam-anything-goes-21-tickets",
-      "price": {
-        "currency": "USD",
-        "is_free": false,
-        "max": 20.6,
-        "min": 20.6
-      },
-      "source": {
-        "id": "dopdx",
-        "name": "DoPDX",
-        "url": "https://dopdx.com"
-      },
-      "start_at": "2026-12-14T19:00:00-08:00",
-      "summary": "The Moth StorySLAM is an open-mic storytelling competition in which anyone can share a true, personal, 5-minute story on the nights theme. Sign up for a chance to tell a story or sit back and enjoy the show! Tonights theme is ANYTHING GOES: Have a story that didnt fit a Moth theme? Were throwing themes out the window! This is your chance to tell a tale about whatever your heart desires. Carte blanche to share from the deep cuts, the archived memories, the untold stories. Everything but the kitchen sink. Was your name not selected from the hat? Does a blank page feel too daunting? Find inspiration from any of our past themes. You decide! Doors Open: 7:00 PM Show Starts: 8:00 PM Tickets for Portlands StorySLAMs go on sale 3 weeks prior to the show date at 3 PM ET. Seating is not guaranteed and is available on a first-come, first-served basis. Please be sure to arrive at least 10 minutes before the show. Admission is not guaranteed for late arrivals. All sales final. As many as 10 tickets may be available at the door for all of our StorySLAMs on a first-come, first-served basis. This venue is 21+.",
-      "title": "The Moth StorySLAM: ANYTHING GOES",
-      "venue": {
-        "address": "1001 SE Morrison",
-        "city": "Portland",
-        "latitude": 45.517379,
-        "longitude": -122.655456,
-        "name": "Holocene"
-      }
-    },
-    {
-      "categories": [
-        "nightlife"
-      ],
-      "end_at": "2026-12-14T21:00:00-08:00",
-      "id": "dopdx:17366219",
-      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/32154815/7f28b441-d5d4-4227-a4a1-339d6915ee55.jpg",
-      "is_all_day": false,
-      "listing_url": "https://dopdx.com/events/weekly/mon/rose-and-thistle-trivia-night-tickets",
-      "organizer": "Untapped Trivia:",
-      "price": {
-        "currency": "USD",
-        "is_free": true,
-        "max": 0.0,
-        "min": 0.0
-      },
-      "source": {
-        "id": "dopdx",
-        "name": "DoPDX",
-        "url": "https://dopdx.com"
-      },
-      "start_at": "2026-12-14T19:00:00-08:00",
-      "summary": "Rose and Thistle Trivia Night Bring your friends to eat, drink, and play free trivia at Rose and Thistle on Mondays from 7-9 p.m. Play indoors or outdoors on the covered patio (heated when needed). Rose &amp; Thistle Public House is located at 2314 NE Broadway, Portland, OR 97232 in the Sullivan’s Gulch neighborhood of Northeast Portland. Learn more about Trivia Nights at Rose and Thistle at untappedtrivia.com/roseandthistle Monday trivia at Rose and Thistle is hosted by Untapped Trivia. Untapped Trivia formed as the brainchild of a few close friends with a passion for craft beer, cocktails, great food, and cozy pub interiors. Voted “Best Trivia Night” in Portland, Oregon, 2022, 2023, 2024, and 2025. #PDXTrivia #PortlandBars #PDXEats #PDX #PortlandEvents",
-      "title": "Rose and Thistle Trivia Night",
-      "venue": {
-        "address": "2314 NE Broadway St",
-        "city": "Portland",
-        "latitude": 45.534844,
-        "longitude": -122.641798,
-        "name": "Rose & Thistle"
-      }
-    },
-    {
-      "categories": [
-        "nightlife"
-      ],
-      "end_at": "2026-12-14T21:00:00-08:00",
-      "id": "dopdx:17366205",
-      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/32154735/18296fb3-11ac-49a2-a5a9-b421651e9e6d.jpg",
-      "is_all_day": false,
-      "listing_url": "https://dopdx.com/events/weekly/mon/creepy-s-bar-trivia-night-tickets",
-      "organizer": "Untapped Trivia:",
-      "price": {
-        "currency": "USD",
-        "is_free": true,
-        "max": 0.0,
-        "min": 0.0
-      },
-      "source": {
-        "id": "dopdx",
-        "name": "DoPDX",
-        "url": "https://dopdx.com"
-      },
-      "start_at": "2026-12-14T19:00:00-08:00",
-      "summary": "Creepy's Bar Trivia Night Bring your friends to eat, drink, and play free trivia at Creepy's Bar on Mondays from 7-9 p.m. Creepy’s Bar and Bingo Burger is located at 627 SE Morisson Street, Portland, OR 97214 in the Buckman neighborhood of Southeast Portland. Learn more about Trivia Nights at Creepy's Bar at untappedtrivia.com/creepyspdx Monday trivia at Creepy's Bar is hosted by Untapped Trivia. Untapped Trivia formed as the brainchild of a few close friends with a passion for craft beer, cocktails, great food, and cozy pub interiors. Voted “Best Trivia Night” in Portland, Oregon, 2022, 2023, 2024, and 2025. #PDXTrivia #PortlandBars #PDXEats #PDX #PortlandEvents",
-      "title": "Creepy's Bar Trivia Night",
-      "venue": {
-        "address": "627 SE Morrison St",
-        "city": "Portland",
-        "latitude": 45.517347,
-        "longitude": -122.659115,
-        "name": "Creepy's"
-      }
-    },
-    {
-      "categories": [
-        "film"
-      ],
-      "end_at": "2026-12-14T21:00:00-08:00",
-      "id": "dopdx:18006545",
-      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35182255/b874d89e-f26f-4dd0-a2a1-0d73fe95e74c.jpg",
-      "is_all_day": false,
-      "listing_url": "https://dopdx.com/events/2026/12/14/hundreds-of-beavers-tickets",
-      "price": {
-        "currency": "USD",
-        "is_free": false,
-        "max": 10.0,
-        "min": 10.0
-      },
-      "source": {
-        "id": "dopdx",
-        "name": "DoPDX",
-        "url": "https://dopdx.com"
-      },
-      "start_at": "2026-12-14T19:00:00-08:00",
-      "summary": "Monday, December 14 @ 7:00 PM – 9:00 PM Back again—the film we helped make a cult hit in Portland! Created by the Mike Cheslik and Ryland Tews, in this 19th century, supernatural winter epic, a drunken applejack salesman must go from zero to hero and become North America’s greatest fur trapper by defeating hundreds of beavers. Universally praised by critics and beloved by audiences around the world, we’re proud to screen this wonderful slapstick comedy across several days this holiday season.",
-      "title": "Hundreds of Beavers",
-      "venue": {
-        "address": "2522 SE Clinton St",
-        "city": "Portland",
-        "latitude": 45.503211,
-        "longitude": -122.639899,
-        "name": "Clinton St. Theater"
-      }
-    },
-    {
-      "categories": [
-        "music"
-      ],
-      "end_at": "2026-12-14T22:00:00-08:00",
-      "id": "dopdx:18086190",
-      "image_url": "https://cloudinary-assets.dostuffmedia.com/res/dostuff-media/image/upload/metro-bkg_1-19/1610385111.jpg",
-      "is_all_day": false,
-      "listing_url": "https://dopdx.com/events/2026/12/14/bradley-tucson-lexie-tickets",
-      "merged_sources": [
-        "dopdx",
-        "willamette_week"
-      ],
+      "listing_url": "https://www.facebook.com/events/904888935805338/904888945805337/",
       "price": {
         "currency": "USD",
         "is_free": false,
@@ -2398,104 +2000,19 @@
         "min": 0.0
       },
       "source": {
-        "id": "dopdx",
-        "name": "DoPDX",
-        "url": "https://dopdx.com"
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
       },
-      "start_at": "2026-12-14T19:00:00-08:00",
-      "summary": "COVER - TBA",
-      "title": "Bradley Tucson // Lexie",
+      "start_at": "2026-12-14T18:30:00-08:00",
+      "summary": "Art, music, and conversation with artists and community builders in the PNW. With your host Stephanie Strange. Second Mondays at Albert Street Pub. Suggested donation of $10 cash at the door. Nobody will be turned away for lack of funds. See our Instagram page for information on guests each month. An eclectic mix of musicians, artists, poets, and other community builders in and around the PNW.",
+      "title": "A Strange Salon",
       "venue": {
         "address": "1036 NE Alberta St",
         "city": "Portland",
-        "latitude": 45.558931,
-        "longitude": -122.654833,
+        "latitude": 45.558921814,
+        "longitude": -122.6548309326,
         "name": "Alberta Street Pub"
-      }
-    },
-    {
-      "categories": [
-        "music"
-      ],
-      "id": "dopdx:17834406",
-      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34384004/fa90b1dc-21cc-4180-9124-6d8b61c16aef.jpg",
-      "is_all_day": false,
-      "listing_url": "https://dopdx.com/events/2026/12/14/square-dancing-with-miss-praline-s-whip-lodge-tenderstrokes-tickets",
-      "price": {
-        "currency": "USD",
-        "is_free": false,
-        "max": 15.92,
-        "min": 15.92
-      },
-      "source": {
-        "id": "dopdx",
-        "name": "DoPDX",
-        "url": "https://dopdx.com"
-      },
-      "start_at": "2026-12-14T19:00:00-08:00",
-      "summary": "This event is 21 and over. Any ticket holder unable to present valid identification indicating that they are at least 21 years of age will not be admitted to this event, and will not be eligible for a refund.",
-      "title": "Square Dancing with Miss Praline's Whip Lodge Tenderstrokes",
-      "venue": {
-        "address": "1195 SE Powell Dr",
-        "city": "Portland",
-        "latitude": 45.501053,
-        "longitude": -122.652815,
-        "name": "The Showdown"
-      }
-    },
-    {
-      "categories": [
-        "film"
-      ],
-      "id": "dopdx:18173559",
-      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35901239/dccd0244-8b42-46a8-abd9-feb65e117849.png",
-      "is_all_day": false,
-      "listing_url": "https://dopdx.com/events/2026/12/14/national-lampoon-s-christmas-vacation-tickets",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "dopdx",
-        "name": "DoPDX",
-        "url": "https://dopdx.com"
-      },
-      "start_at": "2026-12-14T19:00:00-08:00",
-      "summary": "(97) Running time: 97 minutes The Griswold family's plans for a big family Christmas predictably turn into a big disaster.",
-      "title": "National Lampoon's Christmas Vacation",
-      "venue": {
-        "address": "5736 NE 33rd Ave",
-        "city": "Portland",
-        "latitude": 45.5644833,
-        "longitude": -122.6302851,
-        "name": "Kennedy School"
-      }
-    },
-    {
-      "categories": [
-        "film"
-      ],
-      "id": "dopdx:18079932",
-      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35489335/735b9c4a-ab44-41bb-a317-f1098ff9d098.jpg",
-      "is_all_day": false,
-      "listing_url": "https://dopdx.com/events/2026/12/14/queens-for-a-day-w-chris-carter-q-a-tickets",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "dopdx",
-        "name": "DoPDX",
-        "url": "https://dopdx.com"
-      },
-      "start_at": "2026-12-14T19:00:00-08:00",
-      "summary": "**PLEASE NOTE: both shows will feature a Q&amp;A with (The X-Files creator) Chris Carter, who directed Queens, and Dori Carter, who wrote the screenplay. A right wing newscaster finds herself catapulted back into 1950s Queens New York, forced to live her own mother's life. The America she finds, and the cramped existence she can't escape, are a horror fable odyssey - especially since she is now raising herself as a child she doesn't particularly like.",
-      "title": "Queens For A Day (w/ Chris Carter Q&A)",
-      "venue": {
-        "address": "616 NW 21st Ave, Portland, Oregon 97209",
-        "latitude": 45.527345,
-        "longitude": -122.694307,
-        "name": "Cinema 21 Theater"
       }
     },
     {
@@ -2833,99 +2350,6 @@
     },
     {
       "categories": [
-        "film"
-      ],
-      "id": "dopdx:18083974",
-      "image_url": "https://cloudinary-assets.dostuffmedia.com/res/dostuff-media/image/upload/metro-bkg_1-19/1610385111.jpg",
-      "is_all_day": false,
-      "listing_url": "https://dopdx.com/events/2026/12/14/night-of-the-comet-in-35mm-tickets",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "dopdx",
-        "name": "DoPDX",
-        "url": "https://dopdx.com"
-      },
-      "start_at": "2026-12-14T19:30:00-08:00",
-      "summary": "Y'all remember back in 1984 when a comet passed by Earth and turned most of our population into dust? Remember how the few survivors who avoided exposure (like Catherine Mary Stewart, Kelli Maroney and Mary Woronov) had to do battle with the mutants who were created by partial exposure? Remember how it was a drag but also really fun? Here at the Hollywood Theatre we remember! ON THIS DAY celebrates significant moments in cinema's fictional history by screening films on the days they take place and on December 14th we honor the demented devastation and delirious doomsday diorama that was THE NIGHT OF THE COMET. Director: Thom Eberhardt Run time: 95 mins Format: 35mm",
-      "title": "NIGHT OF THE COMET in 35mm",
-      "venue": {
-        "address": "4122 NE Sandy Blvd.",
-        "city": "Portland",
-        "latitude": 45.53543990000001,
-        "longitude": -122.620608,
-        "name": "Hollywood Theatre"
-      }
-    },
-    {
-      "categories": [
-        "music"
-      ],
-      "id": "dopdx:17932732",
-      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34848329/d3d857f1-171f-4eb2-8221-889499155074.jpg",
-      "is_all_day": false,
-      "listing_url": "https://dopdx.com/events/2026/12/14/the-new-stuff-comedy-showcase-hosted-by-chris-hudson-west-end-entertainment-district-tickets",
-      "price": {
-        "currency": "USD",
-        "is_free": true,
-        "max": 0.0,
-        "min": 0.0
-      },
-      "source": {
-        "id": "dopdx",
-        "name": "DoPDX",
-        "url": "https://dopdx.com"
-      },
-      "start_at": "2026-12-14T19:30:00-08:00",
-      "summary": "THE NEW STUFF is your weekly front-row seat to raw, unfiltered stand-up comedy. Every week, local favorites and touring pros try out brand-new material-sometimes sharing jokes for the very first time. Be part of the creative process as comedians craft fresh bits, some of which may never be heard again. You might recognize faces from Netflix, Hulu, Don't Tell Comedy, Helium Comedy Studios, and more. Admission is free; tips are strongly encouraged to keep the laughs coming. Chris Hudson (Leave Your Troubles at The Door, @chriees on Instagram) hosts THE NEW STUFF, pulling back the curtain on how great comedy is born-don't miss it!",
-      "title": "The New Stuff Comedy Showcase, Hosted by Chris Hudson, West End Entertainment District",
-      "venue": {
-        "address": "303 SW 12th Ave, Portland, OR 97205",
-        "city": "Portland",
-        "latitude": 45.522789,
-        "longitude": -122.683431,
-        "name": "Al's Den"
-      }
-    },
-    {
-      "categories": [
-        "arts"
-      ],
-      "id": "dopdx:17926593",
-      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34819279/9f573943-f3e9-413d-8d36-c89c458d2b97.jpg",
-      "is_all_day": false,
-      "listing_url": "https://dopdx.com/events/2026/12/14/adam-mamawala-headlines-portland-tickets",
-      "merged_sources": [
-        "dopdx",
-        "willamette_week"
-      ],
-      "price": {
-        "currency": "USD",
-        "is_free": false,
-        "max": 25.0,
-        "min": 0.0
-      },
-      "source": {
-        "id": "dopdx",
-        "name": "DoPDX",
-        "url": "https://dopdx.com"
-      },
-      "start_at": "2026-12-14T19:30:00-08:00",
-      "summary": "NYC-based stand-up comic Adam Mamawala (Comedy Central, MTV, Dry Bar) headlines Portland for the first time! Adam has appeared on Comedy Central, MTV, BET, Amazon Prime and SiriusXM, and both of his comedy albums debuted at #1 on the iTunes Comedy Charts. He has toured the country as Dane Cook's feature act, opened for Jon Stewart and was selected as one of Forbes' 12 Rising AAPI Stand-Up Comedians To Watch. In 2026, Adam filmed comedy specials for Dry Bar Comedy and LMAOF. If you enjoy smart, *reasonably* clean comedy, Adam is your guy. Hope to see you there! Follow on IG @adammamawala",
-      "ticket_url": "https://www.bandsintown.com/t/108988702?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
-      "title": "Adam Mamawala Headlines Portland!",
-      "venue": {
-        "address": "1006 SE Hawthorne Blvd",
-        "city": "Portland",
-        "latitude": 45.512055,
-        "longitude": -122.655543,
-        "name": "Kickstand Comedy"
-      }
-    },
-    {
-      "categories": [
         "arts"
       ],
       "end_at": "2026-12-14T22:00:00-08:00",
@@ -2951,6 +2375,35 @@
         "latitude": 45.303629,
         "longitude": -122.96940199999999,
         "name": "George Fox University: Wood-Mar Hall and Auditorium"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "id": "willamette_week:20322864@2026-12-14T19:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/TclLJiygGEiP5-F3ihf1aQ.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.bandsintown.com/e/108988702?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=event",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-14T19:30:00-08:00",
+      "summary": "Adam Mamawala is a stand-up comedian, actor and podcaster based out of New York City. He has appeared on Comedy Central, MTV, BET, Amazon Prime and SiriusXM, and both of his albums, Statistically More Relatable \\(2022\\) and One of the Good Ones \\(2017\\) debuted at \\#1 on the iTunes Comedy Charts. Most recently, Adam has toured as Dane Cook’s feature act, performing on 20 shows at iconic venues such as The Fillmore in Detroit, The Met in Philadelphia and NYC’s Beacon Theatre.",
+      "ticket_url": "https://www.bandsintown.com/t/108988702?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "title": "Adam Mamawala Comedy",
+      "venue": {
+        "address": "16 NW Broadway",
+        "city": "Portland",
+        "latitude": 45.52324340000001,
+        "longitude": -122.6771612,
+        "name": "Kickstand Comedy"
       }
     },
     {
@@ -3038,65 +2491,6 @@
         "latitude": 45.558918,
         "longitude": -122.635276,
         "name": "T.C. O'leary's Irish Pub"
-      }
-    },
-    {
-      "categories": [
-        "music"
-      ],
-      "id": "dopdx:17752860",
-      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34002092/7ca21fba-e05b-4e12-be0a-eecdda60042f.jpg",
-      "is_all_day": false,
-      "listing_url": "https://dopdx.com/events/2026/12/14/graham-hunt-9million-tickets",
-      "organizer": "Polaris Hall Presents",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "dopdx",
-        "name": "DoPDX",
-        "url": "https://dopdx.com"
-      },
-      "start_at": "2026-12-14T21:00:00-08:00",
-      "summary": "Please note, when selecting the Print at Home or Mobile Delivery method, you will not have access to view tickets until 14 days prior to the performance. Posted ticket limits are strictly enforced. We reserve the right to cancel any or all orders and tickets if you exceed the posted limits, including orders associated with the same name, e-mail address, billing address, credit card number or other information. Graham Hunt can’t stop making records. Since 2019, the Madison, WI-based songwriter has been amassing a dense catalog of singular music at a pace rivaled only by the quality of the output itself. Now already on his sixth album, American Pyramid, Hunt pushed himself out of his comfort zones, eschewing the homespun, computer-oriented explorations of his previous work and instead entering Minnesota's legendary Pachyderm Studio with an eight-piece band to try and capture a different side of his boundless creativity. The result is an album that stretches out musically and lyrically, with Hunt using his surrealist spin to dissect both the traditions of American indie rock as well as the unnerving detachment of the American experience itself. Hunt’s innate creative restlessness has always served him well but it wasn’t enough to simply record the songs with a group rather than alone: he even self-imposed limitations on the writing process itself, choosing to avoid demoing on the computer or even fleshing out the songs beyond simple iphone voice memos. “I wanted to keep it to just chords and melody and then figure out the rest with a group of people in a live room studio setting, I just hadn't done it like that in a very long time.” 9Million is a Toronto alt rock/shoegaze band helmed by multi-instrumentalist, songwriter and producer Matthew Tomasi. Best known for his work with alt-pop artists like Ethel Cain and Nicole Dollanganger, Tomasi has also gained steady notoriety in his local music community for his work as a producer and mix engineer. A tireless creator and songwriter himself, Tomasi also plays and contributes creatively to the music of countless other bands and independent artists. Tomasi says 9Million started out “as a creative outlet for myself to explore new sounds and ideas that I wasn’t touching on with any of my other projects or clients”, but quickly the project took on a collaborative spirit. The sound of 9Million infuses a shoegaze / alt rock foundation with elements of brooding alternative pop, indie rock, and synthwave – resulting in something that recalls ahead of their time 90s bands like Hum and Failure while connecting that sound from the past to the modern world of post-Lana Del Rey slowcore pop sound that Tomasi uniquely infuses on records like Preacher’s Daughter, Natural Born Losers, and Married In Mount Airy. ALL SALES ARE FINAL. PLEASE, DOUBLE CHECK YOUR ORDER BEFORE PURCHASING. NO REFUNDS. MOSTLY STANDING / LIMITED SEATING ALL AGES VALID US OR CANADA ID REQUIRED FOR BAR. GUESTS TRAVELING FROM OUTSIDE US/CA MUST PRESENT A VALID PASSPORT.",
-      "title": "Graham Hunt / 9Million",
-      "venue": {
-        "address": "635 North Killingsworth Court",
-        "city": "Portland",
-        "latitude": 45.562111,
-        "longitude": -122.673758,
-        "name": "Polaris Hall"
-      }
-    },
-    {
-      "categories": [
-        "music"
-      ],
-      "id": "dopdx:17843500",
-      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34424535/1f111c16-c763-44b6-b060-84bb59d941a8.jpg",
-      "is_all_day": false,
-      "listing_url": "https://dopdx.com/events/2026/12/14/forty-drop-few-w-andrew-oliver-tuesday-night-tickets",
-      "price": {
-        "currency": "USD",
-        "is_free": true,
-        "max": 0.0,
-        "min": 0.0
-      },
-      "source": {
-        "id": "dopdx",
-        "name": "DoPDX",
-        "url": "https://dopdx.com"
-      },
-      "start_at": "2026-12-14T21:00:00-08:00",
-      "summary": "NOW PLAYING A MONTHLY RESIDENCY! https://stoneandsue.bandcamp.com/ https://www.instagram.com/stoneandsue/?hl=en The “Forty Drop Few” are a trio originally from the southwest that play popular music of the early 1900s. They perform in various styles from the era as a string band and are influenced by nothing other than the old 78 records that they love so well. Their main influences include New Orleans jazz, southwestern fiddle music, classic banjo rags, black string band music, hillbilly harmonies and unique vocals. The trio consists of Ethan and Candra Francis and Elliot Kennedy who all currently reside in Portland Oregon. The couple, also known as “Stone and Sue” have been playing music together for close to a decade and met Kennedy who joined them 4 years ago. The three are inseparable and spend all of their time picking apart old tunes, listening to 78s, throwing shows in Portland and traveling around the country together.",
-      "title": "Forty Drop Few w/ Andrew Oliver - TUESDAY NIGHT",
-      "venue": {
-        "address": "2958 NE Glisan St",
-        "city": "Portland",
-        "latitude": 45.5262542,
-        "longitude": -122.634665,
-        "name": "Laurelthirst Public House"
       }
     },
     {
@@ -17022,6 +16416,36 @@
       "categories": [
         "music"
       ],
+      "id": "dopdx:18186841",
+      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35960684/7554d159-c2ab-4795-9d4e-ff86e9015e74.jpg",
+      "is_all_day": false,
+      "listing_url": "https://dopdx.com/events/2026/12/17/western-edition-and-country-waltz-dance-lessons-with-cj-s-country-dance-instruction-tickets",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 13.86,
+        "min": 13.86
+      },
+      "source": {
+        "id": "dopdx",
+        "name": "DoPDX",
+        "url": "https://dopdx.com"
+      },
+      "start_at": "2026-12-17T19:00:00-08:00",
+      "summary": "This event is 21 and over. Any ticket holder unable to present valid identification indicating that they are at least 21 years of age will not be admitted to this event, and will not be eligible for a refund.",
+      "title": "Western Edition and Country Waltz Dance Lessons with CJ's Country Dance Instruction",
+      "venue": {
+        "address": "1195 SE Powell Dr",
+        "city": "Portland",
+        "latitude": 45.501053,
+        "longitude": -122.652815,
+        "name": "The Showdown"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
       "id": "ticketmaster:rZ7HnEZ1Af-xFS",
       "image_url": "https://s1.ticketm.net/dam/c/bea/03d47f66-d37b-4aca-aa17-0135be64dbea_105801_RETINA_LANDSCAPE_16_9.jpg",
       "is_all_day": false,
@@ -18423,6 +17847,36 @@
         "latitude": 45.59183729999999,
         "longitude": -122.8729504,
         "name": "Rock Creek Tavern"
+      }
+    },
+    {
+      "categories": [
+        "nightlife"
+      ],
+      "end_at": "2026-12-18T00:30:00-08:00",
+      "id": "dopdx:18185922",
+      "image_url": "https://cloudinary-assets.dostuffmedia.com/res/dostuff-media/image/upload/metro-bkg_1-19/1610385111.jpg",
+      "is_all_day": false,
+      "listing_url": "https://dopdx.com/events/2026/12/17/thursday-salsa-and-bachata-socials-tickets",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 15.0,
+        "min": 10.0
+      },
+      "source": {
+        "id": "dopdx",
+        "name": "DoPDX",
+        "url": "https://dopdx.com"
+      },
+      "start_at": "2026-12-17T20:00:00-08:00",
+      "summary": "We rotate each week with Salsa and Bachata lessons - with the 5th week of the month (if any) as our Latin Mix lesson featuring Merengue and Cumbia instruction! DETAILS We are passionate about bringing people together through the vibrant rhythms of Bachata and Salsa, creating unforgettable dance experiences for all skill levels in an intimate event space. Our mission is to grow and unite the dance community by hosting high-energy socials, beginner-friendly classes, and top-tier events featuring professional DJs, vibey and safe venue with an inviting atmosphere. Our events are designed to help you connect, learn, and have fun on the dance floor. We have an amazing full bar + tasty snacks available for purchase and a water station. Our floors are smooth, shiny, and beautiful. We have heat and AC and beautiful east facing windows. This is a second floor centrally located venue and in a very safe neighborhood. Our space is ADA accessible and inclusive to everyone. WHAT TO EXPECT &amp; CULTURE: Our Venue: Experience the charm of Rae Loft with its intimate and ideal ambiance for dancing with a hardwood floor and full-bar. Support the venue - this is a small one-woman sole parent owned biz! Free Street Parking: Convenient parking options to make your night stress-free. Amazing community: Meet fellow dance enthusiasts and make new friends in a welcoming and vibrant environment. Let's create unforgettable memories on the dance floor! We are all about creating community, improving your skill, making friends, great vibes, and building confidence! Admission: General Admission: $15 for both class and social or $10 for the social. Tickets are available at the bar (door) only (cash, credit card accepted). House Rules: This is a 21+ only event. No outside food or beverage. No bad attitudes or drama. No weapons of any kind. Consent is key. #SalsaConBachata#BachataConSalsa#RaeLoftPDX#DanceNight#Bachata#Salsa#bachatalesson#bachatasocial#salsasocial#portlandOR#Salsalesson We can't wait to see you there! Venue: Rae Loft located at 2222 NE Oregon Street, Suite 207, Portland, OR 97232 Salsa con Bachata Thursdays!",
+      "title": "Thursday Salsa and Bachata Socials",
+      "venue": {
+        "address": "2222 NE Oregon St Suite 207, Portland, OR 97232",
+        "latitude": 45.528436,
+        "longitude": -122.64291,
+        "name": "Rae Loft At The Bakery Building"
       }
     },
     {
@@ -26126,6 +25580,31 @@
         "latitude": 45.530989,
         "longitude": -122.68416,
         "name": "1124 NW 13th Ave"
+      }
+    },
+    {
+      "categories": [
+        "sports"
+      ],
+      "end_at": "2026-12-19T13:00:00-08:00",
+      "id": "dopdx:18189789",
+      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35972119/74709f9b-e3c0-4741-8b3b-aa9d0ccd78c1.png",
+      "is_all_day": false,
+      "listing_url": "https://dopdx.com/events/2026/12/19/cfp-iowa-hawkeyes-v-tennessee-volunteers-game-watch-tickets",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "dopdx",
+        "name": "DoPDX",
+        "url": "https://dopdx.com"
+      },
+      "start_at": "2026-12-19T09:00:00-08:00",
+      "summary": "Catch the Iowa Hawkeyes v. Tennessee Volunteers College Football Playoff game with the PDX Iowa Club!",
+      "title": "CFP: Iowa Hawkeyes v. Tennessee Volunteers Game Watch",
+      "venue": {
+        "name": "The Garden Tavern"
       }
     },
     {
@@ -41067,6 +40546,43 @@
     },
     {
       "categories": [
+        "community"
+      ],
+      "end_at": "2026-12-21T18:30:00-08:00",
+      "id": "dopdx:17475442",
+      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/32687050/7b655940-5518-4149-925c-8f3244df163e.jpg",
+      "is_all_day": false,
+      "listing_url": "https://dopdx.com/events/weekly/mon/foundations-of-acting-for-teens-tickets",
+      "merged_sources": [
+        "dopdx",
+        "willamette_week"
+      ],
+      "organizer": "100 Lives Rep Education",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 180.0,
+        "min": 180.0
+      },
+      "source": {
+        "id": "dopdx",
+        "name": "DoPDX",
+        "url": "https://dopdx.com"
+      },
+      "start_at": "2026-12-21T16:30:00-08:00",
+      "summary": "Ongoing Class begins August 2026 | Mon 430pm-630pm The core of the Teen Program at 100 Lives Rep, this class gives young actors a strong, practical understanding of what acting actually is while helping them find their own creative voice. It’s a community where teens can explore who they are as actors while encouraging one another’s growth. Students learn to warm up their voice and body, develop spontaneity through improv, and learn basic acting tools through scene work and emotional exercises. Register at anniekehoe.com or 100livesrep.org/education",
+      "ticket_url": "https://100livesrep.org/actingclassesforteens",
+      "title": "Foundations of Acting for Teens",
+      "venue": {
+        "address": "2025 SE 7th Ave.",
+        "city": "Portland",
+        "latitude": 45.508224,
+        "longitude": -122.65919,
+        "name": "100 Lives Theatre"
+      }
+    },
+    {
+      "categories": [
         "music"
       ],
       "end_at": "2026-12-21T19:30:00-08:00",
@@ -41149,38 +40665,6 @@
         "latitude": 45.507883,
         "longitude": -122.71324,
         "name": "Oregon Zoo"
-      }
-    },
-    {
-      "categories": [
-        "family"
-      ],
-      "end_at": "2026-12-21T18:30:00-08:00",
-      "id": "willamette_week:19185833@2026-12-21T16:30",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/icJIvE2NIEKXzyA2A1ThlA.large.jpg",
-      "is_all_day": false,
-      "listing_url": "https://100livesrep.org/actingclassesforteens",
-      "price": {
-        "currency": "USD",
-        "is_free": false,
-        "max": 180.0,
-        "min": 180.0
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-21T16:30:00-08:00",
-      "summary": "Foundations of Acting for Teens Ongoing series | Ages 13–18 This class is the core of the Teen Program at 100 Lives Rep, where our goal is to give young actors a strong practical understanding of what acting actually is and how to approach the work, while helping them find their own voice within their creative community. Where: 100 Lives Theatre | 2025 SE 7th Ave. Portland When: Begins August 2026 | choose Mondays 430-630pm or Saturdays 130-330pm More info: 100lives.rep/org/education",
-      "ticket_url": "https://100livesrep.org/actingclassesforteens",
-      "title": "Foundations of Acting for Teens",
-      "venue": {
-        "address": "2025 SE 7th Ave.",
-        "city": "Portland",
-        "latitude": 45.508273,
-        "longitude": -122.659054,
-        "name": "100 Lives Theatre"
       }
     },
     {
@@ -41599,6 +41083,70 @@
         "latitude": 45.42977,
         "longitude": -122.768593,
         "name": "Diva Den Studio"
+      }
+    },
+    {
+      "categories": [
+        "nightlife"
+      ],
+      "end_at": "2026-12-21T21:00:00-08:00",
+      "id": "dopdx:17366219",
+      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/32154815/7f28b441-d5d4-4227-a4a1-339d6915ee55.jpg",
+      "is_all_day": false,
+      "listing_url": "https://dopdx.com/events/weekly/mon/rose-and-thistle-trivia-night-tickets",
+      "organizer": "Untapped Trivia:",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "dopdx",
+        "name": "DoPDX",
+        "url": "https://dopdx.com"
+      },
+      "start_at": "2026-12-21T19:00:00-08:00",
+      "summary": "Rose and Thistle Trivia Night Bring your friends to eat, drink, and play free trivia at Rose and Thistle on Mondays from 7-9 p.m. Play indoors or outdoors on the covered patio (heated when needed). Rose &amp; Thistle Public House is located at 2314 NE Broadway, Portland, OR 97232 in the Sullivan’s Gulch neighborhood of Northeast Portland. Learn more about Trivia Nights at Rose and Thistle at untappedtrivia.com/roseandthistle Monday trivia at Rose and Thistle is hosted by Untapped Trivia. Untapped Trivia formed as the brainchild of a few close friends with a passion for craft beer, cocktails, great food, and cozy pub interiors. Voted “Best Trivia Night” in Portland, Oregon, 2022, 2023, 2024, and 2025. #PDXTrivia #PortlandBars #PDXEats #PDX #PortlandEvents",
+      "title": "Rose and Thistle Trivia Night",
+      "venue": {
+        "address": "2314 NE Broadway St",
+        "city": "Portland",
+        "latitude": 45.534844,
+        "longitude": -122.641798,
+        "name": "Rose & Thistle"
+      }
+    },
+    {
+      "categories": [
+        "nightlife"
+      ],
+      "end_at": "2026-12-21T21:00:00-08:00",
+      "id": "dopdx:17366205",
+      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/32154735/18296fb3-11ac-49a2-a5a9-b421651e9e6d.jpg",
+      "is_all_day": false,
+      "listing_url": "https://dopdx.com/events/weekly/mon/creepy-s-bar-trivia-night-tickets",
+      "organizer": "Untapped Trivia:",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "dopdx",
+        "name": "DoPDX",
+        "url": "https://dopdx.com"
+      },
+      "start_at": "2026-12-21T19:00:00-08:00",
+      "summary": "Creepy's Bar Trivia Night Bring your friends to eat, drink, and play free trivia at Creepy's Bar on Mondays from 7-9 p.m. Creepy’s Bar and Bingo Burger is located at 627 SE Morisson Street, Portland, OR 97214 in the Buckman neighborhood of Southeast Portland. Learn more about Trivia Nights at Creepy's Bar at untappedtrivia.com/creepyspdx Monday trivia at Creepy's Bar is hosted by Untapped Trivia. Untapped Trivia formed as the brainchild of a few close friends with a passion for craft beer, cocktails, great food, and cozy pub interiors. Voted “Best Trivia Night” in Portland, Oregon, 2022, 2023, 2024, and 2025. #PDXTrivia #PortlandBars #PDXEats #PDX #PortlandEvents",
+      "title": "Creepy's Bar Trivia Night",
+      "venue": {
+        "address": "627 SE Morrison St",
+        "city": "Portland",
+        "latitude": 45.517347,
+        "longitude": -122.659115,
+        "name": "Creepy's"
       }
     },
     {
@@ -48716,6 +48264,36 @@
         "latitude": 45.5124236,
         "longitude": -122.6483752,
         "name": "No Fun"
+      }
+    },
+    {
+      "categories": [
+        "nightlife"
+      ],
+      "end_at": "2026-12-24T00:30:00-08:00",
+      "id": "dopdx:18185925",
+      "image_url": "https://cloudinary-assets.dostuffmedia.com/res/dostuff-media/image/upload/metro-bkg_1-19/1610385111.jpg",
+      "is_all_day": false,
+      "listing_url": "https://dopdx.com/events/2026/12/23/salsa-and-bachata-rae-loft-socials-tickets",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 15.0,
+        "min": 10.0
+      },
+      "source": {
+        "id": "dopdx",
+        "name": "DoPDX",
+        "url": "https://dopdx.com"
+      },
+      "start_at": "2026-12-23T20:00:00-08:00",
+      "summary": "We rotate each week with Salsa and Bachata lessons - with the 5th week of the month (if any) as our Latin Mix lesson featuring Merengue and Cumbia instruction! DETAILS We are passionate about bringing people together through the vibrant rhythms of Bachata and Salsa, creating unforgettable dance experiences for all skill levels in an intimate event space. Our mission is to grow and unite the dance community by hosting high-energy socials, beginner-friendly classes, and top-tier events featuring professional DJs, vibey and safe venue with an inviting atmosphere. Our events are designed to help you connect, learn, and have fun on the dance floor. We have an amazing full bar + tasty snacks available for purchase and a water station. Our floors are smooth, shiny, and beautiful. We have heat and AC and beautiful east facing windows. This is a second floor centrally located venue and in a very safe neighborhood. Our space is ADA accessible and inclusive to everyone. WHAT TO EXPECT &amp; CULTURE: Our Venue: Experience the charm of Rae Loft with its intimate and ideal ambiance for dancing with a hardwood floor and full-bar. Support the venue - this is a small one-woman sole parent owned biz! Free Street Parking: Convenient parking options to make your night stress-free. Amazing community: Meet fellow dance enthusiasts and make new friends in a welcoming and vibrant environment. Let's create unforgettable memories on the dance floor! We are all about creating community, improving your skill, making friends, great vibes, and building confidence! Admission: General Admission: $15 for both class and social or $10 for the social. Tickets are available at the bar (door) only (cash, credit card accepted). House Rules: This is a 21+ only event. No outside food or beverage. No bad attitudes or drama. No weapons of any kind. Consent is key.#SalsaConBachata#BachataConSalsa#RaeLoftPDX#DanceNight#Bachata#Salsa#bachatalesson#bachatasocial#salsasocial#portlandOR#Salsalesson We can't wait to see you there! Venue: Rae Loft located at 2222 NE Oregon Street, Suite 207, Portland, OR 97232 Salsa &amp; Bachata Holiday Celebration - Wednesday, December 23rd!",
+      "title": "Salsa and Bachata Rae Loft Socials",
+      "venue": {
+        "address": "2222 NE Oregon St Suite 207, Portland, OR 97232",
+        "latitude": 45.528436,
+        "longitude": -122.64291,
+        "name": "Rae Loft At The Bakery Building"
       }
     },
     {
@@ -57975,6 +57553,37 @@
     },
     {
       "categories": [
+        "film"
+      ],
+      "end_at": "2026-12-27T21:00:00-08:00",
+      "id": "dopdx:18191361",
+      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35979207/d84ed86c-d641-4cc3-a892-0a34fd4236a5.jpg",
+      "is_all_day": false,
+      "listing_url": "https://dopdx.com/events/2026/12/27/melange-a-queer-and-p-o-c-variety-show-tickets",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 15.0,
+        "min": 15.0
+      },
+      "source": {
+        "id": "dopdx",
+        "name": "DoPDX",
+        "url": "https://dopdx.com"
+      },
+      "start_at": "2026-12-27T18:00:00-08:00",
+      "summary": "Sunday, December 27 @ 6:00 PM – 9:00 PM 21+ DRAG! BURLESQUE! MUSIC! CIRCUS! RAFFLES! AND SO MUCH MORE! Prepare to be amazed by our vibrant cast, friendly crowd, and interactive production! Whether you’re a seasoned fan or new to the scene, Melange is perfect for anyone looking for a night of pure entertainment! Our goal is to create an environment for Queers &amp; BIPOC/POC (ALL WELCOME) to share their performance art in a space that is safe, inclusive, s3x &amp; body positive, &amp; entertaining! Thank you for joining us!!! Host: Chakra Stone Talent: Crew: Celebrate with us at our home venue, THE CLINTON STREET THEATER!!!",
+      "title": "Melange: A Queer and P.O.C. Variety Show",
+      "venue": {
+        "address": "2522 SE Clinton St",
+        "city": "Portland",
+        "latitude": 45.503211,
+        "longitude": -122.639899,
+        "name": "Clinton St. Theater"
+      }
+    },
+    {
+      "categories": [
         "music"
       ],
       "id": "dopdx:16596426",
@@ -65107,6 +64716,34 @@
     },
     {
       "categories": [
+        "arts"
+      ],
+      "end_at": "2026-12-30T21:30:00-08:00",
+      "id": "dopdx:18181789",
+      "image_url": "https://cloudinary-assets.dostuffmedia.com/res/dostuff-media/image/upload/metro-bkg_1-19/1610385111.jpg",
+      "is_all_day": false,
+      "listing_url": "https://dopdx.com/events/2026/12/30/die-hard-at-funhouse-lounge-tickets",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "dopdx",
+        "name": "DoPDX",
+        "url": "https://dopdx.com"
+      },
+      "start_at": "2026-12-30T18:45:00-08:00",
+      "title": "Die Hard at Funhouse Lounge",
+      "venue": {
+        "address": "2432 SE 11th Ave, Portland, Oregon 97214",
+        "city": "Portland",
+        "latitude": 45.505242,
+        "longitude": -122.654358,
+        "name": "Funhouse Lounge"
+      }
+    },
+    {
+      "categories": [
         "music"
       ],
       "id": "dopdx:18034056",
@@ -69184,6 +68821,36 @@
         "latitude": 45.501053,
         "longitude": -122.652815,
         "name": "The Showdown"
+      }
+    },
+    {
+      "categories": [
+        "community"
+      ],
+      "end_at": "2027-01-01T00:00:00-08:00",
+      "id": "dopdx:18194126",
+      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35993133/414e42f5-7670-4abf-b27f-26098bfe5c5c.jpg",
+      "is_all_day": false,
+      "listing_url": "https://dopdx.com/events/2026/12/31/woodlark-hotel-x-moxy-nye-2026-tickets",
+      "organizer": "Woodlark Hotel Portland",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 250.0,
+        "min": 35.0
+      },
+      "source": {
+        "id": "dopdx",
+        "name": "DoPDX",
+        "url": "https://dopdx.com"
+      },
+      "start_at": "2026-12-31T20:00:00-08:00",
+      "summary": "Woodlark Hotel , Moxy Portland , and Abigail Hall present 3 unique New Year’s Eve experiences packed full of all the glitz and glamour. At Moxy Portland, starting at 10 PM, DJ Mawmie kicks off the night with a set. Once the clock strikes midnight, \"The First Drag Show Ever (of 2027)\" will begin. Partygoers can see a stacked lineup of over-the-top performances from the following divas: Shandi Evans — @rainbowwhale DJ Mawmie — @mawmies_music Mona Chrome— @ missmonachrome Transjenifahs Gawdy — @transjenifahsgawdy Cody James— @codyjamez Tomboy - @dragtomboy Khadijah Diamond — @thee_kdiamond Carmen — @wheredidcarmengo Angel Darko — @angeldarkoo In the Woodlark Hotel's lobby, starting at 10 PM and going until midnight, a Great Gatsby-themed DJ set from Center for Cassette Studies spins vinyl from around the world to soundtrack the final night of 2026. Come dressed in sharp suits, bowler hats, and flapper-style outfits. Bring all the gold accents. Just down the hall from the Woodlark's lobby festivities, Abigail Hall will offer an elevated New Year's experience with exclusive VIP tables, where seafood towers with caviar add-ons are available from 8 to midnight ( Pre-order only! ) Bubbles included with access to both the Woodlark's lobby party and Moxy's \"First Ever Drag Show\" Secure your spot with a ticket to dance at Woodlark or Moxy's NYE events, or elevate your night with one of our limited VIP tables at Abigail Hall, which includes access to everything . Ticket Options Moxy – $35 Presale, $50 At Door Includes entry to the \"First Ever Drag Show\" at Moxy only . DJ Mawmie begins her set at 10 PM. Woodlark – $50 Presale, $60 At Door Includes entry to Woodlark NYE Great Gatsby-Themed Party with Vinyl DJ Set from Center for Cassette Studies happening from 10 PM - 12:15 AM AND entry Moxy's \"First Ever Drag Show\". Abigail Hall VIP 2-Top - $125 Seats two and includes one bottle of bubbles, with seafood towers and a caviar add-on option available for purchase (feeds 2 comfortably; appetizer-sized for 3 or more). Includes entry to both Woodlark's NYE Great Gatsby-Themed DJ party AND entry to Moxy's \"First Ever Drag Show\". Abigail Hall VIP 6-Top - $250 Seats six and includes two bottles of bubbles, with seafood towers and a caviar add-on option available for purchase (feeds 2 comfortably; appetizer-sized for 3 or more). Includes entry to both Woodlark's NYE Great Gatsby-Themed DJ party AND entry to Moxy's \"First Ever Drag Show\". ( Only 3 6-Tops are available; RSVP your group quick! )",
+      "title": "Woodlark Hotel x Moxy NYE 2026",
+      "venue": {
+        "address": "813 SW Alder St",
+        "city": "Portland",
+        "name": "Woodlark Hotel"
       }
     },
     {
@@ -113099,5 +112766,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-15T05:43:48+00:00"
+  "generated_at": "2026-12-15T07:03:25+00:00"
 }
