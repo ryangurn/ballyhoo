@@ -1,22 +1,6 @@
 {
   "duplicates_merged": [
     {
-      "dropped": "willamette_week:18676764@2026-12-14T18:30",
-      "kept": "dopdx:18086190",
-      "start_at": "2026-12-14T19:00:00-08:00",
-      "title_dropped": "A Strange Salon",
-      "title_kept": "Bradley Tucson // Lexie",
-      "venue": "Alberta Street Pub"
-    },
-    {
-      "dropped": "willamette_week:19957031@2026-12-14T19:00",
-      "kept": "ticketmaster:rZ7HnEZ1AfGfP7",
-      "start_at": "2026-12-14T19:00:00-08:00",
-      "title_dropped": "Square Dancing with Miss Praline's Whip Lodge Tenderstrokes",
-      "title_kept": "Square Dancing with Caller Amy Hofer and Forty Drop Few with Alexander Muñoz/ KARAOKE @ 9:30",
-      "venue": "Showdown Saloon"
-    },
-    {
       "dropped": "willamette_week:18830904@2026-12-17T19:30",
       "kept": "dopdx:17255429",
       "start_at": "2026-12-17T19:00:00-08:00",
@@ -119,6 +103,22 @@
       "title_dropped": "Foundations of Acting for Teens",
       "title_kept": "Foundations of Acting for Teens",
       "venue": "100 Lives Theatre"
+    },
+    {
+      "dropped": "willamette_week:18676764@2026-12-14T18:30",
+      "kept": "dopdx:18086190",
+      "start_at": "2026-12-14T19:00:00-08:00",
+      "title_dropped": "A Strange Salon",
+      "title_kept": "Bradley Tucson // Lexie",
+      "venue": "Alberta Street Pub"
+    },
+    {
+      "dropped": "willamette_week:19957031@2026-12-14T19:00",
+      "kept": "ticketmaster:rZ7HnEZ1AfGfP7",
+      "start_at": "2026-12-14T19:00:00-08:00",
+      "title_dropped": "Square Dancing with Miss Praline's Whip Lodge Tenderstrokes",
+      "title_kept": "Square Dancing with Caller Amy Hofer and Forty Drop Few with Alexander Muñoz/ KARAOKE @ 9:30",
+      "venue": "Showdown Saloon"
     },
     {
       "dropped": "willamette_week:20322864@2026-12-14T19:30",
@@ -2297,9 +2297,9 @@
       "venue": "Dante's"
     }
   ],
-  "event_count": 3856,
-  "floor_check": "3856 events against a 3926-event baseline",
-  "generated_at": "2026-12-14T23:14:42+00:00",
+  "event_count": 3854,
+  "floor_check": "3854 events against a 3884-event baseline",
+  "generated_at": "2026-12-15T04:58:08+00:00",
   "problems": [],
   "sources": [
     "calagator",
