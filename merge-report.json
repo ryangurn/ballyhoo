@@ -177,6 +177,14 @@
       "venue": "Revolution Hall"
     },
     {
+      "dropped": "willamette_week:20664812@2026-12-16T18:00",
+      "kept": "dopdx:18086191",
+      "start_at": "2026-12-16T18:00:00-08:00",
+      "title_dropped": "The 2nd Annual POH-Hop Connect 4 Championship Tournament",
+      "title_kept": "The 2nd Annual POH-Hop Connect 4 Championship",
+      "venue": "Alberta Street Pub"
+    },
+    {
       "dropped": "willamette_week:19956946@2026-12-16T19:30",
       "kept": "dopdx:17833880",
       "start_at": "2026-12-16T19:30:00-08:00",
@@ -231,6 +239,14 @@
       "title_dropped": "Honey Revenge x Dead Poet Society",
       "title_kept": "Honey Revenge X Dead Poet Society",
       "venue": "Roseland Theater"
+    },
+    {
+      "dropped": "willamette_week:20664825@2026-12-17T18:00",
+      "kept": "dopdx:18151969",
+      "start_at": "2026-12-17T18:00:00-08:00",
+      "title_dropped": "Queer Mountaineers Run Club",
+      "title_kept": "Queer Mountaineers Run Club",
+      "venue": "Laurelhurst Park"
     },
     {
       "dropped": "dopdx:17844886",
@@ -447,6 +463,14 @@
       "title_dropped": "Heart Throb: The Dream Date Show",
       "title_kept": "Heart Throb: The Dream Date Show",
       "venue": "Kickstand Comedy"
+    },
+    {
+      "dropped": "willamette_week:20664836@2026-12-18T21:00",
+      "kept": "dopdx:18058774",
+      "start_at": "2026-12-18T21:00:00-08:00",
+      "title_dropped": "Brandon Hartt",
+      "title_kept": "Brandon Hartt",
+      "venue": "Ponderosa Lounge & Grill"
     },
     {
       "dropped": "willamette_week:20322894@2026-12-18T22:00",
@@ -1929,22 +1953,6 @@
       "venue": "Keller Auditorium"
     },
     {
-      "dropped": "willamette_week:19957031@2026-12-14T19:00",
-      "kept": "ticketmaster:rZ7HnEZ1AfGfP7",
-      "start_at": "2026-12-14T19:00:00-08:00",
-      "title_dropped": "Square Dancing with Miss Praline's Whip Lodge Tenderstrokes",
-      "title_kept": "Square Dancing with Caller Amy Hofer and Forty Drop Few with Alexander Muñoz/ KARAOKE @ 9:30",
-      "venue": "Showdown Saloon"
-    },
-    {
-      "dropped": "willamette_week:17586570@2026-12-14T21:00",
-      "kept": "ticketmaster:rZ7HnEZ1AKPwa0",
-      "start_at": "2026-12-14T21:00:00-08:00",
-      "title_dropped": "Karaoke From Hell at Dante's Caffe Italiano",
-      "title_kept": "KARAOKE FROM HELL",
-      "venue": "Dante's"
-    },
-    {
       "dropped": "willamette_week:18893389@2026-12-19T23:30",
       "kept": "ticketmaster:rZ7HnEZ1Afv307",
       "start_at": "2026-12-19T23:30:00-08:00",
@@ -2279,11 +2287,27 @@
       "title_dropped": "POPSMEAR",
       "title_kept": "POPSMEAR",
       "venue": "Dante's"
+    },
+    {
+      "dropped": "willamette_week:19013731@2027-01-14T19:00",
+      "kept": "ticketmaster:rZ7HnEZ1A4vJjS",
+      "start_at": "2027-01-14T19:00:00-08:00",
+      "title_dropped": "MEL BROWN B3 ORGAN GROUP - Jazz Titan Thursdays",
+      "title_kept": "MEL BROWN B3 ORGAN GROUP - Jazz Titan Thursdays",
+      "venue": "Jack London Revue"
+    },
+    {
+      "dropped": "willamette_week:19758612@2027-01-14T20:00",
+      "kept": "ticketmaster:Z7r9jZ1A7J4b-",
+      "start_at": "2027-01-14T20:00:00-08:00",
+      "title_dropped": "Five For Fighting with String Quartet",
+      "title_kept": "Five For Fighting with String Quartet",
+      "venue": "Aladdin Theater"
     }
   ],
-  "event_count": 3845,
-  "floor_check": "3845 events against a 3883-event baseline",
-  "generated_at": "2026-12-15T10:00:23+00:00",
+  "event_count": 3940,
+  "floor_check": "3940 events against a 3883-event baseline",
+  "generated_at": "2026-12-15T12:46:26+00:00",
   "problems": [],
   "sources": [
     "calagator",
