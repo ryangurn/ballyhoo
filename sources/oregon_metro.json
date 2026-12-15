@@ -808,6 +808,29 @@
     },
     {
       "categories": [
+        "outdoors"
+      ],
+      "id": "oregon_metro:reimagining-birding-2027-02-07",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/reimagining-birding-2027-02-07",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2027-02-07T08:30:00-08:00",
+      "title": "Reimagining birding",
+      "venue": {
+        "city": "Portland",
+        "name": "Newell Creek Canyon Nature Park"
+      }
+    },
+    {
+      "categories": [
         "civic"
       ],
       "id": "oregon_metro:supportive-housing-services-regional-policy-and-oversight-committee-annual-regional-report-1",
@@ -1179,6 +1202,29 @@
     },
     {
       "categories": [
+        "outdoors"
+      ],
+      "id": "oregon_metro:reimagining-birding-2027-02-21",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/reimagining-birding-2027-02-21",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2027-02-21T08:30:00-08:00",
+      "title": "Reimagining birding",
+      "venue": {
+        "city": "Portland",
+        "name": "Newell Creek Canyon Nature Park"
+      }
+    },
+    {
+      "categories": [
         "civic"
       ],
       "id": "oregon_metro:affordable-housing-bond-oversight-committee-meeting-2027-02-22",
@@ -1453,6 +1499,31 @@
       "venue": {
         "city": "Portland",
         "name": "Chehalem Ridge Nature Park"
+      }
+    },
+    {
+      "categories": [
+        "outdoors"
+      ],
+      "id": "oregon_metro:reimagining-birding-2027-03-14",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/reimagining-birding-2027-03-14",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2027-03-14T09:30:00-07:00",
+      "title": "Reimagining birding",
+      "venue": {
+        "city": "Portland",
+        "latitude": 45.44707,
+        "longitude": -122.50858,
+        "name": "Scouters Mountain Nature Park"
       }
     },
     {
@@ -4009,7 +4080,7 @@
       }
     }
   ],
-  "generated_at": "2026-12-14T08:03:44+00:00",
+  "generated_at": "2026-12-15T05:22:47+00:00",
   "source_id": "oregon_metro",
   "status": "ok"
 }
