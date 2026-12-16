@@ -217,6 +217,14 @@
       "venue": "Dante's"
     },
     {
+      "dropped": "willamette_week:20669599@2026-12-17T20:00",
+      "kept": "dopdx:18086081",
+      "start_at": "2026-12-17T20:00:00-08:00",
+      "title_dropped": "FINGER HEART (K POP NIGHT) - PORTLAND (21+)",
+      "title_kept": "FINGER HEART: THE K-POP NIGHT feat. DJ Emoji Heap & performance by Nikki NiHao",
+      "venue": "Holocene"
+    },
+    {
       "dropped": "willamette_week:19852970@2026-12-17T20:30",
       "kept": "dopdx:17907910",
       "start_at": "2026-12-17T20:30:00-08:00",
@@ -2297,9 +2305,9 @@
       "venue": "Dante's"
     }
   ],
-  "event_count": 3873,
-  "floor_check": "3873 events against a 3857-event baseline",
-  "generated_at": "2026-12-16T14:53:06+00:00",
+  "event_count": 3892,
+  "floor_check": "3892 events against a 3857-event baseline",
+  "generated_at": "2026-12-16T18:03:05+00:00",
   "problems": [],
   "sources": [
     "calagator",
