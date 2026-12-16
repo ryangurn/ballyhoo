@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:45:43+00:00",
+  "generated_at": "2026-12-16T21:18:51+00:00",
   "sources": [
     {
       "event_count": 23,
@@ -12,7 +12,7 @@
       "event_count": 595,
       "last_run_at": "2026-12-16T14:47:22+00:00",
       "source_id": "dopdx",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/dopdx.json"
     },
     {
@@ -24,16 +24,16 @@
     },
     {
       "event_count": 9,
-      "last_run_at": "2026-12-16T08:45:18+00:00",
+      "last_run_at": "2026-12-16T21:18:09+00:00",
       "source_id": "hollywood_farmers_market",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/hollywood_farmers_market.json"
     },
     {
       "event_count": 14,
-      "last_run_at": "2026-12-16T08:44:39+00:00",
+      "last_run_at": "2026-12-16T21:17:24+00:00",
       "source_id": "neighborhood_markets",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/neighborhood_markets.json"
     },
     {
