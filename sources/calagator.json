@@ -4,34 +4,6 @@
       "categories": [
         "tech"
       ],
-      "end_at": "2026-12-15T15:30:00-08:00",
-      "id": "calagator:1250482813",
-      "is_all_day": false,
-      "listing_url": "https://betterfutures.club",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "calagator",
-        "name": "Calagator",
-        "url": "https://calagator.org"
-      },
-      "start_at": "2026-12-15T13:30:00-08:00",
-      "summary": "​Better Futures Club is a weekly event focused on imagining and making better futures.\r\n\r\nImagine an artist community, a think tank, and a research center in the same building. People in all of those fields working alongside each other imagining and creating different futures together. Cross pollination and inspiration. Liberal Arts and STEM and R&D. Photographers, physicists, authors, astronomers, musicians, makers, mathematicians, designers, developers, fashionistas, climatologists and all manner of imaginative optimists.\r\n\r\nAll Better Futures Club events are covered by the Contributor Covenant Code of Conduct (https://www.contributor-covenant.org)",
-      "title": "Better Futures Club",
-      "venue": {
-        "address": "3286 NE Killingsworth St",
-        "city": "Portland",
-        "latitude": 45.5625,
-        "longitude": -122.6309,
-        "name": "Autumn Coffee Roasting"
-      }
-    },
-    {
-      "categories": [
-        "tech"
-      ],
       "end_at": "2026-12-17T00:00:00-08:00",
       "id": "calagator:1250482830",
       "is_all_day": false,
@@ -129,6 +101,34 @@
         "address": "3412 SE Division St",
         "city": "Portland",
         "name": "Prettyboy Pizza @ Little Beast Beer Garden"
+      }
+    },
+    {
+      "categories": [
+        "tech"
+      ],
+      "end_at": "2026-12-20T17:00:00-08:00",
+      "id": "calagator:1250482832",
+      "is_all_day": false,
+      "listing_url": "https://pdxlinux.org/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "calagator",
+        "name": "Calagator",
+        "url": "https://calagator.org"
+      },
+      "start_at": "2026-12-20T13:00:00-08:00",
+      "summary": "That PLUG Clinic you like is coming back into style!\r\n\r\nThe PLUG Clinic returns again this month on December 20th, from 1pm-5pm, at Willamette University's space on the 2nd floor of the Ecotrust Building. If you need help with your Linux computer, or want to offer help, you are welcome!\r\n\r\nVolunteer helpers are as desirable as helpees. Helping is fun and rewarding. If you've ever helped out at a PLUG Clinic before, come checkout the space!\r\n\r\nThank you Willamette University, for hosting us!",
+      "title": "Portland Linux/Unix Group's Monthly Linux Clinic",
+      "venue": {
+        "address": "721 NW Ninth Ave",
+        "city": "Portland",
+        "latitude": 45.5281,
+        "longitude": -122.6803,
+        "name": "Ecotrust (Jean Vollum Natural Capital Center)"
       }
     },
     {
@@ -263,6 +263,34 @@
       "title": "PDX Fediverse Meetup",
       "venue": {
         "name": "Albina Library, Community Room 2A"
+      }
+    },
+    {
+      "categories": [
+        "tech"
+      ],
+      "end_at": "2027-01-12T11:00:00-08:00",
+      "id": "calagator:1250482831",
+      "is_all_day": false,
+      "listing_url": "https://www.meetup.com/positive-social-impact-founder-coffee/events/317726303/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "calagator",
+        "name": "Calagator",
+        "url": "https://calagator.org"
+      },
+      "start_at": "2027-01-12T09:00:00-08:00",
+      "summary": "As we kickoff 2027 founder.coffee is becoming Positive Social Impact Founder Coffee.\r\n\r\nWhat does that mean?\r\n\r\nWe're looking to gather together founders monthly over coffee that are focused on building their businesses and making the world a better place at the same time. Not an either/or but a revenue AND positive social impact.\r\n\r\nThis can include but not limited to social enterprise founders, benefit corporations, mission driven founders, cooperatives, b-corps, impact driven entrepreneurs, and change-makers from many walks of life.\r\n\r\nRSVP today (it's free): https://www.meetup.com/positive-social-impact-founder-coffee/events/317726303/",
+      "title": "2027 Kickoff: Positive Social Impact Founder Coffee",
+      "venue": {
+        "address": "408 NW Couch St,",
+        "city": "Portland",
+        "latitude": 45.5236,
+        "longitude": -122.6747,
+        "name": "deadstock coffee"
       }
     },
     {
@@ -576,7 +604,7 @@
       }
     }
   ],
-  "generated_at": "2026-12-15T04:57:11+00:00",
+  "generated_at": "2026-12-16T01:02:47+00:00",
   "source_id": "calagator",
   "status": "ok"
 }
