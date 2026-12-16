@@ -97,86 +97,6 @@
       "venue": "Arlene Schnitzer Concert Hall"
     },
     {
-      "dropped": "willamette_week:20124198@2026-12-15T19:00",
-      "kept": "dopdx:17905934",
-      "start_at": "2026-12-15T19:00:00-08:00",
-      "title_dropped": "Rizo & Making Movies",
-      "title_kept": "Rizo & Making Movies",
-      "venue": "The Alberta Rose Theatre"
-    },
-    {
-      "dropped": "willamette_week:19867866@2026-12-15T19:30",
-      "kept": "dopdx:18185646",
-      "start_at": "2026-12-15T19:30:00-08:00",
-      "title_dropped": "Special Event: Tommy Armstrong",
-      "title_kept": "Tommy Armstrong Live",
-      "venue": "Helium Comedy Club"
-    },
-    {
-      "dropped": "willamette_week:20367107@2026-12-15T19:30",
-      "kept": "ticketmaster:rZ7HnEZ1Af8Pxf",
-      "start_at": "2026-12-15T19:30:00-08:00",
-      "title_dropped": "Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie",
-      "title_kept": "Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie",
-      "venue": "Showdown Saloon"
-    },
-    {
-      "dropped": "willamette_week:19867867@2026-12-15T20:00",
-      "kept": "dopdx:18185646",
-      "start_at": "2026-12-15T19:30:00-08:00",
-      "title_dropped": "Open Mic Night",
-      "title_kept": "Tommy Armstrong Live",
-      "venue": "Helium Comedy Club"
-    },
-    {
-      "dropped": "willamette_week:20197377@2026-12-15T20:00",
-      "kept": "dopdx:17844465",
-      "start_at": "2026-12-15T20:00:00-08:00",
-      "title_dropped": "JD McPherson - SOCKS: A Rock N' Roll Christmas Tour w/ Melissa Carper",
-      "title_kept": "JD McPherson - SOCKS: A Rock N’ Roll Christmas Tour",
-      "venue": "Aladdin Theater"
-    },
-    {
-      "dropped": "dopdx:17724965",
-      "kept": "ticketmaster:vvG1HZ_83jTIHf",
-      "start_at": "2026-12-15T20:00:00-08:00",
-      "title_dropped": "Trail blazers vs. Denver Nuggets",
-      "title_kept": "Portland Trail Blazers vs. Denver Nuggets",
-      "venue": "Moda Center"
-    },
-    {
-      "dropped": "willamette_week:19679621@2026-12-15T20:00",
-      "kept": "dopdx:17724965",
-      "start_at": "2026-12-15T20:00:00-08:00",
-      "title_dropped": "Portland Trail Blazers vs. Denver Nuggets",
-      "title_kept": "Trail blazers vs. Denver Nuggets",
-      "venue": "Moda Center"
-    },
-    {
-      "dropped": "dopdx:17877785",
-      "kept": "ticketmaster:vvG1HZ_KkRaQwF",
-      "start_at": "2026-12-15T20:00:00-08:00",
-      "title_dropped": "Don't Worry with Phoebe Judge",
-      "title_kept": "Criminal Presents: Don't Worry with Phoebe Judge",
-      "venue": "Revolution Hall"
-    },
-    {
-      "dropped": "dopdx:17877785",
-      "kept": "ticketmaster:Z7r9jZ1AAvg83",
-      "start_at": "2026-12-15T20:00:00-08:00",
-      "title_dropped": "Don't Worry with Phoebe Judge",
-      "title_kept": "Criminal Presents: An Evening With Phoebe Judge",
-      "venue": "Revolution Hall - Portland"
-    },
-    {
-      "dropped": "willamette_week:20043691@2026-12-15T20:00",
-      "kept": "dopdx:17877785",
-      "start_at": "2026-12-15T20:00:00-08:00",
-      "title_dropped": "Criminal Presents: An Evening With Phoebe Judge",
-      "title_kept": "Don't Worry with Phoebe Judge",
-      "venue": "Revolution Hall"
-    },
-    {
       "dropped": "willamette_week:20664812@2026-12-16T18:00",
       "kept": "dopdx:18086191",
       "start_at": "2026-12-16T18:00:00-08:00",
@@ -1953,6 +1873,30 @@
       "venue": "Keller Auditorium"
     },
     {
+      "dropped": "willamette_week:20367107@2026-12-15T19:30",
+      "kept": "ticketmaster:rZ7HnEZ1Af8Pxf",
+      "start_at": "2026-12-15T19:30:00-08:00",
+      "title_dropped": "Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie",
+      "title_kept": "Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie",
+      "venue": "Showdown Saloon"
+    },
+    {
+      "dropped": "willamette_week:19679621@2026-12-15T20:00",
+      "kept": "ticketmaster:vvG1HZ_83jTIHf",
+      "start_at": "2026-12-15T20:00:00-08:00",
+      "title_dropped": "Portland Trail Blazers vs. Denver Nuggets",
+      "title_kept": "Portland Trail Blazers vs. Denver Nuggets",
+      "venue": "Moda Center"
+    },
+    {
+      "dropped": "willamette_week:20043691@2026-12-15T20:00",
+      "kept": "ticketmaster:vvG1HZ_KkRaQwF",
+      "start_at": "2026-12-15T20:00:00-08:00",
+      "title_dropped": "Criminal Presents: An Evening With Phoebe Judge",
+      "title_kept": "Criminal Presents: Don't Worry with Phoebe Judge",
+      "venue": "Revolution Hall"
+    },
+    {
       "dropped": "willamette_week:18893389@2026-12-19T23:30",
       "kept": "ticketmaster:rZ7HnEZ1Afv307",
       "start_at": "2026-12-19T23:30:00-08:00",
@@ -2305,9 +2249,9 @@
       "venue": "Aladdin Theater"
     }
   ],
-  "event_count": 3939,
-  "floor_check": "3939 events against a 3883-event baseline",
-  "generated_at": "2026-12-16T01:36:35+00:00",
+  "event_count": 3922,
+  "floor_check": "3922 events against a 3883-event baseline",
+  "generated_at": "2026-12-16T03:11:35+00:00",
   "problems": [],
   "sources": [
     "calagator",
