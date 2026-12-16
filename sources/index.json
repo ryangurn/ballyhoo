@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:53:47+00:00",
+  "generated_at": "2026-12-16T06:38:21+00:00",
   "sources": [
     {
       "event_count": 23,
@@ -86,10 +86,10 @@
       "url": "sources/vancouver_farmers_market.json"
     },
     {
-      "event_count": 2503,
-      "last_run_at": "2026-12-15T12:45:27+00:00",
+      "event_count": 2442,
+      "last_run_at": "2026-12-16T06:37:15+00:00",
       "source_id": "willamette_week",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/willamette_week.json"
     }
   ]

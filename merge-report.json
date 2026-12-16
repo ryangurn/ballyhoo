@@ -105,6 +105,14 @@
       "venue": "Alberta Street Pub"
     },
     {
+      "dropped": "willamette_week:20668324@2026-12-16T18:45",
+      "kept": "dopdx:18005591",
+      "start_at": "2026-12-16T18:45:00-08:00",
+      "title_dropped": "Die Hard at Funhouse Lounge",
+      "title_kept": "Die Hard at Funhouse Lounge",
+      "venue": "Funhouse Lounge"
+    },
+    {
       "dropped": "willamette_week:19956946@2026-12-16T19:30",
       "kept": "dopdx:17833880",
       "start_at": "2026-12-16T19:30:00-08:00",
@@ -807,6 +815,14 @@
       "title_dropped": "Annie",
       "title_kept": "Annie",
       "venue": "Winningstad Theatre"
+    },
+    {
+      "dropped": "willamette_week:20668324@2026-12-20T14:00",
+      "kept": "dopdx:18005595",
+      "start_at": "2026-12-20T14:00:00-08:00",
+      "title_dropped": "Die Hard at Funhouse Lounge",
+      "title_kept": "Die Hard at Funhouse Lounge",
+      "venue": "Funhouse Lounge"
     },
     {
       "dropped": "willamette_week:20169134@2026-12-20T14:00",
@@ -1641,6 +1657,14 @@
       "venue": "Veterans Memorial Coliseum"
     },
     {
+      "dropped": "willamette_week:20668324@2026-12-31T18:45",
+      "kept": "dopdx:18005599",
+      "start_at": "2026-12-31T18:45:00-08:00",
+      "title_dropped": "Die Hard at Funhouse Lounge",
+      "title_kept": "Die Hard at Funhouse Lounge",
+      "venue": "Funhouse Lounge"
+    },
+    {
       "dropped": "willamette_week:20447700@2026-12-31T19:00",
       "kept": "dopdx:18018898",
       "start_at": "2026-12-31T19:00:00-08:00",
@@ -1871,30 +1895,6 @@
       "title_dropped": "ALICE (in wonderland)",
       "title_kept": "Oregon Ballet presents ALICE (in wonderland) - Ages 5 and Up (under 3 not allowed)",
       "venue": "Keller Auditorium"
-    },
-    {
-      "dropped": "willamette_week:20367107@2026-12-15T19:30",
-      "kept": "ticketmaster:rZ7HnEZ1Af8Pxf",
-      "start_at": "2026-12-15T19:30:00-08:00",
-      "title_dropped": "Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie",
-      "title_kept": "Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie",
-      "venue": "Showdown Saloon"
-    },
-    {
-      "dropped": "willamette_week:19679621@2026-12-15T20:00",
-      "kept": "ticketmaster:vvG1HZ_83jTIHf",
-      "start_at": "2026-12-15T20:00:00-08:00",
-      "title_dropped": "Portland Trail Blazers vs. Denver Nuggets",
-      "title_kept": "Portland Trail Blazers vs. Denver Nuggets",
-      "venue": "Moda Center"
-    },
-    {
-      "dropped": "willamette_week:20043691@2026-12-15T20:00",
-      "kept": "ticketmaster:vvG1HZ_KkRaQwF",
-      "start_at": "2026-12-15T20:00:00-08:00",
-      "title_dropped": "Criminal Presents: An Evening With Phoebe Judge",
-      "title_kept": "Criminal Presents: Don't Worry with Phoebe Judge",
-      "venue": "Revolution Hall"
     },
     {
       "dropped": "willamette_week:18893389@2026-12-19T23:30",
@@ -2247,11 +2247,59 @@
       "title_dropped": "Five For Fighting with String Quartet",
       "title_kept": "Five For Fighting with String Quartet",
       "venue": "Aladdin Theater"
+    },
+    {
+      "dropped": "willamette_week:20450917@2027-01-15T19:00",
+      "kept": "ticketmaster:vvG1HZ_phqP_nl",
+      "start_at": "2027-01-15T19:00:00-08:00",
+      "title_dropped": "NURSE JOHN: AGAINST MEDICAL ADVICE: READMITTED",
+      "title_kept": "NURSE JOHN: AGAINST MEDICAL ADVICE: READMITTED",
+      "venue": "Arlene Schnitzer Concert Hall"
+    },
+    {
+      "dropped": "willamette_week:19679629@2027-01-15T19:00",
+      "kept": "ticketmaster:vvG1HZ_83q5FWI",
+      "start_at": "2027-01-15T19:00:00-08:00",
+      "title_dropped": "Portland Trail Blazers vs. Sacramento Kings",
+      "title_kept": "Portland Trail Blazers vs. Sacramento Kings",
+      "venue": "Moda Center"
+    },
+    {
+      "dropped": "willamette_week:19449715@2027-01-15T19:30",
+      "kept": "ticketmaster:vvG1HZ_CgD1Sqj",
+      "start_at": "2027-01-15T19:30:00-08:00",
+      "title_dropped": "Jesse Cook",
+      "title_kept": "Jesse Cook",
+      "venue": "Newmark Theatre"
+    },
+    {
+      "dropped": "willamette_week:20606006@2027-01-15T20:00",
+      "kept": "ticketmaster:rZ7HnEZ1A4e47d",
+      "start_at": "2027-01-15T20:00:00-08:00",
+      "title_dropped": "BIG G and THE FUNKY FELLAS",
+      "title_kept": "BIG G and THE FUNKY FELLAS",
+      "venue": "Jack London Revue"
+    },
+    {
+      "dropped": "willamette_week:20589013@2027-01-15T20:00",
+      "kept": "ticketmaster:rZ7HnEZ1A4eaCK",
+      "start_at": "2027-01-15T20:00:00-08:00",
+      "title_dropped": "MAITA with Isabeau Waia'u Walker",
+      "title_kept": "MAITA with Isabeau Waia'u Walker",
+      "venue": "Showdown Saloon"
+    },
+    {
+      "dropped": "willamette_week:20206716@2027-01-15T20:30",
+      "kept": "ticketmaster:rZ7HnEZ1AfC787",
+      "start_at": "2027-01-15T20:30:00-08:00",
+      "title_dropped": "MUSTARD PLUG with The Planet Smashers & The Venomous Pinks",
+      "title_kept": "MUSTARD PLUG with The Planet Smashers & The Venomous Pinks",
+      "venue": "Dante's"
     }
   ],
-  "event_count": 3922,
-  "floor_check": "3922 events against a 3883-event baseline",
-  "generated_at": "2026-12-16T05:53:47+00:00",
+  "event_count": 3855,
+  "floor_check": "3855 events against a 3883-event baseline",
+  "generated_at": "2026-12-16T06:38:21+00:00",
   "problems": [],
   "sources": [
     "calagator",
