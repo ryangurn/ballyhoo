@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T18:03:05+00:00",
+  "generated_at": "2026-12-16T18:55:03+00:00",
   "sources": [
     {
       "event_count": 23,
       "last_run_at": "2026-12-16T12:18:34+00:00",
       "source_id": "calagator",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/calagator.json"
     },
     {
@@ -40,7 +40,7 @@
       "event_count": 37,
       "last_run_at": "2026-12-16T12:54:09+00:00",
       "source_id": "obt",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/obt.json"
     },
     {
@@ -68,14 +68,14 @@
       "event_count": 0,
       "last_run_at": "2026-12-16T12:53:06+00:00",
       "source_id": "portland_parks",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/portland_parks.json"
     },
     {
-      "event_count": 797,
-      "last_run_at": "2026-12-16T08:01:05+00:00",
+      "event_count": 800,
+      "last_run_at": "2026-12-16T18:54:14+00:00",
       "source_id": "ticketmaster",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/ticketmaster.json"
     },
     {
