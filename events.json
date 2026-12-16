@@ -630,31 +630,6 @@
     },
     {
       "categories": [
-        "civic"
-      ],
-      "id": "oregon_metro:metro-council-meeting-2026-12-15",
-      "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/metro-council-meeting-2026-12-15",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "oregon_metro",
-        "name": "Oregon Metro",
-        "url": "https://www.oregonmetro.gov"
-      },
-      "start_at": "2026-12-15T10:00:00-08:00",
-      "title": "Metro Council meeting",
-      "venue": {
-        "city": "Portland",
-        "latitude": 45.527,
-        "longitude": -122.66024,
-        "name": "Metro Regional Center"
-      }
-    },
-    {
-      "categories": [
         "arts"
       ],
       "end_at": "2026-12-15T17:00:00-08:00",
@@ -93119,6 +93094,29 @@
     },
     {
       "categories": [
+        "outdoors"
+      ],
+      "id": "oregon_metro:winter-nature-walk-and-waterfowl-watching-2027-01-23",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/winter-nature-walk-and-waterfowl-watching-2027-01-23",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2027-01-23T10:00:00-08:00",
+      "title": "Winter nature walk and waterfowl watching",
+      "venue": {
+        "city": "Portland",
+        "name": "Killin Wetlands Nature Park"
+      }
+    },
+    {
+      "categories": [
         "market",
         "food"
       ],
@@ -93171,6 +93169,29 @@
         "latitude": 45.44707,
         "longitude": -122.50858,
         "name": "Scouters Mountain Nature Park"
+      }
+    },
+    {
+      "categories": [
+        "outdoors"
+      ],
+      "id": "oregon_metro:winter-nature-walk-and-waterfowl-watching-2027-01-23-0",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/winter-nature-walk-and-waterfowl-watching-2027-01-23-0",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2027-01-23T12:30:00-08:00",
+      "title": "Winter nature walk and waterfowl watching",
+      "venue": {
+        "city": "Portland",
+        "name": "Killin Wetlands Nature Park"
       }
     },
     {
@@ -115762,5 +115783,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-16T01:03:23+00:00"
+  "generated_at": "2026-12-16T01:28:05+00:00"
 }
