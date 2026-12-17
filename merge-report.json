@@ -153,6 +153,14 @@
       "venue": "Revolution Hall"
     },
     {
+      "dropped": "dopdx:17874753",
+      "kept": "ticketmaster:Z7r9jZ1AAe7_x",
+      "start_at": "2026-12-17T20:00:00-08:00",
+      "title_dropped": "The Neon Room: Eddie Pepitone",
+      "title_kept": "Eddie Pepitone - Ages: 21+",
+      "venue": "Helium Comedy Club - Portland"
+    },
+    {
       "dropped": "willamette_week:20215306@2026-12-17T20:00",
       "kept": "dopdx:17874753",
       "start_at": "2026-12-17T20:00:00-08:00",
@@ -2305,9 +2313,9 @@
       "venue": "Star Theater"
     }
   ],
-  "event_count": 3836,
-  "floor_check": "3836 events against a 3895-event baseline",
-  "generated_at": "2026-12-17T00:14:26+00:00",
+  "event_count": 3850,
+  "floor_check": "3850 events against a 3893-event baseline",
+  "generated_at": "2026-12-17T00:55:12+00:00",
   "problems": [],
   "sources": [
     "calagator",
