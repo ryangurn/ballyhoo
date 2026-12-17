@@ -97,60 +97,12 @@
       "venue": "Arlene Schnitzer Concert Hall"
     },
     {
-      "dropped": "willamette_week:20664812@2026-12-16T18:00",
-      "kept": "dopdx:18086191",
-      "start_at": "2026-12-16T18:00:00-08:00",
-      "title_dropped": "The 2nd Annual POH-Hop Connect 4 Championship Tournament",
-      "title_kept": "The 2nd Annual POH-Hop Connect 4 Championship",
-      "venue": "Alberta Street Pub"
-    },
-    {
-      "dropped": "willamette_week:20668324@2026-12-16T18:45",
-      "kept": "dopdx:18005591",
-      "start_at": "2026-12-16T18:45:00-08:00",
-      "title_dropped": "Die Hard at Funhouse Lounge",
-      "title_kept": "Die Hard at Funhouse Lounge",
-      "venue": "Funhouse Lounge"
-    },
-    {
-      "dropped": "willamette_week:19956946@2026-12-16T19:30",
-      "kept": "dopdx:17833880",
-      "start_at": "2026-12-16T19:30:00-08:00",
-      "title_dropped": "Peter Rowan Sam Grisman Duo: A Special Evening of Songs & Stories",
-      "title_kept": "Peter Rowan Sam Grisman Duo: a Special Evening of Songs & Stories",
-      "venue": "The Alberta Rose Theatre"
-    },
-    {
-      "dropped": "willamette_week:20169134@2026-12-16T19:30",
-      "kept": "ticketmaster:Z7r9jZ1AAvb3A",
-      "start_at": "2026-12-16T19:30:00-08:00",
-      "title_dropped": "Little Shop of Horrors",
-      "title_kept": "Little Shop of Horrors",
-      "venue": "Portland Center Stage"
-    },
-    {
-      "dropped": "willamette_week:20054566@2026-12-16T19:30",
-      "kept": "dopdx:17678506",
-      "start_at": "2026-12-16T20:00:00-08:00",
-      "title_dropped": "Special Event: Jerry Garcia",
-      "title_kept": "The Neon Room at Helium: Alistair Ogden",
-      "venue": "Helium Comedy Club"
-    },
-    {
       "dropped": "dopdx:17923749",
       "kept": "ticketmaster:Z7r9jZ1AA7Fk3",
       "start_at": "2026-12-16T20:00:00-08:00",
       "title_dropped": "almost monday",
       "title_kept": "Almost Monday w/ In Color",
       "venue": "McMenamins Crystal Ballroom"
-    },
-    {
-      "dropped": "willamette_week:19415513@2026-12-16T20:30",
-      "kept": "ticketmaster:rZ7HnEZ1AfoeC7",
-      "start_at": "2026-12-16T20:30:00-08:00",
-      "title_dropped": "Whiskey Wednesday with William Surly & the Barroom Gospel and Keston Brouillette & the Pickled Hearts",
-      "title_kept": "Whiskey Wednesday with William Surly & the Barroom Gospel and Keston Brouillette & the Pickled Hearts",
-      "venue": "Showdown Saloon"
     },
     {
       "dropped": "willamette_week:20169134@2026-12-17T14:00",
@@ -2303,11 +2255,59 @@
       "title_dropped": "MUSTARD PLUG with The Planet Smashers & The Venomous Pinks",
       "title_kept": "MUSTARD PLUG with The Planet Smashers & The Venomous Pinks",
       "venue": "Dante's"
+    },
+    {
+      "dropped": "willamette_week:19679630@2027-01-16T18:00",
+      "kept": "ticketmaster:vvG1HZ_2mbO9kV",
+      "start_at": "2027-01-16T18:00:00-08:00",
+      "title_dropped": "Portland Winterhawks vs Vancouver Giants",
+      "title_kept": "Portland Winterhawks vs Vancouver Giants",
+      "venue": "Veterans Memorial Coliseum"
+    },
+    {
+      "dropped": "willamette_week:19570968@2027-01-16T18:00",
+      "kept": "ticketmaster:vvG1HZ_2mbO9kV",
+      "start_at": "2027-01-16T18:00:00-08:00",
+      "title_dropped": "Portland Winterhawks vs Penticton Vees",
+      "title_kept": "Portland Winterhawks vs Vancouver Giants",
+      "venue": "Veterans Memorial Coliseum"
+    },
+    {
+      "dropped": "willamette_week:18453244@2027-01-16T19:30",
+      "kept": "ticketmaster:Z7r9jZ1A7JAvS",
+      "start_at": "2027-01-16T19:30:00-08:00",
+      "title_dropped": "Star Wars: A New Hope in Concert",
+      "title_kept": "Oregon Symphony presents Star Wars: A New Hope in Concert",
+      "venue": "Arlene Schnitzer Concert Hall"
+    },
+    {
+      "dropped": "willamette_week:20595114@2027-01-16T20:00",
+      "kept": "ticketmaster:vvG1HZ_b5hB1Ch",
+      "start_at": "2027-01-16T20:00:00-08:00",
+      "title_dropped": "ALPHA B Presents DOC MEETS WORLD",
+      "title_kept": "ALPHA B Presents DOC MEETS WORLD",
+      "venue": "Aladdin Theater"
+    },
+    {
+      "dropped": "willamette_week:20544531@2027-01-16T20:00",
+      "kept": "ticketmaster:rZ7HnEZ1A4ea4N",
+      "start_at": "2027-01-16T20:00:00-08:00",
+      "title_dropped": "Wilco and Uncle Tupelo Tribute Night at The Showdown",
+      "title_kept": "Uncle Tupelo to Wilco Tribute Night",
+      "venue": "Showdown Saloon"
+    },
+    {
+      "dropped": "willamette_week:20530392@2027-01-16T21:00",
+      "kept": "ticketmaster:rZ7HnEZ1A4vJ-K",
+      "start_at": "2027-01-16T21:00:00-08:00",
+      "title_dropped": "Chervona's 20th Anniversary Old New Year",
+      "title_kept": "Chervona’s 20th Anniversary Old New Year",
+      "venue": "Star Theater"
     }
   ],
-  "event_count": 3907,
-  "floor_check": "3907 events against a 3895-event baseline",
-  "generated_at": "2026-12-16T23:59:00+00:00",
+  "event_count": 3836,
+  "floor_check": "3836 events against a 3895-event baseline",
+  "generated_at": "2026-12-17T00:14:26+00:00",
   "problems": [],
   "sources": [
     "calagator",
