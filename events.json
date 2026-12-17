@@ -3290,6 +3290,35 @@
     },
     {
       "categories": [
+        "music"
+      ],
+      "end_at": "2027-01-31T22:00:00-08:00",
+      "id": "dopdx:18205835",
+      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36048442/b9d613fe-cfbb-425f-b3cd-87acd2d2257c.jpg",
+      "is_all_day": false,
+      "listing_url": "https://dopdx.com/events/2026/12/17/after-the-lights-go-down-gallery-exhibition-tickets",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "dopdx",
+        "name": "DoPDX",
+        "url": "https://dopdx.com"
+      },
+      "start_at": "2026-12-17T17:30:00-08:00",
+      "summary": "After the Lights Go Down by Tristan Perrotti There's a moment in every dance when the dancer stops thinking and simply moves: when the music takes over and the body answers before the mind can catch up. After the Lights Go Down lives in that moment. Drawn from the world of The Nutcracker, these paintings show figures swept up in motion, spinning, leaping, and falling into the music. They are expre",
+      "title": "After The Lights Go Down - Gallery Exhibition",
+      "venue": {
+        "address": "1422 SW 11th Ave",
+        "city": "Portland",
+        "latitude": 45.515067,
+        "longitude": -122.685714,
+        "name": "The Old Church Concert Hall"
+      }
+    },
+    {
+      "categories": [
         "sports"
       ],
       "end_at": "2026-12-17T18:30:00-08:00",
@@ -5800,11 +5829,7 @@
       "summary": "Join members of the Oregon Symphony brass and percussion sections for a heartwarming and intimate concert featuring a mix of classical and popular holiday favorites. You won’t want to miss this joyful celebration!",
       "title": "Holiday Brass",
       "venue": {
-        "address": "1037 Southwest Broadway",
-        "city": "Portland",
-        "latitude": 45.5172295,
-        "longitude": -122.6814325,
-        "name": "Arlene Schnitzer Concert Hall"
+        "name": "Rose Auditorium at South Salem High School"
       }
     },
     {
@@ -113321,5 +113346,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-17T21:32:04+00:00"
+  "generated_at": "2026-12-17T21:33:44+00:00"
 }
