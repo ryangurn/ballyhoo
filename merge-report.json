@@ -1993,6 +1993,14 @@
       "venue": "Veterans Memorial Coliseum"
     },
     {
+      "dropped": "willamette_week:20689096@2027-01-03T20:00",
+      "kept": "ticketmaster:rZ7HnEZ1A470oS",
+      "start_at": "2027-01-03T20:00:00-08:00",
+      "title_dropped": "Casual Eddie",
+      "title_kept": "Casual Eddie",
+      "venue": "Showdown Saloon"
+    },
+    {
       "dropped": "willamette_week:19469867@2027-01-03T21:00",
       "kept": "ticketmaster:rZ7HnEZ1AfPw7d",
       "start_at": "2027-01-03T21:00:00-08:00",
@@ -2007,6 +2015,14 @@
       "title_dropped": "Portland Trail Blazers vs. New York Knicks",
       "title_kept": "Portland Trail Blazers vs. New York Knicks",
       "venue": "Moda Center"
+    },
+    {
+      "dropped": "willamette_week:20689085@2027-01-04T19:00",
+      "kept": "ticketmaster:rZ7HnEZ1A470uS",
+      "start_at": "2027-01-04T19:00:00-08:00",
+      "title_dropped": "Square Dancing with Caller Tighe Hauze and Wild Geese String Band / Karaoke @ 9:30",
+      "title_kept": "Square Dancing with Caller Tighe Hauze and Wild Geese String Band / Karaoke @ 9:30",
+      "venue": "Showdown Saloon"
     },
     {
       "dropped": "willamette_week:17962710@2027-01-05T19:30",
@@ -2209,12 +2225,28 @@
       "venue": "Keller Auditorium"
     },
     {
+      "dropped": "willamette_week:20689096@2027-01-10T20:00",
+      "kept": "ticketmaster:rZ7HnEZ1A4703d",
+      "start_at": "2027-01-10T20:00:00-08:00",
+      "title_dropped": "Casual Eddie",
+      "title_kept": "Casual Eddie",
+      "venue": "Showdown Saloon"
+    },
+    {
       "dropped": "willamette_week:19469867@2027-01-10T21:00",
       "kept": "ticketmaster:rZ7HnEZ1AfPsjd",
       "start_at": "2027-01-10T21:00:00-08:00",
       "title_dropped": "CHURCH OF HIVE",
       "title_kept": "CHURCH OF HIVE",
       "venue": "Star Theater"
+    },
+    {
+      "dropped": "willamette_week:18987713@2027-01-11T19:00",
+      "kept": "ticketmaster:rZ7HnEZ1A470CK",
+      "start_at": "2027-01-11T19:00:00-08:00",
+      "title_dropped": "Square Dancing with Caller Andy Grummon and Probably Poly String Band",
+      "title_kept": "Square Dancing with Caller Andy Grummon and Probably Polly String Band",
+      "venue": "Showdown Saloon"
     },
     {
       "dropped": "willamette_week:19679627@2027-01-12T19:00",
@@ -2385,9 +2417,9 @@
       "venue": "Star Theater"
     }
   ],
-  "event_count": 3919,
-  "floor_check": "3919 events against a 3850-event baseline",
-  "generated_at": "2026-12-17T12:53:45+00:00",
+  "event_count": 3921,
+  "floor_check": "3921 events against a 3850-event baseline",
+  "generated_at": "2026-12-17T13:19:39+00:00",
   "problems": [],
   "sources": [
     "calagator",

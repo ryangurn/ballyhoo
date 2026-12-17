@@ -4210,14 +4210,14 @@
         "url": "https://www.wweek.com/getbusy/calendar/events/"
       },
       "start_at": "2026-12-17T18:30:00-08:00",
-      "summary": "The Rotary Club of Forest Grove's monthly social, held the third Thursday of the month at Zesti Food Carts.",
+      "summary": "The Rotary Club of Forest Grove's monthly social, held the third Thursday of the month. December's is a holiday social at The Growler Garage.",
       "title": "Rotary Club of Forest Grove monthly social",
       "venue": {
-        "address": "2131 Yew St",
+        "address": "1837 Pacific Ave",
         "city": "Forest Grove",
-        "latitude": 45.521667,
-        "longitude": -123.07226,
-        "name": "Zesti Food Carts"
+        "latitude": 45.519953,
+        "longitude": -123.114365,
+        "name": "The Growler Garage"
       }
     },
     {
@@ -63318,35 +63318,6 @@
     },
     {
       "categories": [
-        "music"
-      ],
-      "id": "willamette_week:20680499@2026-12-31T21:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/f0275f03-9917-4ecc-9e40-3e2199b80fc5.large.png",
-      "is_all_day": false,
-      "listing_url": "https://www.facebook.com/events/2334055184061928/",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-31T21:00:00-08:00",
-      "summary": "Mammoth NW Presents: BLADE RAVE Thursday, December 31st, 2026 Hawthorne Theatre 503-233-7100 1507 SE 39th Ave, Portland, OR 9:00pm \\(doors open at 9:00pm\\). 21\\+. Tickets starting at $20-$30 ADV from Cascade Tickets",
-      "ticket_url": "https://www.etix.com/ticket/p/78504675/blade-rave-portland-hawthorne-theatre",
-      "title": "BLADE RAVE",
-      "venue": {
-        "address": "1507 SE 39th",
-        "city": "Portland",
-        "latitude": 45.511821,
-        "longitude": -122.623214,
-        "name": "Hawthorne Theatre"
-      }
-    },
-    {
-      "categories": [
         "nightlife"
       ],
       "end_at": "2027-01-01T01:00:00-08:00",
@@ -63373,6 +63344,35 @@
         "latitude": 45.516296,
         "longitude": -122.629733,
         "name": "Aalto Lounge"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "id": "willamette_week:20680499@2026-12-31T21:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/f0275f03-9917-4ecc-9e40-3e2199b80fc5.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/events/2334055184061928/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-31T21:00:00-08:00",
+      "summary": "Mammoth NW Presents: BLADE RAVE Thursday, December 31st, 2026 Hawthorne Theatre 503-233-7100 1507 SE 39th Ave, Portland, OR 9:00pm \\(doors open at 9:00pm\\). 21\\+. Tickets starting at $20-$30 ADV from Cascade Tickets",
+      "ticket_url": "https://www.etix.com/ticket/p/78504675/blade-rave-portland-hawthorne-theatre",
+      "title": "BLADE RAVE",
+      "venue": {
+        "address": "1507 SE 39th",
+        "city": "Portland",
+        "latitude": 45.511821,
+        "longitude": -122.623214,
+        "name": "Hawthorne Theatre"
       }
     },
     {
@@ -69571,6 +69571,10 @@
       "image_url": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
       "is_all_day": false,
       "listing_url": "https://www.ticketweb.com/event/casual-eddie-showdown-saloon-tickets/15124473",
+      "merged_sources": [
+        "ticketmaster",
+        "willamette_week"
+      ],
       "price": {
         "currency": "USD",
         "is_free": false,
@@ -70465,6 +70469,10 @@
       "image_url": "https://s1.ticketm.net/dam/c/677/c58dd0af-cda8-49b2-bdaf-068540c3a677_106541_RETINA_LANDSCAPE_16_9.jpg",
       "is_all_day": false,
       "listing_url": "https://www.ticketweb.com/event/square-dancing-with-caller-tighe-showdown-saloon-tickets/15124373",
+      "merged_sources": [
+        "ticketmaster",
+        "willamette_week"
+      ],
       "price": {
         "currency": "USD",
         "is_free": false,
@@ -76548,6 +76556,32 @@
     },
     {
       "categories": [
+        "outdoors"
+      ],
+      "id": "willamette_week:20659445@2027-01-09T00:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/T0XUBdscVkSKb_vidqxcJg.large.png",
+      "is_all_day": true,
+      "listing_url": "https://www.cityofvancouver.us/government/calendar/#tab2",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-09T00:00:00-08:00",
+      "title": "Ivy Removal at Behrens Woods",
+      "venue": {
+        "city": "Vancouver",
+        "latitude": 45.63873,
+        "longitude": -122.66149,
+        "name": "Vancouver"
+      }
+    },
+    {
+      "categories": [
         "family"
       ],
       "id": "willamette_week:19595761@2027-01-09T00:00",
@@ -81022,6 +81056,10 @@
       "image_url": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
       "is_all_day": false,
       "listing_url": "https://www.ticketweb.com/event/casual-eddie-showdown-saloon-tickets/15124483",
+      "merged_sources": [
+        "ticketmaster",
+        "willamette_week"
+      ],
       "price": {
         "currency": "USD",
         "is_free": false,
@@ -81525,6 +81563,10 @@
       "image_url": "https://s1.ticketm.net/dam/c/677/c58dd0af-cda8-49b2-bdaf-068540c3a677_106541_RETINA_LANDSCAPE_16_9.jpg",
       "is_all_day": false,
       "listing_url": "https://www.ticketweb.com/event/square-dancing-with-caller-andy-showdown-saloon-tickets/15124393",
+      "merged_sources": [
+        "ticketmaster",
+        "willamette_week"
+      ],
       "price": {
         "currency": "USD",
         "is_free": false,
@@ -84218,6 +84260,35 @@
         "latitude": 45.5192951113,
         "longitude": -122.6524239779,
         "name": "Revolution Hall"
+      }
+    },
+    {
+      "categories": [
+        "nightlife"
+      ],
+      "id": "willamette_week:19990683@2027-01-13T18:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/918abde4-2995-4f41-aac0-a9b71aefc136.large.PNG",
+      "is_all_day": false,
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-13T18:00:00-08:00",
+      "summary": "Bunco night at the Red Rooster Saloon in downtown Forest Grove, held the second Wednesday of every month at 6 p.m. Free to play, with prizes.",
+      "title": "Bunco at the Red Rooster",
+      "venue": {
+        "address": "2004 MAIN ST STE 110",
+        "city": "Forest Grove",
+        "latitude": 45.519786,
+        "longitude": -123.1123,
+        "name": "Red Rooster Saloon"
       }
     },
     {
@@ -115181,5 +115252,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-17T12:53:45+00:00"
+  "generated_at": "2026-12-17T13:19:39+00:00"
 }
