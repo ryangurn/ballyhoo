@@ -23,25 +23,6 @@
       "categories": [
         "civic"
       ],
-      "id": "oregon_metro:committee-racial-equity-meeting-2026-12-17",
-      "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/committee-racial-equity-meeting-2026-12-17",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "oregon_metro",
-        "name": "Oregon Metro",
-        "url": "https://www.oregonmetro.gov"
-      },
-      "start_at": "2026-12-17T17:30:00-08:00",
-      "title": "Committee on Racial Equity meeting"
-    },
-    {
-      "categories": [
-        "civic"
-      ],
       "id": "oregon_metro:oregon-zoo-bond-oversight-committee-meeting-2026-12-18",
       "is_all_day": false,
       "listing_url": "https://www.oregonmetro.gov/events/oregon-zoo-bond-oversight-committee-meeting-2026-12-18",
@@ -841,52 +822,6 @@
       "categories": [
         "outdoors"
       ],
-      "id": "oregon_metro:introduction-wildlife-photography-2027-02-13",
-      "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/introduction-wildlife-photography-2027-02-13",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "oregon_metro",
-        "name": "Oregon Metro",
-        "url": "https://www.oregonmetro.gov"
-      },
-      "start_at": "2027-02-13T10:00:00-08:00",
-      "title": "Introduction to wildlife photography",
-      "venue": {
-        "city": "Portland",
-        "name": "Orenco Woods Nature Park"
-      }
-    },
-    {
-      "categories": [
-        "outdoors"
-      ],
-      "id": "oregon_metro:introduction-wildlife-photography-2027-02-13-0",
-      "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/introduction-wildlife-photography-2027-02-13-0",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "oregon_metro",
-        "name": "Oregon Metro",
-        "url": "https://www.oregonmetro.gov"
-      },
-      "start_at": "2027-02-13T12:30:00-08:00",
-      "title": "Introduction to wildlife photography",
-      "venue": {
-        "city": "Portland",
-        "name": "Orenco Woods Nature Park"
-      }
-    },
-    {
-      "categories": [
-        "outdoors"
-      ],
       "id": "oregon_metro:free-parking-day-metro-parks-2027-02-15",
       "is_all_day": false,
       "listing_url": "https://www.oregonmetro.gov/events/free-parking-day-metro-parks-2027-02-15",
@@ -1072,31 +1007,6 @@
       "venue": {
         "city": "Portland",
         "name": "Newell Creek Canyon Nature Park"
-      }
-    },
-    {
-      "categories": [
-        "civic"
-      ],
-      "id": "oregon_metro:affordable-housing-bond-oversight-committee-meeting-2027-02-22",
-      "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/affordable-housing-bond-oversight-committee-meeting-2027-02-22",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "oregon_metro",
-        "name": "Oregon Metro",
-        "url": "https://www.oregonmetro.gov"
-      },
-      "start_at": "2027-02-22T15:00:00-08:00",
-      "title": "Affordable Housing Bond Oversight Committee meeting",
-      "venue": {
-        "city": "Portland",
-        "latitude": 45.527,
-        "longitude": -122.66024,
-        "name": "Metro Regional Center"
       }
     },
     {
@@ -1327,6 +1237,52 @@
         "latitude": 45.527,
         "longitude": -122.66024,
         "name": "Metro Regional Center"
+      }
+    },
+    {
+      "categories": [
+        "outdoors"
+      ],
+      "id": "oregon_metro:introduction-wildlife-photography-2027-03-13",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/introduction-wildlife-photography-2027-03-13",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2027-03-13T10:00:00-08:00",
+      "title": "Introduction to wildlife photography",
+      "venue": {
+        "city": "Portland",
+        "name": "Orenco Woods Nature Park"
+      }
+    },
+    {
+      "categories": [
+        "outdoors"
+      ],
+      "id": "oregon_metro:introduction-wildlife-photography-2027-03-13-0",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/introduction-wildlife-photography-2027-03-13-0",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2027-03-13T12:30:00-08:00",
+      "title": "Introduction to wildlife photography",
+      "venue": {
+        "city": "Portland",
+        "name": "Orenco Woods Nature Park"
       }
     },
     {
@@ -3931,7 +3887,7 @@
       }
     }
   ],
-  "generated_at": "2026-12-18T00:51:11+00:00",
+  "generated_at": "2026-12-18T06:48:05+00:00",
   "source_id": "oregon_metro",
   "status": "ok"
 }
