@@ -1753,54 +1753,6 @@
       "venue": "Keller Auditorium"
     },
     {
-      "dropped": "willamette_week:19013731@2026-12-17T19:00",
-      "kept": "ticketmaster:rZ7HnEZ1Af-xFS",
-      "start_at": "2026-12-17T19:00:00-08:00",
-      "title_dropped": "MEL BROWN B3 ORGAN GROUP - Jazz Titan Thursdays",
-      "title_kept": "MEL BROWN B3 ORGAN GROUP - XMAS XTRAVAGANZA WITH ANDY STOKES",
-      "venue": "Jack London Revue"
-    },
-    {
-      "dropped": "willamette_week:20322888@2026-12-17T19:00",
-      "kept": "ticketmaster:Z7r9jZ1AAeAv_",
-      "start_at": "2026-12-17T19:00:00-08:00",
-      "title_dropped": "Hunny",
-      "title_kept": "Honey Revenge w/ Dead Poet Society",
-      "venue": "Roseland Theater"
-    },
-    {
-      "dropped": "willamette_week:20680551@2026-12-17T19:00",
-      "kept": "ticketmaster:rZ7HnEZ1A47v0S",
-      "start_at": "2026-12-17T19:00:00-08:00",
-      "title_dropped": "Western Edition and Country Waltz Dance Lessons with CJ's Country Dance Instruction",
-      "title_kept": "Western Edition and Country Waltz Dance Lessons with CJ's Country Dance Instruction",
-      "venue": "Showdown Saloon"
-    },
-    {
-      "dropped": "willamette_week:20169134@2026-12-17T19:30",
-      "kept": "ticketmaster:Z7r9jZ1AAvb36",
-      "start_at": "2026-12-17T19:30:00-08:00",
-      "title_dropped": "Little Shop of Horrors",
-      "title_kept": "Little Shop of Horrors",
-      "venue": "Portland Center Stage"
-    },
-    {
-      "dropped": "willamette_week:20215306@2026-12-17T20:00",
-      "kept": "ticketmaster:Z7r9jZ1AAe7_x",
-      "start_at": "2026-12-17T20:00:00-08:00",
-      "title_dropped": "The Neon Room: Eddie Pepitone",
-      "title_kept": "Eddie Pepitone - Ages: 21+",
-      "venue": "Helium Comedy Club - Portland"
-    },
-    {
-      "dropped": "willamette_week:20200699@2026-12-17T20:00",
-      "kept": "ticketmaster:Z7r9jZ1AAvY4Y",
-      "start_at": "2026-12-17T20:00:00-08:00",
-      "title_dropped": "Eelke Kleijn",
-      "title_kept": "Eelke Kleijn",
-      "venue": "Hawthorne Theatre"
-    },
-    {
       "dropped": "willamette_week:18893389@2026-12-19T23:30",
       "kept": "ticketmaster:rZ7HnEZ1Afv307",
       "start_at": "2026-12-19T23:30:00-08:00",
@@ -2319,11 +2271,43 @@
       "title_dropped": "Chervona's 20th Anniversary Old New Year",
       "title_kept": "Chervona’s 20th Anniversary Old New Year",
       "venue": "Star Theater"
+    },
+    {
+      "dropped": "willamette_week:18453244@2027-01-17T14:00",
+      "kept": "ticketmaster:Z7r9jZ1A7JAvV",
+      "start_at": "2027-01-17T14:00:00-08:00",
+      "title_dropped": "Star Wars: A New Hope in Concert",
+      "title_kept": "Oregon Symphony presents Star Wars: A New Hope in Concert",
+      "venue": "Arlene Schnitzer Concert Hall"
+    },
+    {
+      "dropped": "willamette_week:20296165@2027-01-17T19:00",
+      "kept": "ticketmaster:rZ7HnEZ1Af86o0",
+      "start_at": "2027-01-17T19:00:00-08:00",
+      "title_dropped": "Midwinter Indulgence",
+      "title_kept": "Midwinter Indulgence",
+      "venue": "Star Theater"
+    },
+    {
+      "dropped": "willamette_week:18811220@2027-01-17T19:30",
+      "kept": "ticketmaster:Z7r9jZ1A70kft",
+      "start_at": "2027-01-17T19:30:00-08:00",
+      "title_dropped": "Brian Cox",
+      "title_kept": "Brian Cox",
+      "venue": "Keller Auditorium"
+    },
+    {
+      "dropped": "willamette_week:20689096@2027-01-17T20:00",
+      "kept": "ticketmaster:rZ7HnEZ1A4703K",
+      "start_at": "2027-01-17T20:00:00-08:00",
+      "title_dropped": "Casual Eddie",
+      "title_kept": "Casual Eddie",
+      "venue": "Showdown Saloon"
     }
   ],
-  "event_count": 3912,
-  "floor_check": "3912 events against a 3921-event baseline",
-  "generated_at": "2026-12-18T01:26:28+00:00",
+  "event_count": 3786,
+  "floor_check": "3786 events against a 3921-event baseline",
+  "generated_at": "2026-12-18T02:27:31+00:00",
   "problems": [],
   "sources": [
     "calagator",
