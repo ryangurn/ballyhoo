@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:32:52+00:00",
+  "generated_at": "2026-12-18T13:08:53+00:00",
   "sources": [
     {
       "event_count": 20,
@@ -12,7 +12,7 @@
       "event_count": 516,
       "last_run_at": "2026-12-18T07:06:30+00:00",
       "source_id": "dopdx",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/dopdx.json"
     },
     {
@@ -31,9 +31,9 @@
     },
     {
       "event_count": 14,
-      "last_run_at": "2026-12-18T05:41:37+00:00",
+      "last_run_at": "2026-12-18T13:07:45+00:00",
       "source_id": "neighborhood_markets",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/neighborhood_markets.json"
     },
     {
@@ -54,7 +54,7 @@
       "event_count": 180,
       "last_run_at": "2026-12-18T06:48:05+00:00",
       "source_id": "oregon_metro",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/oregon_metro.json"
     },
     {
