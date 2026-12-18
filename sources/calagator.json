@@ -242,6 +242,34 @@
       "categories": [
         "tech"
       ],
+      "end_at": "2027-02-08T19:00:00-08:00",
+      "id": "calagator:1250482833",
+      "is_all_day": false,
+      "listing_url": "https://www.meetup.com/rladies-pdx/events/317868414/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "calagator",
+        "name": "Calagator",
+        "url": "https://calagator.org"
+      },
+      "start_at": "2027-02-08T17:00:00-08:00",
+      "summary": "Bring your laptops (as is becoming usual for us!) and let's play around with AI in Positron. You're going to want to download Positron ahead of time: https://positron.posit.co/download.html\r\n\r\nBring your questions about how to use AI! We may not all know how to use it yet, but we'll try some things and learn together.\r\n\r\nyou do not have to rsvp on meetup to join us!",
+      "title": "R-Ladies PDX: Learning to use AI in Positron",
+      "venue": {
+        "address": "2400 NE Broadway, Portland, OR 97232",
+        "city": "Portland",
+        "latitude": 45.5349,
+        "longitude": -122.6408,
+        "name": "Steeplejack Brewing Company"
+      }
+    },
+    {
+      "categories": [
+        "tech"
+      ],
       "end_at": "2027-02-13T12:00:00-08:00",
       "id": "calagator:1250482802",
       "is_all_day": false,
@@ -501,7 +529,7 @@
       }
     }
   ],
-  "generated_at": "2026-12-18T01:25:28+00:00",
+  "generated_at": "2026-12-18T08:03:05+00:00",
   "source_id": "calagator",
   "status": "ok"
 }
