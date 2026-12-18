@@ -745,6 +745,14 @@
       "venue": "Jack London Revue"
     },
     {
+      "dropped": "willamette_week:20689096@2026-12-20T20:00",
+      "kept": "ticketmaster:rZ7HnEZ1AfGf-7",
+      "start_at": "2026-12-20T20:00:00-08:00",
+      "title_dropped": "Casual Eddie",
+      "title_kept": "Casual Eddie",
+      "venue": "Showdown Saloon"
+    },
+    {
       "dropped": "willamette_week:19957053@2026-12-20T20:00",
       "kept": "ticketmaster:rZ7HnEZ1AfGf-7",
       "start_at": "2026-12-20T20:00:00-08:00",
@@ -1303,6 +1311,14 @@
       "title_dropped": "BAZ MOTO followed by Sinferbno Cabaret",
       "title_kept": "BAZ MOTO followed by Sinferbno Cabaret",
       "venue": "Dante's"
+    },
+    {
+      "dropped": "willamette_week:20689096@2026-12-27T20:00",
+      "kept": "ticketmaster:rZ7HnEZ1AfGf-f",
+      "start_at": "2026-12-27T20:00:00-08:00",
+      "title_dropped": "Casual Eddie",
+      "title_kept": "Casual Eddie",
+      "venue": "Showdown Saloon"
     },
     {
       "dropped": "willamette_week:19957053@2026-12-27T20:00",
@@ -2305,9 +2321,9 @@
       "venue": "Showdown Saloon"
     }
   ],
-  "event_count": 3786,
-  "floor_check": "3786 events against a 3779-event baseline",
-  "generated_at": "2026-12-18T19:41:51+00:00",
+  "event_count": 3803,
+  "floor_check": "3803 events against a 3780-event baseline",
+  "generated_at": "2026-12-18T20:39:10+00:00",
   "problems": [],
   "sources": [
     "calagator",
