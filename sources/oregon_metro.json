@@ -2,25 +2,6 @@
   "events": [
     {
       "categories": [
-        "civic"
-      ],
-      "id": "oregon_metro:oregon-zoo-bond-oversight-committee-meeting-2026-12-18",
-      "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/oregon-zoo-bond-oversight-committee-meeting-2026-12-18",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "oregon_metro",
-        "name": "Oregon Metro",
-        "url": "https://www.oregonmetro.gov"
-      },
-      "start_at": "2026-12-18T10:00:00-08:00",
-      "title": "Oregon Zoo Bond Oversight Committee meeting"
-    },
-    {
-      "categories": [
         "outdoors"
       ],
       "id": "oregon_metro:free-parking-day-metro-parks-2027-01-01",
@@ -777,25 +758,6 @@
         "longitude": -122.66311,
         "name": "Oregon Convention Center"
       }
-    },
-    {
-      "categories": [
-        "civic"
-      ],
-      "id": "oregon_metro:transport-subcommittee-meeting-transportation-policy-alternatives-committee-2027-02-10",
-      "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/transport-subcommittee-meeting-transportation-policy-alternatives-committee-2027-02-10",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "oregon_metro",
-        "name": "Oregon Metro",
-        "url": "https://www.oregonmetro.gov"
-      },
-      "start_at": "2027-02-10T13:00:00-08:00",
-      "title": "TransPort subcommittee meeting of the Transportation Policy Alternatives Committee"
     },
     {
       "categories": [
@@ -1573,31 +1535,6 @@
       },
       "start_at": "2027-04-02T09:00:00-07:00",
       "title": "Transportation Policy Alternatives Committee meeting"
-    },
-    {
-      "categories": [
-        "civic"
-      ],
-      "id": "oregon_metro:metropolitan-exposition-recreation-commission-meeting-2027-04-07",
-      "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/metropolitan-exposition-recreation-commission-meeting-2027-04-07",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "oregon_metro",
-        "name": "Oregon Metro",
-        "url": "https://www.oregonmetro.gov"
-      },
-      "start_at": "2027-04-07T12:30:00-07:00",
-      "title": "Metropolitan Exposition Recreation Commission meeting",
-      "venue": {
-        "city": "Portland",
-        "latitude": 45.52832,
-        "longitude": -122.66311,
-        "name": "Oregon Convention Center"
-      }
     },
     {
       "categories": [
@@ -3898,31 +3835,6 @@
       "categories": [
         "civic"
       ],
-      "id": "oregon_metro:joint-policy-advisory-committee-transportation-meeting-2027-12-16",
-      "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/joint-policy-advisory-committee-transportation-meeting-2027-12-16",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "oregon_metro",
-        "name": "Oregon Metro",
-        "url": "https://www.oregonmetro.gov"
-      },
-      "start_at": "2027-12-16T07:30:00-08:00",
-      "title": "Joint Policy Advisory Committee on Transportation meeting",
-      "venue": {
-        "city": "Portland",
-        "latitude": 45.527,
-        "longitude": -122.66024,
-        "name": "Metro Regional Center"
-      }
-    },
-    {
-      "categories": [
-        "civic"
-      ],
       "id": "oregon_metro:committee-racial-equity-meeting-2027-12-16",
       "is_all_day": false,
       "listing_url": "https://www.oregonmetro.gov/events/committee-racial-equity-meeting-2027-12-16",
@@ -3964,7 +3876,7 @@
       }
     }
   ],
-  "generated_at": "2026-12-18T14:05:55+00:00",
+  "generated_at": "2026-12-18T19:04:03+00:00",
   "source_id": "oregon_metro",
   "status": "ok"
 }
