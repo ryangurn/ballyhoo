@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:49:29+00:00",
+  "generated_at": "2026-12-18T07:11:19+00:00",
   "sources": [
     {
       "event_count": 19,
@@ -10,7 +10,7 @@
     },
     {
       "event_count": 516,
-      "last_run_at": "2026-12-18T00:57:12+00:00",
+      "last_run_at": "2026-12-18T07:06:30+00:00",
       "source_id": "dopdx",
       "status": "ok",
       "url": "sources/dopdx.json"
@@ -40,7 +40,7 @@
       "event_count": 34,
       "last_run_at": "2026-12-18T01:01:10+00:00",
       "source_id": "obt",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/obt.json"
     },
     {
@@ -68,7 +68,7 @@
       "event_count": 0,
       "last_run_at": "2026-12-18T00:59:39+00:00",
       "source_id": "portland_parks",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/portland_parks.json"
     },
     {
