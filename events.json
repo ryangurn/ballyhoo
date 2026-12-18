@@ -1283,6 +1283,35 @@
       "categories": [
         "community"
       ],
+      "end_at": "2026-12-18T19:00:00-08:00",
+      "id": "willamette_week:20543630@2026-12-18T11:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/4e504858-6e33-4c49-8722-da752aabb063.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.pacificu.edu/calendar/old-college-hall-open-house-dec-2026",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-18T11:00:00-08:00",
+      "summary": "Come in from the cold and visit Old College Hall for the last open house of 2026. Learn more about Pacific University and the Forest Grove region by exploring the exhibits in the Old College Hall Museum and taking a tour led by a volunteer from the Friends of Historic Forest Grove.",
+      "title": "Old College Hall Open House",
+      "venue": {
+        "address": "2043 College Way",
+        "city": "Forest Grove",
+        "latitude": 45.522007,
+        "longitude": -123.108985,
+        "name": "Old College Hall"
+      }
+    },
+    {
+      "categories": [
+        "community"
+      ],
       "end_at": "2026-12-18T16:00:00-08:00",
       "id": "willamette_week:16719446@2026-12-18T11:00",
       "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/168bb78d-9428-4948-ba7a-08386d0da180.large.png",
@@ -1336,35 +1365,6 @@
         "latitude": 45.519972,
         "longitude": -122.679553,
         "name": "Mike Bennett's Dead Media Holiday Special & Snow Day Village!"
-      }
-    },
-    {
-      "categories": [
-        "community"
-      ],
-      "end_at": "2026-12-18T19:00:00-08:00",
-      "id": "willamette_week:20543630@2026-12-18T11:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/4e504858-6e33-4c49-8722-da752aabb063.large.png",
-      "is_all_day": false,
-      "listing_url": "https://www.pacificu.edu/calendar/old-college-hall-open-house-dec-2026",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-18T11:00:00-08:00",
-      "summary": "Come in from the cold and visit Old College Hall for the last open house of 2026. Learn more about Pacific University and the Forest Grove region by exploring the exhibits in the Old College Hall Museum and taking a tour led by a volunteer from the Friends of Historic Forest Grove.",
-      "title": "Old College Hall Open House",
-      "venue": {
-        "address": "2043 College Way",
-        "city": "Forest Grove",
-        "latitude": 45.522007,
-        "longitude": -123.108985,
-        "name": "Old College Hall"
       }
     },
     {
@@ -56896,6 +56896,37 @@
     },
     {
       "categories": [
+        "music"
+      ],
+      "end_at": "2027-01-01T01:00:00-08:00",
+      "id": "willamette_week:20625086@2026-12-31T21:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/UTDFCs_q80SuVuxVWJsHWQ.large.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/share/1CgyVmA7C8/?mibextid=wwXIfr",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 20.0,
+        "min": 20.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-31T21:00:00-08:00",
+      "summary": "YO! DJ Wicked presents the New Year’s Eve Throwback party at the Spare Room! THURSDAY, DEC 31ST!!! \\Be sure to RSVP on Facebook to confirm your attendance!**\\* Once again, we’re taking over the Spare Room for our annual NYE celebration, and we’re bringing that old school, Portland house party vibe. Your DJs for the evening include: DJ Wicked, DJ Mafia, and DJ Chaos… spinning old-school party anthems and throwback classics, ALL ON VINYL! \\We strongly encourage you to dress in old school Hip-Hop gear!*\\ Adidas track suits, gold chains, hoop earrings, overalls with one strap down. Think Kid ‘N Play, Salt ‘N Pepa, Slick Rick, The Fresh Prince of Bel-Air, and all of the other icons from the 80s and 90s golden-years of Hip-Hop! Make it fun, make it sexy, and make it Hip-Hop. LETS TAKE IT BACK TO THE OLD SCHOOL! $20 cover charge. Doors open at 8pm. Music starts at 9pm 21 & Over… Bring your ID. \\*Complimentary champagne toast at midnight! Spare Room is located at 4830 NE 42nd (in NE Portland, OR). Cash, PayPal, Venmo and Cash App at the door. No credit cards at the door). #NYE #NewYearsEve #PDXevents #PortlandOregon #PDXNYE #PORTLANDNYE #NYEPortland #DJWicked",
+      "title": "DJ Wicked’s New Year’s Eve throwback party at the Spare Room!",
+      "venue": {
+        "address": "4830 NE 42nd",
+        "city": "Portland",
+        "latitude": 45.557951,
+        "longitude": -122.620027,
+        "name": "Spare Room"
+      }
+    },
+    {
+      "categories": [
         "nightlife"
       ],
       "end_at": "2027-01-01T01:00:00-08:00",
@@ -56982,37 +57013,6 @@
         "latitude": 45.518114,
         "longitude": -122.676346,
         "name": "Punch Bowl Social Portland"
-      }
-    },
-    {
-      "categories": [
-        "music"
-      ],
-      "end_at": "2027-01-01T01:00:00-08:00",
-      "id": "willamette_week:20625086@2026-12-31T21:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/UTDFCs_q80SuVuxVWJsHWQ.large.jpg",
-      "is_all_day": false,
-      "listing_url": "https://www.facebook.com/share/1CgyVmA7C8/?mibextid=wwXIfr",
-      "price": {
-        "currency": "USD",
-        "is_free": false,
-        "max": 20.0,
-        "min": 20.0
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-31T21:00:00-08:00",
-      "summary": "YO! DJ Wicked presents the New Year’s Eve Throwback party at the Spare Room! THURSDAY, DEC 31ST!!! \\Be sure to RSVP on Facebook to confirm your attendance!**\\* Once again, we’re taking over the Spare Room for our annual NYE celebration, and we’re bringing that old school, Portland house party vibe. Your DJs for the evening include: DJ Wicked, DJ Mafia, and DJ Chaos… spinning old-school party anthems and throwback classics, ALL ON VINYL! \\We strongly encourage you to dress in old school Hip-Hop gear!*\\ Adidas track suits, gold chains, hoop earrings, overalls with one strap down. Think Kid ‘N Play, Salt ‘N Pepa, Slick Rick, The Fresh Prince of Bel-Air, and all of the other icons from the 80s and 90s golden-years of Hip-Hop! Make it fun, make it sexy, and make it Hip-Hop. LETS TAKE IT BACK TO THE OLD SCHOOL! $20 cover charge. Doors open at 8pm. Music starts at 9pm 21 & Over… Bring your ID. \\*Complimentary champagne toast at midnight! Spare Room is located at 4830 NE 42nd (in NE Portland, OR). Cash, PayPal, Venmo and Cash App at the door. No credit cards at the door). #NYE #NewYearsEve #PDXevents #PortlandOregon #PDXNYE #PORTLANDNYE #NYEPortland #DJWicked",
-      "title": "DJ Wicked’s New Year’s Eve throwback party at the Spare Room!",
-      "venue": {
-        "address": "4830 NE 42nd",
-        "city": "Portland",
-        "latitude": 45.557951,
-        "longitude": -122.620027,
-        "name": "Spare Room"
       }
     },
     {
@@ -71142,6 +71142,37 @@
     },
     {
       "categories": [
+        "film"
+      ],
+      "end_at": "2027-01-09T20:00:00-08:00",
+      "id": "willamette_week:20657059@2027-01-09T10:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/AId2g705dUC7A-MKjGE1Zg.large.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.mcmenamins.com/events/280786-j-r-r-tolkien-birthday-celebration",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-09T10:30:00-08:00",
+      "summary": "Elves, wizards, orcs, and all others are invited to join in this all-day celebration of J.R.R. Tolkien, one of the 20th century's most influential authors. Join us for a LOTR movie marathon, plus property-wide specials, costume contest, and Discovery Hunt - Bilbo Baggins wouldn't have it any other way! Property-wide food & drink specials; All-day Discovery Hunt for the One Ring 10:30 am- 7 pm Costume contest 6:30 pm Gym Live music: Faerie Folk 7-9 pm Gym Lord of the Rings trilogy \\* Theater The Fellowship of the Ring, Director's Cut \\* 11 am The Two Towers, Director's Cut \\* 2:45 pm The Return of the King, Director's Cut \\* 7 pm Tickets: $8 per film; $20 LIMITED day pass",
+      "title": "J.R.R. Tolkien Birthday Celebration",
+      "venue": {
+        "address": "5736 N.E. 33rd Ave.",
+        "city": "Portland",
+        "latitude": 45.5645027161,
+        "longitude": -122.6296386719,
+        "name": "Kennedy School Theater"
+      }
+    },
+    {
+      "categories": [
         "sports"
       ],
       "end_at": "2027-01-09T14:00:00-08:00",
@@ -72171,6 +72202,36 @@
     },
     {
       "categories": [
+        "music"
+      ],
+      "id": "willamette_week:20669167@2027-01-09T19:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/7KxnwHuwfk2Yg9qKZ6ACtQ.large.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/events/1861824948378533/",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-09T19:00:00-08:00",
+      "summary": "no cover 1st Steak Knife! show in years Bad Move's 1st time at Starday & 1st time playing w/ C4C & 1st show of 2027!!",
+      "title": "Caving For Cobras/Bad Move/Steak Knife! @ Starday!",
+      "venue": {
+        "address": "6517 SE Foster Rd",
+        "city": "Portland",
+        "latitude": 45.48935,
+        "longitude": -122.595573,
+        "name": "Starday Tavern"
+      }
+    },
+    {
+      "categories": [
         "community"
       ],
       "id": "willamette_week:20680477@2027-01-09T19:00",
@@ -72223,36 +72284,6 @@
         "latitude": 45.5033352971,
         "longitude": -122.640119344,
         "name": "Clinton Street Theater"
-      }
-    },
-    {
-      "categories": [
-        "music"
-      ],
-      "id": "willamette_week:20669167@2027-01-09T19:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/7KxnwHuwfk2Yg9qKZ6ACtQ.large.jpg",
-      "is_all_day": false,
-      "listing_url": "https://www.facebook.com/events/1861824948378533/",
-      "price": {
-        "currency": "USD",
-        "is_free": true,
-        "max": 0.0,
-        "min": 0.0
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2027-01-09T19:00:00-08:00",
-      "summary": "no cover 1st Steak Knife! show in years Bad Move's 1st time at Starday & 1st time playing w/ C4C & 1st show of 2027!!",
-      "title": "Caving For Cobras/Bad Move/Steak Knife! @ Starday!",
-      "venue": {
-        "address": "6517 SE Foster Rd",
-        "city": "Portland",
-        "latitude": 45.48935,
-        "longitude": -122.595573,
-        "name": "Starday Tavern"
       }
     },
     {
@@ -80301,6 +80332,37 @@
     },
     {
       "categories": [
+        "literary"
+      ],
+      "end_at": "2027-01-14T20:00:00-08:00",
+      "id": "willamette_week:20665401@2027-01-14T19:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/bRIYTLGUqUSIsgU5WMMeIw.large.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.upupbooks.com",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-14T19:00:00-08:00",
+      "summary": "Karleigh Frisbie Brogan and Alex Behr talk about transgression in life and their writing. Brogan is the author of the memoir Holding: A Memoir About Mothers, Drugs, and Other Comforts. Behr is the author of the story collection Animal Kingdom. Both authors teach popular writing workshops, are nostalgic Bay Area refugees, and have bonded over cats and Radiohead. Please join them for a relaxed reading and discussion at Up Up's new location.",
+      "title": "Transgressions: Book Talk with Karleigh Frisbie Brogan and Alex Behr",
+      "venue": {
+        "address": "1452 NE 28th Ave",
+        "city": "Portland",
+        "latitude": 45.533655,
+        "longitude": -122.636848,
+        "name": "Up Up Books"
+      }
+    },
+    {
+      "categories": [
         "community"
       ],
       "id": "willamette_week:20680481@2027-01-14T19:00",
@@ -80353,37 +80415,6 @@
         "latitude": 45.5033352971,
         "longitude": -122.640119344,
         "name": "Clinton Street Theater"
-      }
-    },
-    {
-      "categories": [
-        "literary"
-      ],
-      "end_at": "2027-01-14T20:00:00-08:00",
-      "id": "willamette_week:20665401@2027-01-14T19:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/bRIYTLGUqUSIsgU5WMMeIw.large.jpg",
-      "is_all_day": false,
-      "listing_url": "https://www.upupbooks.com",
-      "price": {
-        "currency": "USD",
-        "is_free": true,
-        "max": 0.0,
-        "min": 0.0
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2027-01-14T19:00:00-08:00",
-      "summary": "Karleigh Frisbie Brogan and Alex Behr talk about transgression in life and their writing. Brogan is the author of the memoir Holding: A Memoir About Mothers, Drugs, and Other Comforts. Behr is the author of the story collection Animal Kingdom. Both authors teach popular writing workshops, are nostalgic Bay Area refugees, and have bonded over cats and Radiohead. Please join them for a relaxed reading and discussion at Up Up's new location.",
-      "title": "Transgressions: Book Talk with Karleigh Frisbie Brogan and Alex Behr",
-      "venue": {
-        "address": "1452 NE 28th Ave",
-        "city": "Portland",
-        "latitude": 45.533655,
-        "longitude": -122.636848,
-        "name": "Up Up Books"
       }
     },
     {
@@ -85627,36 +85658,6 @@
     },
     {
       "categories": [
-        "food"
-      ],
-      "end_at": "2027-01-17T15:00:00-08:00",
-      "id": "willamette_week:20664933@2027-01-17T13:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/LMyU5wOW7kiYzQxyb5Yp8w.large.png",
-      "is_all_day": false,
-      "listing_url": "https://www.eventbrite.com/e/craft-heart-shaped-sushi-with-chef-sarah-sushi-making-cooking-class-in-portland-classpoptm-tickets-2005149016686",
-      "price": {
-        "currency": "USD",
-        "is_free": false,
-        "max": 65.86,
-        "min": 65.86
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2027-01-17T13:00:00-08:00",
-      "title": "Craft Heart-Shaped Sushi With Chef Sarah - Sushi Making Cooking Class in Portland | Classpop!™",
-      "venue": {
-        "address": "403 SE 79th Ave",
-        "city": "Portland",
-        "latitude": 45.519484,
-        "longitude": -122.582634,
-        "name": "Threshold Brewing"
-      }
-    },
-    {
-      "categories": [
         "wellness"
       ],
       "end_at": "2027-01-17T14:30:00-08:00",
@@ -85685,6 +85686,36 @@
         "latitude": 45.527475,
         "longitude": -122.931774,
         "name": "Breathing Room Yoga + Meditation Studio"
+      }
+    },
+    {
+      "categories": [
+        "food"
+      ],
+      "end_at": "2027-01-17T15:00:00-08:00",
+      "id": "willamette_week:20664933@2027-01-17T13:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/LMyU5wOW7kiYzQxyb5Yp8w.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.eventbrite.com/e/craft-heart-shaped-sushi-with-chef-sarah-sushi-making-cooking-class-in-portland-classpoptm-tickets-2005149016686",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 65.86,
+        "min": 65.86
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-17T13:00:00-08:00",
+      "title": "Craft Heart-Shaped Sushi With Chef Sarah - Sushi Making Cooking Class in Portland | Classpop!™",
+      "venue": {
+        "address": "403 SE 79th Ave",
+        "city": "Portland",
+        "latitude": 45.519484,
+        "longitude": -122.582634,
+        "name": "Threshold Brewing"
       }
     },
     {
@@ -111094,5 +111125,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-18T08:03:50+00:00"
+  "generated_at": "2026-12-18T09:46:26+00:00"
 }
