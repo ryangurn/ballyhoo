@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:11:20+00:00",
+  "generated_at": "2026-12-18T13:16:14+00:00",
   "sources": [
     {
       "event_count": 20,
@@ -40,7 +40,7 @@
       "event_count": 34,
       "last_run_at": "2026-12-18T07:15:55+00:00",
       "source_id": "obt",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/obt.json"
     },
     {
@@ -68,7 +68,7 @@
       "event_count": 0,
       "last_run_at": "2026-12-18T07:11:41+00:00",
       "source_id": "portland_parks",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/portland_parks.json"
     },
     {
