@@ -8279,6 +8279,36 @@
     },
     {
       "categories": [
+        "music"
+      ],
+      "id": "dopdx:18209517",
+      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36065051/55004ea2-73ea-4e53-bed4-fd211a08c84d.jpg",
+      "is_all_day": false,
+      "listing_url": "https://dopdx.com/events/2026/12/26/the-funky-buck-tickets",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "dopdx",
+        "name": "DoPDX",
+        "url": "https://dopdx.com"
+      },
+      "start_at": "2026-12-26T21:00:00-08:00",
+      "summary": "DJ FOUNTAINE The Funky Buck with DJ Fountaine at Kelly’s Olympian, December 26 from 9 PM till late. Free admission.",
+      "title": "The Funky Buck",
+      "venue": {
+        "address": "426 SW Washington St",
+        "city": "Portland",
+        "latitude": 45.5199352,
+        "longitude": -122.6765458,
+        "name": "Kelly's Olympian"
+      }
+    },
+    {
+      "categories": [
         "arts"
       ],
       "id": "dopdx:18100560",
@@ -8335,36 +8365,6 @@
         "latitude": 45.5262542,
         "longitude": -122.634665,
         "name": "Laurelthirst Public House"
-      }
-    },
-    {
-      "categories": [
-        "music"
-      ],
-      "id": "dopdx:18209517",
-      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36065051/55004ea2-73ea-4e53-bed4-fd211a08c84d.jpg",
-      "is_all_day": false,
-      "listing_url": "https://dopdx.com/events/2026/12/26/the-funky-buck-tickets",
-      "price": {
-        "currency": "USD",
-        "is_free": true,
-        "max": 0.0,
-        "min": 0.0
-      },
-      "source": {
-        "id": "dopdx",
-        "name": "DoPDX",
-        "url": "https://dopdx.com"
-      },
-      "start_at": "2026-12-26T21:00:00-08:00",
-      "summary": "DJ FOUNTAINE The Funky Buck with DJ Fountaine at Kelly’s Olympian, December 26 from 9 PM till late. Free admission.",
-      "title": "The Funky Buck",
-      "venue": {
-        "address": "426 SW Washington St",
-        "city": "Portland",
-        "latitude": 45.5199352,
-        "longitude": -122.6765458,
-        "name": "Kelly's Olympian"
       }
     },
     {
@@ -13044,7 +13044,7 @@
       }
     }
   ],
-  "generated_at": "2026-12-19T02:33:15+00:00",
+  "generated_at": "2026-12-19T08:30:24+00:00",
   "source_id": "dopdx",
   "status": "ok"
 }
