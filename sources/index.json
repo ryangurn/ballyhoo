@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19T08:40:22+00:00",
+  "generated_at": "2026-12-19T10:40:29+00:00",
   "sources": [
     {
       "event_count": 20,
-      "last_run_at": "2026-12-19T04:57:18+00:00",
+      "last_run_at": "2026-12-19T10:39:35+00:00",
       "source_id": "calagator",
       "status": "ok",
       "url": "sources/calagator.json"
@@ -82,7 +82,7 @@
       "event_count": 17,
       "last_run_at": "2026-12-19T03:44:28+00:00",
       "source_id": "vancouver_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/vancouver_farmers_market.json"
     },
     {
