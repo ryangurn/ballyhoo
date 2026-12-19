@@ -49,46 +49,6 @@
       "venue": "Arlene Schnitzer Concert Hall"
     },
     {
-      "dropped": "dopdx:17612623",
-      "kept": "ticketmaster:vvG1HZ_2m_6ECN",
-      "start_at": "2026-12-18T19:00:00-08:00",
-      "title_dropped": "Winterhawks vs. Tri-City Americans",
-      "title_kept": "Portland Winterhawks vs Tri-City Americans",
-      "venue": "Veterans Memorial Coliseum"
-    },
-    {
-      "dropped": "dopdx:17387409",
-      "kept": "ticketmaster:Z7r9jZ1AAZYvP",
-      "start_at": "2026-12-18T19:30:00-08:00",
-      "title_dropped": "Annie",
-      "title_kept": "Annie (Touring)",
-      "venue": "Winningstad Theatre"
-    },
-    {
-      "dropped": "dopdx:18028461",
-      "kept": "ticketmaster:rZ7HnEZ1AfC9xf",
-      "start_at": "2026-12-18T20:00:00-08:00",
-      "title_dropped": "Cyrus Nabipoor's Crescent City Christmas Card",
-      "title_kept": "Cyrus Nabipoor's Crescent City Christmas Card",
-      "venue": "Jack London Revue"
-    },
-    {
-      "dropped": "dopdx:18173269",
-      "kept": "ticketmaster:rZ7HnEZ1A4eeZd",
-      "start_at": "2026-12-18T20:30:00-08:00",
-      "title_dropped": "Tribute night to Pixies, The Clash, Interpol",
-      "title_kept": "THE PRIXIES (Pixies tribuite) with Radio Clash (The Clash tribute) & The Bright Lights (Interpol tribute)",
-      "venue": "Dante's"
-    },
-    {
-      "dropped": "dopdx:17339156",
-      "kept": "ticketmaster:rZ7HnEZ1Af03Qd",
-      "start_at": "2026-12-18T23:55:00-08:00",
-      "title_dropped": "Hotwax Disco~Glam~Metal~Punk~Hiphop",
-      "title_kept": "HOTWAX disco~glam~metal~punk~hiphop",
-      "venue": "Dante's"
-    },
-    {
       "dropped": "willamette_week:18760049@2026-12-19T09:00",
       "kept": "portland_farmers_market:psu-farmers-market-2026-2@2026-12-19",
       "start_at": "2026-12-19T09:00:00-08:00",
@@ -935,6 +895,14 @@
       "title_dropped": "Portland Spirit Christmas Day Cruise",
       "title_kept": "Christmas Day Cruise",
       "venue": "Salmon Springs Dock"
+    },
+    {
+      "dropped": "willamette_week:20423888@2026-12-25T18:30",
+      "kept": "dopdx:18069836",
+      "start_at": "2026-12-25T18:30:00-08:00",
+      "title_dropped": "Can Can's 'Twas the Night Before Nutcracker",
+      "title_kept": "Can Can's 'Twas the Night Before Nutcracker",
+      "venue": "Can Can's Paris Theatre"
     },
     {
       "dropped": "dopdx:18100799",
@@ -2145,9 +2113,9 @@
       "venue": "Showdown Saloon"
     }
   ],
-  "event_count": 3673,
-  "floor_check": "3673 events against a 3787-event baseline",
-  "generated_at": "2026-12-19T02:24:13+00:00",
+  "event_count": 3608,
+  "floor_check": "3608 events against a 3787-event baseline",
+  "generated_at": "2026-12-19T02:38:37+00:00",
   "problems": [],
   "sources": [
     "calagator",
