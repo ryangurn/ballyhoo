@@ -1118,6 +1118,35 @@
     },
     {
       "categories": [
+        "arts"
+      ],
+      "end_at": "2026-12-19T12:00:00-08:00",
+      "id": "willamette_week:20678480@2026-12-19T10:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/d57669da-8c51-417f-9f2c-4eb4b6c06c60.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/events/1882216429785248/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-19T10:00:00-08:00",
+      "summary": "Presented by David Morgan & Abby Braithwaite, owners Plas Newyyd Farm \\(pnfarm.com\\) \\NatureScaping members free; $15.00 \\(\\+ tax\\) for non-members.\\ \\Registration required at: marlene52ns@gmail.com or call 360-737-1160.\\ If you are not already familiar with Plas Newyyd Farm in Ridgefield, here is your chance. Join David Morgan & Abby Braithwaite for conversations ranging from agroforestry and conservation district partnerships to basket weaving and poetry. The farm was certified as a mitigation and conservation bank this August. Abby brings the local creative community to the farm to help tell the story of a changing landscape as the environmental restoration takes place in the coming years. See how you can adapt some of these practices onto your property.",
+      "title": "The Day the Cows Ate the Willow: A story at the intersection of farming, conservation and the arts",
+      "venue": {
+        "address": "11104 NE 149th St",
+        "city": "Brush Prairie",
+        "latitude": 45.730334,
+        "longitude": -122.560884,
+        "name": "CASEE Center, Building B, Room 205"
+      }
+    },
+    {
+      "categories": [
         "market"
       ],
       "end_at": "2026-12-19T14:00:00-08:00",
@@ -1174,35 +1203,6 @@
         "latitude": 45.518532,
         "longitude": -123.114236,
         "name": "Waltz Brewing"
-      }
-    },
-    {
-      "categories": [
-        "arts"
-      ],
-      "end_at": "2026-12-19T12:00:00-08:00",
-      "id": "willamette_week:20678480@2026-12-19T10:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/55bb5b5e-1382-4f3c-9091-88f1304e5bd3.large.png",
-      "is_all_day": false,
-      "listing_url": "https://www.facebook.com/events/1882216429785248/",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-19T10:00:00-08:00",
-      "summary": "Presented by David Morgan & Abby Braithwaite, owners Plas Newyyd Farm \\(pnfarm.com\\) \\NatureScaping members free; $15.00 \\(\\+ tax\\) for non-members.\\ \\Registration required at: marlene52ns@gmail.com or call 360-737-1160.\\ If you are not already familiar with Plas Newyyd Farm in Ridgefield, here is your chance. Join David Morgan & Abby Braithwaite for conversations ranging from agroforestry and conservation district partnerships to basket weaving and poetry. The farm was certified as a mitigation and conservation bank this August. Abby brings the local creative community to the farm to help tell the story of a changing landscape as the environmental restoration takes place in the coming years. See how you can adapt some of these practices onto your property.",
-      "title": "The Day the Cows Ate the Willow: A story at the intersection of farming, conservation and the arts",
-      "venue": {
-        "address": "11104 NE 149th St",
-        "city": "Brush Prairie",
-        "latitude": 45.730334,
-        "longitude": -122.560884,
-        "name": "CASEE Center, Building B, Room 205"
       }
     },
     {
@@ -44404,33 +44404,6 @@
     },
     {
       "categories": [
-        "arts"
-      ],
-      "id": "willamette_week:20680474@2026-12-30T18:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/knn9oULoSUONfECGiHziKg.large.png",
-      "is_all_day": false,
-      "listing_url": "https://truewestpresents.com/page/1",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-30T18:00:00-08:00",
-      "title": "Hear You Loud & Queer Holiday Comedy Show",
-      "venue": {
-        "address": "1300 SE Stark St #110",
-        "city": "Portland",
-        "latitude": 45.5192951113,
-        "longitude": -122.6524239779,
-        "name": "Revolution Hall"
-      }
-    },
-    {
-      "categories": [
         "community"
       ],
       "end_at": "2026-12-30T21:00:00-08:00",
@@ -44456,6 +44429,33 @@
         "latitude": 45.619046,
         "longitude": -122.547103,
         "name": "Vault 31 Bar"
+      }
+    },
+    {
+      "categories": [
+        "arts"
+      ],
+      "id": "willamette_week:20680474@2026-12-30T18:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/knn9oULoSUONfECGiHziKg.large.png",
+      "is_all_day": false,
+      "listing_url": "https://truewestpresents.com/page/1",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-30T18:00:00-08:00",
+      "title": "Hear You Loud & Queer Holiday Comedy Show",
+      "venue": {
+        "address": "1300 SE Stark St #110",
+        "city": "Portland",
+        "latitude": 45.5192951113,
+        "longitude": -122.6524239779,
+        "name": "Revolution Hall"
       }
     },
     {
@@ -46378,35 +46378,6 @@
     },
     {
       "categories": [
-        "outdoors"
-      ],
-      "end_at": "2026-12-31T12:30:00-08:00",
-      "id": "willamette_week:20680483@2026-12-31T10:30",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/6570d64a-ffd8-4052-aeb1-d2a644974f99.large.png",
-      "is_all_day": false,
-      "listing_url": "https://www.tualatinhillsparks.org/calendar.aspx?view=list&CID=24",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-31T10:30:00-08:00",
-      "summary": "December 31, 2026 • 10:30 AM - 12:30 PM We're getti ng ready to ring in 2027, but who needs to stay up until midnight when you can celebrate with us at noon? Join us at Conestoga Recreation & Aquatic Center on December 31st from 10:30 AM - 12:30 PM for a FREE, family-friendly Noon Year's Eve celebration! Think festive crafts, fun activities, a photo wall, dancing, balloons, and a sparkling apple juice toast right at noon! https://www.tualatinhillsparks.org/calendar.aspx?EID=28325",
-      "title": "Noon Year's Eve",
-      "venue": {
-        "address": "9985 SW 125th Avenue",
-        "city": "Beaverton",
-        "latitude": 45.448605,
-        "longitude": -122.806277,
-        "name": "Conestoga Recreation & Aquatic Center"
-      }
-    },
-    {
-      "categories": [
         "tech"
       ],
       "end_at": "2026-12-31T11:30:00-08:00",
@@ -46432,6 +46403,35 @@
         "latitude": 45.6888,
         "longitude": -122.53026,
         "name": "Otis Orchards"
+      }
+    },
+    {
+      "categories": [
+        "outdoors"
+      ],
+      "end_at": "2026-12-31T12:30:00-08:00",
+      "id": "willamette_week:20680483@2026-12-31T10:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/6570d64a-ffd8-4052-aeb1-d2a644974f99.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.tualatinhillsparks.org/calendar.aspx?view=list&CID=24",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-31T10:30:00-08:00",
+      "summary": "December 31, 2026 • 10:30 AM - 12:30 PM We're getti ng ready to ring in 2027, but who needs to stay up until midnight when you can celebrate with us at noon? Join us at Conestoga Recreation & Aquatic Center on December 31st from 10:30 AM - 12:30 PM for a FREE, family-friendly Noon Year's Eve celebration! Think festive crafts, fun activities, a photo wall, dancing, balloons, and a sparkling apple juice toast right at noon! https://www.tualatinhillsparks.org/calendar.aspx?EID=28325",
+      "title": "Noon Year's Eve",
+      "venue": {
+        "address": "9985 SW 125th Avenue",
+        "city": "Beaverton",
+        "latitude": 45.448605,
+        "longitude": -122.806277,
+        "name": "Conestoga Recreation & Aquatic Center"
       }
     },
     {
@@ -59833,6 +59833,35 @@
     },
     {
       "categories": [
+        "community"
+      ],
+      "end_at": "2027-01-06T21:00:00-08:00",
+      "id": "willamette_week:18146620@2027-01-06T18:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/9fe41d13-ca65-4d23-8ff6-bfed718324b6.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.meetup.com/tabletop-and-taps/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-06T18:00:00-08:00",
+      "summary": "Open table gaming hosted by Tabletop and Taps meetup.",
+      "title": "Tabletop and Taps",
+      "venue": {
+        "address": "316 SE 123rd Ave D4",
+        "city": "Vancouver",
+        "latitude": 45.619046,
+        "longitude": -122.547103,
+        "name": "Vault 31 Bar"
+      }
+    },
+    {
+      "categories": [
         "arts"
       ],
       "end_at": "2027-01-06T19:30:00-08:00",
@@ -59860,35 +59889,6 @@
         "latitude": 45.502488,
         "longitude": -122.656427,
         "name": "Past Lives Makerspace"
-      }
-    },
-    {
-      "categories": [
-        "community"
-      ],
-      "end_at": "2027-01-06T21:00:00-08:00",
-      "id": "willamette_week:18146620@2027-01-06T18:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/9fe41d13-ca65-4d23-8ff6-bfed718324b6.large.png",
-      "is_all_day": false,
-      "listing_url": "https://www.meetup.com/tabletop-and-taps/",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2027-01-06T18:00:00-08:00",
-      "summary": "Open table gaming hosted by Tabletop and Taps meetup.",
-      "title": "Tabletop and Taps",
-      "venue": {
-        "address": "316 SE 123rd Ave D4",
-        "city": "Vancouver",
-        "latitude": 45.619046,
-        "longitude": -122.547103,
-        "name": "Vault 31 Bar"
       }
     },
     {
@@ -63868,6 +63868,34 @@
     },
     {
       "categories": [
+        "outdoors"
+      ],
+      "id": "willamette_week:20377061@2027-01-08T20:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/xvvNKpFJ1E6YujihKNr3Bw.large.png",
+      "is_all_day": false,
+      "listing_url": "https://omsi.edu/events/dark-side-of-the-moon-360-presented-by-worlds/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-08T20:30:00-08:00",
+      "summary": "A cosmic celebration of one of the greatest albums of all time",
+      "title": "The Dark Side of the Moon 360° Presented by WORLDS",
+      "venue": {
+        "address": "1945 SE Water Ave",
+        "city": "Portland",
+        "latitude": 45.508437953549475,
+        "longitude": -122.66602451429013,
+        "name": "OMSI"
+      }
+    },
+    {
+      "categories": [
         "music"
       ],
       "id": "willamette_week:20664910@2027-01-08T21:00",
@@ -65707,6 +65735,34 @@
         "latitude": 45.522007,
         "longitude": -123.108985,
         "name": "Stoller Center"
+      }
+    },
+    {
+      "categories": [
+        "outdoors"
+      ],
+      "id": "willamette_week:20377061@2027-01-09T17:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/xvvNKpFJ1E6YujihKNr3Bw.large.png",
+      "is_all_day": false,
+      "listing_url": "https://omsi.edu/events/dark-side-of-the-moon-360-presented-by-worlds/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-09T17:30:00-08:00",
+      "summary": "A cosmic celebration of one of the greatest albums of all time",
+      "title": "The Dark Side of the Moon 360° Presented by WORLDS",
+      "venue": {
+        "address": "1945 SE Water Ave",
+        "city": "Portland",
+        "latitude": 45.508437953549475,
+        "longitude": -122.66602451429013,
+        "name": "OMSI"
       }
     },
     {
@@ -71174,6 +71230,34 @@
       "categories": [
         "tech"
       ],
+      "id": "willamette_week:20498710@2027-01-12T21:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/1a64991c-f1f6-45d7-8546-9a2083bb2a95.large.png",
+      "is_all_day": false,
+      "listing_url": "https://omsi.edu/events/educated-guess-winter-solstice/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-12T21:00:00-08:00",
+      "summary": "Join us in the museum's restaurant, Theory Opens a new window, from 6:30 to 8:30 pm to flaunt your knowledge of factoids, hang with like-minded trivia nerds, and win awesome prizes.This month, questions will be focused on the Winter Solstice, with topics including astronomical aspects of seasons, cold weather science, winter cultural practices, and more.",
+      "title": "Educated Guess: Winter Solstice",
+      "venue": {
+        "address": "1945 SE Water Ave",
+        "city": "Portland",
+        "latitude": 45.508437953549475,
+        "longitude": -122.66602451429013,
+        "name": "OMSI"
+      }
+    },
+    {
+      "categories": [
+        "tech"
+      ],
       "id": "willamette_week:20526753@2027-01-12T21:00",
       "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/oQWuu7LkQEy9y3c0S8v-xg.large.png",
       "is_all_day": false,
@@ -71944,6 +72028,35 @@
     },
     {
       "categories": [
+        "community"
+      ],
+      "end_at": "2027-01-13T21:00:00-08:00",
+      "id": "willamette_week:18146620@2027-01-13T18:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/9fe41d13-ca65-4d23-8ff6-bfed718324b6.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.meetup.com/tabletop-and-taps/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-13T18:00:00-08:00",
+      "summary": "Open table gaming hosted by Tabletop and Taps meetup.",
+      "title": "Tabletop and Taps",
+      "venue": {
+        "address": "316 SE 123rd Ave D4",
+        "city": "Vancouver",
+        "latitude": 45.619046,
+        "longitude": -122.547103,
+        "name": "Vault 31 Bar"
+      }
+    },
+    {
+      "categories": [
         "arts"
       ],
       "id": "willamette_week:20680479@2027-01-13T18:00",
@@ -72058,35 +72171,6 @@
         "latitude": 45.458638,
         "longitude": -122.58101,
         "name": "Barnes & Noble"
-      }
-    },
-    {
-      "categories": [
-        "community"
-      ],
-      "end_at": "2027-01-13T21:00:00-08:00",
-      "id": "willamette_week:18146620@2027-01-13T18:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/9fe41d13-ca65-4d23-8ff6-bfed718324b6.large.png",
-      "is_all_day": false,
-      "listing_url": "https://www.meetup.com/tabletop-and-taps/",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2027-01-13T18:00:00-08:00",
-      "summary": "Open table gaming hosted by Tabletop and Taps meetup.",
-      "title": "Tabletop and Taps",
-      "venue": {
-        "address": "316 SE 123rd Ave D4",
-        "city": "Vancouver",
-        "latitude": 45.619046,
-        "longitude": -122.547103,
-        "name": "Vault 31 Bar"
       }
     },
     {
@@ -106362,5 +106446,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-19T12:39:08+00:00"
+  "generated_at": "2026-12-19T13:20:11+00:00"
 }
