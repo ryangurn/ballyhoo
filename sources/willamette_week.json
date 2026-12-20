@@ -13060,6 +13060,38 @@
     },
     {
       "categories": [
+        "music"
+      ],
+      "end_at": "2026-12-23T21:30:00-08:00",
+      "id": "willamette_week:20463353@2026-12-23T19:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/2AUuOyPFmU6ktVoT8hR7fg.large.jpg",
+      "is_all_day": false,
+      "listing_url": "https://albertarosetheatre.com/event/ben-rices-christmas-guitar-summit/alberta-rose-theatre/portland-oregon/",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 35.25,
+        "min": 35.25
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-23T19:30:00-08:00",
+      "summary": "Ben Rice is getting a few friends together for a special holiday hang on December 23rd at Alberta Rose — and they’re bringing out the guitars and our favorite Christmas tunes! There’s a killer crew lined up: Ty Curtis, Brandon Logan, Jake Blair, and—because where would Santa be without his reindeer?—The PDX Hustle will be there pulling the tug-of-war on the reins too. It’s gonna be a joyful, guitar-slingin’, holiday-ringin’ night. Come hang with us!",
+      "ticket_url": "https://www.etix.com/ticket/p/31927477/ben-rices-christmas-guitar-summit-portland-alberta-rose-theatre?partner_id=100",
+      "title": "Ben Rice's Christmas Guitar Summit",
+      "venue": {
+        "address": "3000 NE Alberta St",
+        "city": "Portland",
+        "latitude": 45.5588302612,
+        "longitude": -122.634552002,
+        "name": "Alberta Rose Theatre"
+      }
+    },
+    {
+      "categories": [
         "market"
       ],
       "id": "willamette_week:20169134@2026-12-23T19:30",
@@ -62259,7 +62291,7 @@
       }
     }
   ],
-  "generated_at": "2026-12-20T01:03:18+00:00",
+  "generated_at": "2026-12-20T06:29:21+00:00",
   "source_id": "willamette_week",
   "status": "ok"
 }
