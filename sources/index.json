@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T22:50:07+00:00",
+  "generated_at": "2026-12-20T23:24:48+00:00",
   "sources": [
     {
       "event_count": 20,
-      "last_run_at": "2026-12-20T19:15:28+00:00",
+      "last_run_at": "2026-12-20T23:24:00+00:00",
       "source_id": "calagator",
       "status": "ok",
       "url": "sources/calagator.json"
@@ -61,7 +61,7 @@
       "event_count": 14,
       "last_run_at": "2026-12-20T17:13:22+00:00",
       "source_id": "portland_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/portland_farmers_market.json"
     },
     {
