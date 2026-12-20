@@ -49,46 +49,6 @@
       "venue": "Arlene Schnitzer Concert Hall"
     },
     {
-      "dropped": "dopdx:17262354",
-      "kept": "ticketmaster:Z7r9jZ1A7J38-",
-      "start_at": "2026-12-19T19:30:00-08:00",
-      "title_dropped": "Home Alone in Concert",
-      "title_kept": "Oregon Symphony w/ Home Alone in Concert",
-      "venue": "Arlene Schnitzer Concert Hall"
-    },
-    {
-      "dropped": "obt:859",
-      "kept": "ticketmaster:Z7r9jZ1AAAkPU",
-      "start_at": "2026-12-19T19:30:00-08:00",
-      "title_dropped": "George Balanchine's The Nutcracker",
-      "title_kept": "Oregon Ballet w/ George Balanchine's The Nutcracker",
-      "venue": "Keller Auditorium"
-    },
-    {
-      "dropped": "obt:859",
-      "kept": "ticketmaster:Z7r9jZ1AAvzFZ",
-      "start_at": "2026-12-19T19:30:00-08:00",
-      "title_dropped": "George Balanchine's The Nutcracker",
-      "title_kept": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
-      "venue": "Keller Auditorium"
-    },
-    {
-      "dropped": "dopdx:17954730",
-      "kept": "ticketmaster:rZ7HnEZ1Afuw_7",
-      "start_at": "2026-12-19T20:00:00-08:00",
-      "title_dropped": "Lilla's Soulful Christmas",
-      "title_kept": "LILLA'S SOULFUL CHRISTMAS with Peter Dammann",
-      "venue": "Jack London Revue"
-    },
-    {
-      "dropped": "dopdx:17651272",
-      "kept": "ticketmaster:rZ7HnEZ1Afa9A7",
-      "start_at": "2026-12-19T21:00:00-08:00",
-      "title_dropped": "Magenta Wave with Guests",
-      "title_kept": "MAGENTA WAVE with Marble",
-      "venue": "Dante's"
-    },
-    {
       "dropped": "willamette_week:17670892@2026-12-20T09:00",
       "kept": "neighborhood_markets:hillsdale@2026-12-20",
       "start_at": "2026-12-20T09:00:00-08:00",
@@ -1225,6 +1185,22 @@
       "venue": "Jack London Revue"
     },
     {
+      "dropped": "obt:859",
+      "kept": "ticketmaster:Z7r9jZ1AAAkPU",
+      "start_at": "2026-12-19T19:30:00-08:00",
+      "title_dropped": "George Balanchine's The Nutcracker",
+      "title_kept": "Oregon Ballet w/ George Balanchine's The Nutcracker",
+      "venue": "Keller Auditorium"
+    },
+    {
+      "dropped": "obt:859",
+      "kept": "ticketmaster:Z7r9jZ1AAvzFZ",
+      "start_at": "2026-12-19T19:30:00-08:00",
+      "title_dropped": "George Balanchine's The Nutcracker",
+      "title_kept": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
+      "venue": "Keller Auditorium"
+    },
+    {
       "dropped": "obt:831",
       "kept": "ticketmaster:Z7r9jZ1AA7Vvf",
       "start_at": "2027-02-13T14:00:00-08:00",
@@ -1865,9 +1841,9 @@
       "venue": "Dante's"
     }
   ],
-  "event_count": 3502,
-  "floor_check": "3502 events against a 3652-event baseline",
-  "generated_at": "2026-12-20T01:14:28+00:00",
+  "event_count": 3431,
+  "floor_check": "3431 events against a 3652-event baseline",
+  "generated_at": "2026-12-20T01:32:05+00:00",
   "problems": [],
   "sources": [
     "calagator",
