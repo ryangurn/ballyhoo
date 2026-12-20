@@ -73,22 +73,6 @@
       "venue": "Keller Auditorium"
     },
     {
-      "dropped": "dopdx:17555767",
-      "kept": "ticketmaster:Z7r9jZ1AAAkPM",
-      "start_at": "2026-12-20T14:00:00-08:00",
-      "title_dropped": "George Balanchine’s The Nutcracker® - Click for showtimes",
-      "title_kept": "Oregon Ballet w/ George Balanchine's The Nutcracker",
-      "venue": "Keller Auditorium"
-    },
-    {
-      "dropped": "dopdx:17555767",
-      "kept": "ticketmaster:Z7r9jZ1AAvzFv",
-      "start_at": "2026-12-20T14:00:00-08:00",
-      "title_dropped": "George Balanchine’s The Nutcracker® - Click for showtimes",
-      "title_kept": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
-      "venue": "Keller Auditorium"
-    },
-    {
       "dropped": "willamette_week:20019942@2026-12-20T14:00",
       "kept": "dopdx:17555767",
       "start_at": "2026-12-20T14:00:00-08:00",
@@ -97,28 +81,12 @@
       "venue": "Keller Auditorium"
     },
     {
-      "dropped": "dopdx:17262355",
-      "kept": "ticketmaster:Z7r9jZ1A7J38x",
-      "start_at": "2026-12-20T14:00:00-08:00",
-      "title_dropped": "Home Alone in Concert",
-      "title_kept": "Oregon Symphony w/ Home Alone in Concert",
-      "venue": "Arlene Schnitzer Concert Hall"
-    },
-    {
       "dropped": "willamette_week:18235589@2026-12-20T14:00",
       "kept": "dopdx:17262355",
       "start_at": "2026-12-20T14:00:00-08:00",
       "title_dropped": "Home Alone in Concert",
       "title_kept": "Home Alone in Concert",
       "venue": "Arlene Schnitzer Concert Hall"
-    },
-    {
-      "dropped": "dopdx:17387411",
-      "kept": "ticketmaster:Z7r9jZ1AAvApF",
-      "start_at": "2026-12-20T14:00:00-08:00",
-      "title_dropped": "Annie",
-      "title_kept": "Annie (Touring)",
-      "venue": "Winningstad Theatre"
     },
     {
       "dropped": "willamette_week:19736231@2026-12-20T14:00",
@@ -135,14 +103,6 @@
       "title_dropped": "Die Hard at Funhouse Lounge",
       "title_kept": "Die Hard at Funhouse Lounge",
       "venue": "Funhouse Lounge"
-    },
-    {
-      "dropped": "willamette_week:20169134@2026-12-20T14:00",
-      "kept": "ticketmaster:Z7r9jZ1AAvb34",
-      "start_at": "2026-12-20T14:00:00-08:00",
-      "title_dropped": "Little Shop of Horrors",
-      "title_kept": "Little Shop of Horrors",
-      "venue": "Portland Center Stage"
     },
     {
       "dropped": "willamette_week:20440640@2026-12-20T18:00",
@@ -1833,9 +1793,9 @@
       "venue": "Dante's"
     }
   ],
-  "event_count": 3428,
-  "floor_check": "3428 events against a 3428-event baseline",
-  "generated_at": "2026-12-20T23:24:48+00:00",
+  "event_count": 3427,
+  "floor_check": "3427 events against a 3428-event baseline",
+  "generated_at": "2026-12-20T23:29:40+00:00",
   "problems": [],
   "sources": [
     "calagator",
