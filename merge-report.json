@@ -1,6 +1,14 @@
 {
   "duplicates_merged": [
     {
+      "dropped": "willamette_week:20712159@2026-12-21T17:30",
+      "kept": "calagator:1250482809",
+      "start_at": "2026-12-21T17:30:00-08:00",
+      "title_dropped": "Year-end accessibility social",
+      "title_kept": "Portland Accessibility and User Experience Meetup (PDX A11Y UX) - Year-end accessibility social",
+      "venue": "The Zipper"
+    },
+    {
       "dropped": "obt:864",
       "kept": "dopdx:17555769",
       "start_at": "2026-12-22T14:00:00-08:00",
@@ -1825,9 +1833,9 @@
       "venue": "Dante's"
     }
   ],
-  "event_count": 3418,
-  "floor_check": "3418 events against a 3431-event baseline",
-  "generated_at": "2026-12-20T13:00:26+00:00",
+  "event_count": 3428,
+  "floor_check": "3428 events against a 3431-event baseline",
+  "generated_at": "2026-12-20T13:29:15+00:00",
   "problems": [],
   "sources": [
     "calagator",
