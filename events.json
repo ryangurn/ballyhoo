@@ -6382,6 +6382,34 @@
     },
     {
       "categories": [
+        "music"
+      ],
+      "id": "dopdx:18212426",
+      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36078385/c34e8450-a95c-4035-aed3-bce4a5471448.jpg",
+      "is_all_day": false,
+      "listing_url": "https://dopdx.com/events/2026/12/22/twilight-open-mic-comedy-night-hosted-by-jess-bushnell-tickets",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "dopdx",
+        "name": "DoPDX",
+        "url": "https://dopdx.com"
+      },
+      "start_at": "2026-12-22T19:00:00-08:00",
+      "summary": "Time: 7:00pm Day: Tuesday Doors: 6:00pm Ages: 21+ Ages",
+      "title": "Twilight Open Mic Comedy Night!-Hosted by Jess Bushnell",
+      "venue": {
+        "address": "832 SE Grand Ave",
+        "city": "Portland",
+        "latitude": 45.516667,
+        "longitude": -122.660499,
+        "name": "Twilight Cafe And Bar"
+      }
+    },
+    {
+      "categories": [
         "sports"
       ],
       "end_at": "2026-12-22T21:00:00-08:00",
@@ -33376,6 +33404,37 @@
       "title": "Drag in the New Year with Never Come Down, Tradwife Stringband, Silk & Steel",
       "venue": {
         "name": "Trout Lake Hall"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "end_at": "2027-01-01T20:00:00-08:00",
+      "id": "dopdx:18218267",
+      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36102959/69e93e9e-7691-4307-b627-a35aba71b895.png",
+      "is_all_day": false,
+      "listing_url": "https://dopdx.com/events/2026/12/31/new-years-sleaze-w-the-stronks-pacific-monkeys-lsd-sound-system-tickets",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 30.0,
+        "min": 30.0
+      },
+      "source": {
+        "id": "dopdx",
+        "name": "DoPDX",
+        "url": "https://dopdx.com"
+      },
+      "start_at": "2026-12-31T20:00:00-08:00",
+      "summary": "GET TICKETS HERE! MAIN FLOOR: INDIE MUSIC VIDEO DANCE PARTY UPSTAIRS: LIVE MUSIC WITH THE STRONKS (PORTLANDS TRIBUTE TO THE STROKES) + PACIFIC MONKEYS AND LSD SOUNDSYSTEM 2 FLOORS $30 ALL NIGHT BUY AHEAD OF TIME !",
+      "title": "New Years Sleaze w/ The Stronks + Pacific Monkeys + LSD Sound System",
+      "venue": {
+        "address": "727 SE Grand Ave",
+        "city": "Portland",
+        "latitude": 45.517495,
+        "longitude": -122.660993,
+        "name": "Swan Dive"
       }
     },
     {
@@ -95575,5 +95634,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-21T19:27:36+00:00"
+  "generated_at": "2026-12-21T19:59:47+00:00"
 }
