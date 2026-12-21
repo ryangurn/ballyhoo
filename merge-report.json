@@ -57,38 +57,6 @@
       "venue": "Arlene Schnitzer Concert Hall"
     },
     {
-      "dropped": "obt:861",
-      "kept": "ticketmaster:Z7r9jZ1AAAkPz",
-      "start_at": "2026-12-20T19:30:00-08:00",
-      "title_dropped": "George Balanchine's The Nutcracker",
-      "title_kept": "Oregon Ballet w/ George Balanchine's The Nutcracker",
-      "venue": "Keller Auditorium"
-    },
-    {
-      "dropped": "obt:861",
-      "kept": "ticketmaster:Z7r9jZ1AAvzFA",
-      "start_at": "2026-12-20T19:30:00-08:00",
-      "title_dropped": "George Balanchine's The Nutcracker",
-      "title_kept": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
-      "venue": "Keller Auditorium"
-    },
-    {
-      "dropped": "dopdx:18112061",
-      "kept": "ticketmaster:rZ7HnEZ1A4vbOK",
-      "start_at": "2026-12-20T20:00:00-08:00",
-      "title_dropped": "The Sam Harris Band Performing Charlie Brown Christmas, and more",
-      "title_kept": "The Sam Harris Band Performing Charlie Brown Christmas, and more",
-      "venue": "Jack London Revue"
-    },
-    {
-      "dropped": "dopdx:17918392",
-      "kept": "ticketmaster:rZ7HnEZ1AfFY-f",
-      "start_at": "2026-12-20T22:00:00-08:00",
-      "title_dropped": "Sinferno Cabaret",
-      "title_kept": "SINFERNO CABARET",
-      "venue": "Dante's"
-    },
-    {
       "dropped": "obt:862",
       "kept": "dopdx:17555768",
       "start_at": "2026-12-21T14:00:00-08:00",
@@ -479,6 +447,14 @@
       "title_dropped": "JT Wise Band",
       "title_kept": "Jt Wise Band Plays Dead",
       "venue": "Alberta Street Pub"
+    },
+    {
+      "dropped": "willamette_week:20715041@2026-12-26T17:00",
+      "kept": "dopdx:18218196",
+      "start_at": "2026-12-26T17:00:00-08:00",
+      "title_dropped": "DEFIANT JOY: Cozy, Chaotic, Cute Comedy",
+      "title_kept": "DEFIANT JOY: Cozy, Chaotic, Cute Comedy",
+      "venue": "Covert Cafe"
     },
     {
       "dropped": "willamette_week:20589011@2026-12-26T19:00",
@@ -999,6 +975,22 @@
       "title_dropped": "STORYVILLE CONFIDENTIAL \"EAST COAST\" NYE",
       "title_kept": "Storyville Confidential \"West Coast\" Nye",
       "venue": "Jack London Revue"
+    },
+    {
+      "dropped": "obt:861",
+      "kept": "ticketmaster:Z7r9jZ1AAAkPz",
+      "start_at": "2026-12-20T19:30:00-08:00",
+      "title_dropped": "George Balanchine's The Nutcracker",
+      "title_kept": "Oregon Ballet w/ George Balanchine's The Nutcracker",
+      "venue": "Keller Auditorium"
+    },
+    {
+      "dropped": "obt:861",
+      "kept": "ticketmaster:Z7r9jZ1AAvzFA",
+      "start_at": "2026-12-20T19:30:00-08:00",
+      "title_dropped": "George Balanchine's The Nutcracker",
+      "title_kept": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
+      "venue": "Keller Auditorium"
     },
     {
       "dropped": "obt:831",
@@ -1681,9 +1673,9 @@
       "venue": "Showdown Saloon"
     }
   ],
-  "event_count": 3331,
-  "floor_check": "3331 events against a 3427-event baseline",
-  "generated_at": "2026-12-21T02:24:09+00:00",
+  "event_count": 3276,
+  "floor_check": "3276 events against a 3427-event baseline",
+  "generated_at": "2026-12-21T02:37:49+00:00",
   "problems": [],
   "sources": [
     "calagator",
