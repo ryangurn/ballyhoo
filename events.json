@@ -1132,6 +1132,43 @@
     },
     {
       "categories": [
+        "arts"
+      ],
+      "id": "dopdx:17555768",
+      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/33072784/796c72ef-6da1-453f-855f-f06cc20522e8.png",
+      "is_all_day": false,
+      "listing_url": "https://dopdx.com/events/2026/12/21/george-balanchine-s-the-nutcracker-click-for-showtimes-tickets",
+      "merged_sources": [
+        "dopdx",
+        "obt",
+        "willamette_week"
+      ],
+      "organizer": "Presented by Oregon Ballet Theatre",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 75.0,
+        "min": 75.0
+      },
+      "source": {
+        "id": "dopdx",
+        "name": "DoPDX",
+        "url": "https://dopdx.com"
+      },
+      "start_at": "2026-12-21T14:00:00-08:00",
+      "summary": "Showtimes: 2:00 PM, 7:30 PM Twirl Into the Holidays A sparkling winter tale set to Tchaikovsky’s festive score. When Marie’s mysterious godfather gives her a magical Nutcracker that comes to life, Marie and her Nutcracker Prince set off on an unforgettable Christmas Eve adventure to the Land of Sweets. All performances of George Balanchine’s The Nutcracker® feature the OBT Orchestra. Live music presented by Internetworks Oregon Ballet Theatre also offers a sensory-friendly performance of Dominic Walsh’s Storybook Nutcracker, designed for families with young children and the neurodiverse community.",
+      "ticket_url": "https://my.obt.org/817/862",
+      "title": "George Balanchine’s The Nutcracker® - Click for showtimes",
+      "venue": {
+        "address": "222 SW Clay",
+        "city": "Portland",
+        "latitude": 45.5125091,
+        "longitude": -122.6782122,
+        "name": "Keller Auditorium"
+      }
+    },
+    {
+      "categories": [
         "film"
       ],
       "id": "dopdx:17980912",
@@ -1156,79 +1193,6 @@
         "latitude": 45.53543990000001,
         "longitude": -122.620608,
         "name": "Hollywood Theatre"
-      }
-    },
-    {
-      "categories": [
-        "arts"
-      ],
-      "id": "ticketmaster:Z7r9jZ1AAAkPy",
-      "image_url": "https://s1.ticketm.net/dam/a/0e4/5b63f812-b86e-4ca7-934e-fae39b27b0e4_1300491_RETINA_LANDSCAPE_16_9.jpg",
-      "is_all_day": false,
-      "listing_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAkPy",
-      "merged_sources": [
-        "dopdx",
-        "obt",
-        "ticketmaster"
-      ],
-      "organizer": "Presented by Oregon Ballet Theatre",
-      "price": {
-        "currency": "USD",
-        "is_free": false,
-        "max": 75.0,
-        "min": 75.0
-      },
-      "source": {
-        "id": "ticketmaster",
-        "name": "Ticketmaster",
-        "url": "https://www.ticketmaster.com"
-      },
-      "start_at": "2026-12-21T14:00:00-08:00",
-      "summary": "Showtimes: 2:00 PM, 7:30 PM Twirl Into the Holidays A sparkling winter tale set to Tchaikovsky’s festive score. When Marie’s mysterious godfather gives her a magical Nutcracker that comes to life, Marie and her Nutcracker Prince set off on an unforgettable Christmas Eve adventure to the Land of Sweets. All performances of George Balanchine’s The Nutcracker® feature the OBT Orchestra. Live music presented by Internetworks Oregon Ballet Theatre also offers a sensory-friendly performance of Dominic Walsh’s Storybook Nutcracker, designed for families with young children and the neurodiverse community.",
-      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAkPy",
-      "title": "Oregon Ballet w/ George Balanchine's The Nutcracker",
-      "venue": {
-        "address": "222 SW Clay St",
-        "city": "Portland",
-        "latitude": 45.497799,
-        "longitude": -122.693703,
-        "name": "Keller Auditorium"
-      }
-    },
-    {
-      "categories": [
-        "arts"
-      ],
-      "id": "ticketmaster:Z7r9jZ1AAvzFk",
-      "image_url": "https://s1.ticketm.net/dam/a/3da/37082eeb-0f73-4c40-a344-e344ac2063da_1569201_RETINA_LANDSCAPE_16_9.jpg",
-      "is_all_day": false,
-      "listing_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvzFk",
-      "merged_sources": [
-        "dopdx",
-        "ticketmaster"
-      ],
-      "organizer": "Presented by Oregon Ballet Theatre",
-      "price": {
-        "currency": "USD",
-        "is_free": false,
-        "max": 75.0,
-        "min": 75.0
-      },
-      "source": {
-        "id": "ticketmaster",
-        "name": "Ticketmaster",
-        "url": "https://www.ticketmaster.com"
-      },
-      "start_at": "2026-12-21T14:00:00-08:00",
-      "summary": "Showtimes: 2:00 PM, 7:30 PM Twirl Into the Holidays A sparkling winter tale set to Tchaikovsky’s festive score. When Marie’s mysterious godfather gives her a magical Nutcracker that comes to life, Marie and her Nutcracker Prince set off on an unforgettable Christmas Eve adventure to the Land of Sweets. All performances of George Balanchine’s The Nutcracker® feature the OBT Orchestra. Live music presented by Internetworks Oregon Ballet Theatre also offers a sensory-friendly performance of Dominic Walsh’s Storybook Nutcracker, designed for families with young children and the neurodiverse community.",
-      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvzFk",
-      "title": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
-      "venue": {
-        "address": "222 SW Clay St",
-        "city": "Portland",
-        "latitude": 45.497799,
-        "longitude": -122.693703,
-        "name": "Keller Auditorium"
       }
     },
     {
@@ -17867,7 +17831,7 @@
         "url": "https://www.ticketmaster.com"
       },
       "start_at": "2026-12-26T19:00:00-08:00",
-      "summary": "7-9pm Escape the fatigue of the Christmas season with a night of comedy, live music, & more! Notes on Seating: Open seating, may be limited or standing room only. First come, first seated. Open dance floor may obscure sightlines.",
+      "summary": "Holiday HangoverThe Holiday Hangover Doors: 7pm Event: 7pm >> Escape the fatigue of the Christmas season with a night of comedy, live music, & more! Notes on Seating: Open seating, may be limited or standing room only. First come, first seated. Open dance floor may obscure sightlines.",
       "ticket_url": "https://www.ticketweb.com/event/holiday-hangover-jack-london-revue-tickets/15087893",
       "title": "HOLIDAY HANGOVER",
       "venue": {
@@ -55623,40 +55587,6 @@
     },
     {
       "categories": [
-        "sports"
-      ],
-      "id": "ticketmaster:vvG1HZ_83q6IWb",
-      "image_url": "https://s1.ticketm.net/dam/e/935/2205eb5b-f9ab-41aa-b060-68cc359f5935_RETINA_LANDSCAPE_16_9.jpg",
-      "is_all_day": false,
-      "listing_url": "https://www.ticketmaster.com/portland-trail-blazers-vs-orlando-magic-portland-oregon-01-12-2027/event/0F0065049D1E8F58",
-      "merged_sources": [
-        "ticketmaster",
-        "willamette_week"
-      ],
-      "organizer": "NBA REGULAR SEASON",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "ticketmaster",
-        "name": "Ticketmaster",
-        "url": "https://www.ticketmaster.com"
-      },
-      "start_at": "2027-01-12T19:00:00-08:00",
-      "summary": "To ensure an expedited entry experience on the Rose Quarter campus we would suggest travelling without a bag whenever possible. Guests are permitted bags up to 10× 6× 2 in size and will require a secondary screening for further inspection in a designated bag line. Please anticipate additional wait times if bringing a bag. Medical and childcare exceptions are permitted and will be screened via x-ray at designated locations, but cannot exceed 14x14 x 6. Bag check will be available for a fee; however, checking prohibited items will be denied.",
-      "ticket_url": "https://www.ticketmaster.com/portland-trail-blazers-vs-orlando-magic-portland-oregon-01-12-2027/event/0F0065049D1E8F58",
-      "title": "Portland Trail Blazers vs. Orlando Magic",
-      "venue": {
-        "address": "One Center Court, Suite 100",
-        "city": "Portland",
-        "latitude": 45.53118896,
-        "longitude": -122.66645813,
-        "name": "Moda Center"
-      }
-    },
-    {
-      "categories": [
         "arts"
       ],
       "end_at": "2027-01-12T21:30:00-08:00",
@@ -55832,6 +55762,35 @@
         "latitude": 45.56200620371245,
         "longitude": -122.6737595545233,
         "name": "Polaris Hall"
+      }
+    },
+    {
+      "categories": [
+        "sports"
+      ],
+      "id": "willamette_week:19679627@2027-01-12T19:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/eQSDWFpc7kqnaoMjnoeKpg.large.png",
+      "is_all_day": false,
+      "listing_url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketmaster.com%252Fportland-trail-blazers-vs-orlando-magic-portland-oregon-01-12-2027%252Fevent%252F0F0065049D1E8F58%26utm_medium%3daffiliate",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-12T19:00:00-08:00",
+      "summary": "To align with the NBA Bag Policy and ensure an expedited entry experience on Rose Quarter campus, guests are permitted bags up to 10 x 6 x 2 in size. Guests will hold their bags throughout the security screening process, unless they are sent to secondary screening for further inspection. Medical and childcare exceptions are permitted and will be screened via x-ray at designated locations. Medical and childcare bags cannot exceed 14 x 14 x 6. Bag check will be available; however, we encourage guests to bring smaller bags \\(10 x 6 x 2\\) for a faster experience. Please note checking prohibited items will be denied.",
+      "ticket_url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketmaster.com%252Fportland-trail-blazers-vs-orlando-magic-portland-oregon-01-12-2027%252Fevent%252F0F0065049D1E8F58%26utm_medium%3daffiliate",
+      "title": "Portland Trail Blazers vs. Orlando Magic",
+      "venue": {
+        "address": "1 N Center Court St",
+        "city": "Portland",
+        "latitude": 45.5312576294,
+        "longitude": -122.6684036255,
+        "name": "Moda Center"
       }
     },
     {
@@ -56071,6 +56030,36 @@
         "latitude": 45.513155,
         "longitude": -122.683575,
         "name": "Lincoln Performance Hall - PSU"
+      }
+    },
+    {
+      "categories": [
+        "sports"
+      ],
+      "id": "ticketmaster:vvG1HZ_83q6IWb",
+      "image_url": "https://s1.ticketm.net/dam/e/935/2205eb5b-f9ab-41aa-b060-68cc359f5935_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketmaster.com/portland-trail-blazers-vs-orlando-magic-portland-oregon-01-12-2027/event/0F0065049D1E8F58",
+      "organizer": "NBA REGULAR SEASON",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-01-12T20:00:00-08:00",
+      "summary": "To ensure an expedited entry experience on the Rose Quarter campus we would suggest travelling without a bag whenever possible. Guests are permitted bags up to 10× 6× 2 in size and will require a secondary screening for further inspection in a designated bag line. Please anticipate additional wait times if bringing a bag. Medical and childcare exceptions are permitted and will be screened via x-ray at designated locations, but cannot exceed 14x14 x 6. Bag check will be available for a fee; however, checking prohibited items will be denied.",
+      "ticket_url": "https://www.ticketmaster.com/portland-trail-blazers-vs-orlando-magic-portland-oregon-01-12-2027/event/0F0065049D1E8F58",
+      "title": "Portland Trail Blazers vs. Orlando Magic",
+      "venue": {
+        "address": "One Center Court, Suite 100",
+        "city": "Portland",
+        "latitude": 45.53118896,
+        "longitude": -122.66645813,
+        "name": "Moda Center"
       }
     },
     {
@@ -66096,6 +66085,37 @@
       "categories": [
         "music"
       ],
+      "id": "ticketmaster:rZ7HnEZ1AfPw1K",
+      "image_url": "https://s1.ticketm.net/dam/c/797/5e693c26-2881-4776-8f0c-3aa94bfa3797_106511_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketweb.com/event/church-of-hive-star-theater-tickets/14972293",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 6.2,
+        "min": 6.2
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-01-17T21:00:00-08:00",
+      "summary": "CHURCH OF HIVEgothic - industrial - darkwave - dance party 9pm : $5 : 21+",
+      "ticket_url": "https://www.ticketweb.com/event/church-of-hive-star-theater-tickets/14972293",
+      "title": "CHURCH OF HIVE",
+      "venue": {
+        "address": "13 NW Sixth Avenue",
+        "city": "Portland",
+        "latitude": 45.523588,
+        "longitude": -122.676857,
+        "name": "Star Theater"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
       "id": "willamette_week:20428587@2027-01-17T21:00",
       "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/W0kd4eZsB0ivzp7T7b-_xQ.large.jpg",
       "is_all_day": false,
@@ -72103,7 +72123,7 @@
         "url": "https://www.ticketmaster.com"
       },
       "start_at": "2027-01-30T21:15:00-08:00",
-      "summary": "Skip the Line: 8:00pm Doors: 8:30pm Show: 9:15pm",
+      "summary": "EBK Young JocRanch Boyz Presents: EBK Young Joc Skip the Line: 8:00pm Doors: 8:30pm Show: 9:15pm",
       "ticket_url": "https://www.ticketweb.com/event/ebk-young-joc-star-theater-tickets/15069903",
       "title": "EBK YOUNG JOC",
       "venue": {
@@ -77155,7 +77175,7 @@
         "url": "https://www.ticketmaster.com"
       },
       "start_at": "2027-02-26T19:15:00-08:00",
-      "summary": "This event is 21 and over. Any ticket holder unable to present valid identification indicating that they are at least 21 years of age will not be admitted to this event, and will not be eligible for a refund.",
+      "summary": "Life of Agony",
       "ticket_url": "https://www.ticketweb.com/event/life-of-agony-performing-songs-star-theater-tickets/15085933",
       "title": "LIFE OF AGONY (performing songs from 'River Runs Red' & 'Ugly') with Murphy's Law & Guest",
       "venue": {
@@ -80600,6 +80620,35 @@
         "latitude": 45.497799,
         "longitude": -122.693703,
         "name": "Keller Auditorium"
+      }
+    },
+    {
+      "categories": [
+        "arts"
+      ],
+      "id": "ticketmaster:vvG1HZ__druJSt",
+      "image_url": "https://s1.ticketm.net/dam/a/ef1/d29fa1ff-2358-4c68-ab05-974d8d18eef1_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketmaster.com/the-price-is-right-live-on-ridgefield-washington-03-14-2027/event/0F006590DE366CE9",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-03-14T14:00:00-07:00",
+      "summary": "MUST BE 18 & OVER TO ATTEND. NO PROFESSIONAL PHOTOGRAPHY. NO AUDIO OR VIDEO RECORDING. BAGS MAY BE SUBJECT TO SECURITY CHECK.",
+      "ticket_url": "https://www.ticketmaster.com/the-price-is-right-live-on-ridgefield-washington-03-14-2027/event/0F006590DE366CE9",
+      "title": "The Price Is Right Live - On Stage 2PM Show",
+      "venue": {
+        "address": "1 Cowlitz Way",
+        "city": "Ridgefield",
+        "latitude": 45.853617,
+        "longitude": -122.707375,
+        "name": "Ilani Cowlitz Ballroom"
       }
     },
     {
@@ -85012,6 +85061,37 @@
         "latitude": 45.5303,
         "longitude": -122.684799,
         "name": "McMenamins Mission Theater"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "id": "ticketmaster:rZ7HnEZ1A47-fd",
+      "image_url": "https://s1.ticketm.net/dam/a/63d/974101e2-106d-446c-b1ea-d002e8abe63d_357401_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketweb.com/event/an-evening-with-ellis-paul-showdown-saloon-tickets/15121503",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 189.96,
+        "min": 35.46
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-04-15T20:00:00-07:00",
+      "summary": "This event is 21 and over. Any ticket holder unable to present valid identification indicating that they are at least 21 years of age will not be admitted to this event, and will not be eligible for a refund.",
+      "ticket_url": "https://www.ticketweb.com/event/an-evening-with-ellis-paul-showdown-saloon-tickets/15121503",
+      "title": "An Evening with Ellis Paul",
+      "venue": {
+        "address": "1195 SE Powell Blvd",
+        "city": "Portland",
+        "latitude": 45.50122605,
+        "longitude": -122.65284748,
+        "name": "Showdown Saloon"
       }
     },
     {
@@ -95634,5 +95714,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-21T22:31:58+00:00"
+  "generated_at": "2026-12-21T22:35:51+00:00"
 }

@@ -65,22 +65,6 @@
       "venue": "Keller Auditorium"
     },
     {
-      "dropped": "dopdx:17555768",
-      "kept": "ticketmaster:Z7r9jZ1AAAkPy",
-      "start_at": "2026-12-21T14:00:00-08:00",
-      "title_dropped": "George Balanchine’s The Nutcracker® - Click for showtimes",
-      "title_kept": "Oregon Ballet w/ George Balanchine's The Nutcracker",
-      "venue": "Keller Auditorium"
-    },
-    {
-      "dropped": "dopdx:17555768",
-      "kept": "ticketmaster:Z7r9jZ1AAvzFk",
-      "start_at": "2026-12-21T14:00:00-08:00",
-      "title_dropped": "George Balanchine’s The Nutcracker® - Click for showtimes",
-      "title_kept": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
-      "venue": "Keller Auditorium"
-    },
-    {
       "dropped": "willamette_week:20019942@2026-12-21T14:00",
       "kept": "dopdx:17555768",
       "start_at": "2026-12-21T14:00:00-08:00",
@@ -1409,14 +1393,6 @@
       "venue": "Showdown Saloon"
     },
     {
-      "dropped": "willamette_week:19679627@2027-01-12T19:00",
-      "kept": "ticketmaster:vvG1HZ_83q6IWb",
-      "start_at": "2027-01-12T19:00:00-08:00",
-      "title_dropped": "Portland Trail Blazers vs. Orlando Magic",
-      "title_kept": "Portland Trail Blazers vs. Orlando Magic",
-      "venue": "Moda Center"
-    },
-    {
       "dropped": "willamette_week:20095175@2027-01-12T19:30",
       "kept": "ticketmaster:rZ7HnEZ1Af8PJf",
       "start_at": "2027-01-12T19:30:00-08:00",
@@ -1665,9 +1641,9 @@
       "venue": "Showdown Saloon"
     }
   ],
-  "event_count": 3271,
-  "floor_check": "3271 events against a 3267-event baseline",
-  "generated_at": "2026-12-21T22:31:58+00:00",
+  "event_count": 3274,
+  "floor_check": "3274 events against a 3267-event baseline",
+  "generated_at": "2026-12-21T22:35:51+00:00",
   "problems": [],
   "sources": [
     "calagator",
