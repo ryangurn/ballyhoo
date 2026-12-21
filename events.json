@@ -54135,6 +54135,38 @@
     },
     {
       "categories": [
+        "outdoors"
+      ],
+      "end_at": "2027-01-11T20:30:00-08:00",
+      "id": "willamette_week:20709043@2027-01-11T19:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/viYo1G8Ne06cnlQ_QlwMoQ.large.jpg",
+      "is_all_day": false,
+      "listing_url": "https://worldforestry.org/event/forest-pub-january-2027/",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 20.0,
+        "min": 5.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-11T19:00:00-08:00",
+      "summary": "The world’s smallest species of elephant lives in one of the world’s most ancient and biodiverse forests. The Kinabatangan River in Malaysian Borneo is home to an incredible array of wildlife, including orangutans, hornbills, and Bornean elephants. Join World Forestry Center and the Oregon Zoo for January's Forest Pub to learn about Borneo's forests, the challenges facing its wildlife, and the Oregon Zoo's decades-long work with local partners to protect habitat, support human-wildlife coexistence, and care for orphaned elephants. Discover how Portland is connected to conservation efforts around the world and the work being done to protect forests and wildlife for future generations, and how these Bornean Elephants are managers of the forest. Doors open at 6 p.m. Program begins at 7 p.m.",
+      "ticket_url": "https://www.etix.com/ticket/p/49405092/forest-pubborneos-forests-elephants-portland-mcmenamins-mission-theater",
+      "title": "Forest Pub: Borneo's Forests & Elephants",
+      "venue": {
+        "address": "1624 NW Glisan St",
+        "city": "Portland",
+        "latitude": 45.5261955261,
+        "longitude": -122.6881103516,
+        "name": "McMenamins Mission Theater"
+      }
+    },
+    {
+      "categories": [
         "arts"
       ],
       "end_at": "2027-01-11T21:30:00-08:00",
@@ -62189,6 +62221,37 @@
         "latitude": 45.521899,
         "longitude": -122.674147,
         "name": "Embassy Suites Portland"
+      }
+    },
+    {
+      "categories": [
+        "outdoors"
+      ],
+      "end_at": "2027-01-16T11:30:00-08:00",
+      "id": "willamette_week:20709042@2027-01-16T09:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/CrK9RUw7eUuyNL9QFp2N0A.large.jpg",
+      "is_all_day": false,
+      "listing_url": "https://worldforestry.org/event/dad-meetup-2027/",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 8.0,
+        "min": 5.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-16T09:30:00-08:00",
+      "summary": "Dads, kids, and community are invited to a morning of connection and exploration at World Forestry Center’s Discovery Museum! In partnership with PDXDads, this casual meetup is an opportunity to meet other local dads, spend time together, and explore the many ways forests shape our lives. Bring the kids, make some new connections, and enjoy a morning at the museum. Admission: Dads: $8, Children: $5, Children under 3: Free",
+      "title": "Dad Meetup with PDXDads",
+      "venue": {
+        "address": "4033 SW Canyon Road",
+        "city": "Portland",
+        "latitude": 45.510642,
+        "longitude": -122.717927,
+        "name": "World Forestry Center Discovery Museum"
       }
     },
     {
@@ -95490,5 +95553,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-21T07:56:47+00:00"
+  "generated_at": "2026-12-21T09:03:31+00:00"
 }
