@@ -13114,6 +13114,37 @@
       "categories": [
         "music"
       ],
+      "id": "ticketmaster:rZ7HnEZ1A478Gd",
+      "image_url": "https://s1.ticketm.net/dam/c/27e/458d1b62-6e4f-4ffd-8941-9ed303d8e27e_106041_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketweb.com/event/kyle-smith-jack-london-revue-tickets/15110303",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 129.24,
+        "min": 26.24
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-03-19T20:00:00-07:00",
+      "summary": "Kyle SmithSoul'd Out Presents: Kyle Smith Doors: 7:00pm Show: 8:00pm Ages: 21+ VIP includes: GA, meet and greet, Private acoustic set, signed foil poster, VIP Laminate, VIP Enamel Pin, Goodie Bag, Q&A Game and photo with Kyle and band. Kyle Smith from Ventura, CA has been known to push the limits of the \"Cali Reggae\" sound with influences of Hip-Hop, Punk Rock, and Pop that make it impossible for his style to be defined. He's known for his tracks about mistakes, imperfections, addictions, and struggles combined with hooks everybody can sing. Kyle's high energy performances with the band and relentless work ethic are both contributing factors to a rapidly growing fanbase of outcasts all over North America. In 2021, Lost Cause debuted at #2 Reggae Albums on iTunes. In 2024, Bad For Business debuted at #13 Alternative Albums on iTunes, along with consistently dropping new music and a non-stop tour schedule. Top 20 in the scene is inevitable. Notes on Seating: Open seating, may be limited or standing room only. First come, first seated. Open dance floor may obscure sightlines.",
+      "ticket_url": "https://www.ticketweb.com/event/kyle-smith-jack-london-revue-tickets/15110303",
+      "title": "KYLE SMITH",
+      "venue": {
+        "address": "529 SW 4th Ave.",
+        "city": "Portland",
+        "latitude": 45.519452,
+        "longitude": -122.676291,
+        "name": "Jack London Revue"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
       "id": "ticketmaster:vvG1HZ_9dLHkWO",
       "image_url": "https://s1.ticketm.net/dam/a/6f3/cd64cdc5-09fa-4c1f-9e46-b8afdbb646f3_RETINA_LANDSCAPE_16_9.jpg",
       "is_all_day": false,
@@ -24619,7 +24650,7 @@
       }
     }
   ],
-  "generated_at": "2026-12-22T11:28:31+00:00",
+  "generated_at": "2026-12-22T19:14:54+00:00",
   "source_id": "ticketmaster",
   "status": "ok"
 }
