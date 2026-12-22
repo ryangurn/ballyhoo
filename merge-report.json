@@ -1,14 +1,6 @@
 {
   "duplicates_merged": [
     {
-      "dropped": "willamette_week:20712159@2026-12-21T17:30",
-      "kept": "calagator:1250482809",
-      "start_at": "2026-12-21T17:30:00-08:00",
-      "title_dropped": "Year-end accessibility social",
-      "title_kept": "Portland Accessibility and User Experience Meetup (PDX A11Y UX) - Year-end accessibility social",
-      "venue": "The Zipper"
-    },
-    {
       "dropped": "obt:864",
       "kept": "dopdx:17555769",
       "start_at": "2026-12-22T14:00:00-08:00",
@@ -57,30 +49,6 @@
       "venue": "Arlene Schnitzer Concert Hall"
     },
     {
-      "dropped": "willamette_week:20019942@2026-12-21T14:00",
-      "kept": "dopdx:17555768",
-      "start_at": "2026-12-21T14:00:00-08:00",
-      "title_dropped": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
-      "title_kept": "George Balanchine’s The Nutcracker® - Click for showtimes",
-      "venue": "Keller Auditorium"
-    },
-    {
-      "dropped": "willamette_week:19185833@2026-12-21T16:30",
-      "kept": "dopdx:17475442",
-      "start_at": "2026-12-21T16:30:00-08:00",
-      "title_dropped": "Foundations of Acting for Teens",
-      "title_kept": "Foundations of Acting for Teens",
-      "venue": "100 Lives Theatre"
-    },
-    {
-      "dropped": "willamette_week:20496537@2026-12-21T19:00",
-      "kept": "ticketmaster:rZ7HnEZ1Afo4kf",
-      "start_at": "2026-12-21T19:00:00-08:00",
-      "title_dropped": "Winter Solstice Celebration",
-      "title_kept": "Winter Solstice Celebration: Butterchurch/Smörkyrka with Scandi Dance Lessons and A Winter Song Circle",
-      "venue": "Showdown Saloon"
-    },
-    {
       "dropped": "obt:863",
       "kept": "ticketmaster:Z7r9jZ1AAAkJZ",
       "start_at": "2026-12-21T19:30:00-08:00",
@@ -95,30 +63,6 @@
       "title_dropped": "George Balanchine's The Nutcracker",
       "title_kept": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
       "venue": "Keller Auditorium"
-    },
-    {
-      "dropped": "willamette_week:20019942@2026-12-21T19:30",
-      "kept": "obt:863",
-      "start_at": "2026-12-21T19:30:00-08:00",
-      "title_dropped": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
-      "title_kept": "George Balanchine's The Nutcracker",
-      "venue": "Keller Auditorium"
-    },
-    {
-      "dropped": "willamette_week:20130104@2026-12-21T20:00",
-      "kept": "dopdx:17834740",
-      "start_at": "2026-12-21T20:00:00-08:00",
-      "title_dropped": "An Evening with Peter Sagal - Host of Wait Wait Don't Tell me",
-      "title_kept": "POSTPONED An Evening with Peter Sagal - Host of Wait Wait Don't Tell me",
-      "venue": "Revolution Hall"
-    },
-    {
-      "dropped": "willamette_week:17586570@2026-12-21T21:00",
-      "kept": "ticketmaster:rZ7HnEZ1AKPwG0",
-      "start_at": "2026-12-21T21:00:00-08:00",
-      "title_dropped": "Karaoke From Hell at Dante's Caffe Italiano",
-      "title_kept": "KARAOKE FROM HELL",
-      "venue": "Dante's"
     },
     {
       "dropped": "willamette_week:19879533@2026-12-22T19:30",
@@ -1631,11 +1575,35 @@
       "title_dropped": "Whiskey Wednesday with William Surly & the Barroom Gospel and Keston Brouillette & the Pickled Hearts",
       "title_kept": "Whiskey Wednesday with William Surly & the Barroom Gospel and Keston Brouillette & the Pickled Hearts",
       "venue": "Showdown Saloon"
+    },
+    {
+      "dropped": "willamette_week:20317806@2027-01-21T19:00",
+      "kept": "ticketmaster:vvG1HZ_4mtQyNt",
+      "start_at": "2027-01-21T19:00:00-08:00",
+      "title_dropped": "Ilana Glazer Live!",
+      "title_kept": "Ilana Glazer Live!",
+      "venue": "Newmark Theatre"
+    },
+    {
+      "dropped": "willamette_week:20620183@2027-01-21T19:00",
+      "kept": "ticketmaster:rZ7HnEZ1A47vJK",
+      "start_at": "2027-01-21T19:00:00-08:00",
+      "title_dropped": "Line Dancing Lessons with Kat",
+      "title_kept": "Line Dancing Lessons with Kat",
+      "venue": "Showdown Saloon"
+    },
+    {
+      "dropped": "willamette_week:20680558@2027-01-21T21:00",
+      "kept": "ticketmaster:rZ7HnEZ1A478OK",
+      "start_at": "2027-01-21T21:00:00-08:00",
+      "title_dropped": "MOUTHFEEL with Lexi Nevermind and Male Biter",
+      "title_kept": "MOUTHFEEL with Lexi Nevermind and Male Biter",
+      "venue": "Dante's"
     }
   ],
-  "event_count": 3269,
-  "floor_check": "3269 events against a 3267-event baseline",
-  "generated_at": "2026-12-22T01:02:58+00:00",
+  "event_count": 3254,
+  "floor_check": "3254 events against a 3267-event baseline",
+  "generated_at": "2026-12-22T01:31:57+00:00",
   "problems": [],
   "sources": [
     "calagator",
