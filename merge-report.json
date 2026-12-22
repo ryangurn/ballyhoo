@@ -49,22 +49,6 @@
       "venue": "Arlene Schnitzer Concert Hall"
     },
     {
-      "dropped": "obt:863",
-      "kept": "ticketmaster:Z7r9jZ1AAAkJZ",
-      "start_at": "2026-12-21T19:30:00-08:00",
-      "title_dropped": "George Balanchine's The Nutcracker",
-      "title_kept": "Oregon Ballet w/ George Balanchine's The Nutcracker",
-      "venue": "Keller Auditorium"
-    },
-    {
-      "dropped": "obt:863",
-      "kept": "ticketmaster:Z7r9jZ1AAvzF6",
-      "start_at": "2026-12-21T19:30:00-08:00",
-      "title_dropped": "George Balanchine's The Nutcracker",
-      "title_kept": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
-      "venue": "Keller Auditorium"
-    },
-    {
       "dropped": "willamette_week:19879533@2026-12-22T19:30",
       "kept": "dopdx:18045448",
       "start_at": "2026-12-22T19:30:00-08:00",
@@ -545,6 +529,22 @@
       "venue": "Dante's"
     },
     {
+      "dropped": "willamette_week:19185833@2026-12-28T16:30",
+      "kept": "dopdx:17475442",
+      "start_at": "2026-12-28T16:30:00-08:00",
+      "title_dropped": "Foundations of Acting for Teens",
+      "title_kept": "Foundations of Acting for Teens",
+      "venue": "100 Lives Theatre"
+    },
+    {
+      "dropped": "willamette_week:18262703@2026-12-28T19:00",
+      "kept": "dopdx:17366205",
+      "start_at": "2026-12-28T19:00:00-08:00",
+      "title_dropped": "Trivia Mondays at Creepy's Bar",
+      "title_kept": "Creepy's Bar Trivia Night",
+      "venue": "Creepy's"
+    },
+    {
       "dropped": "willamette_week:19720853@2026-12-28T19:00",
       "kept": "dopdx:17746627",
       "start_at": "2026-12-28T19:00:00-08:00",
@@ -903,6 +903,22 @@
       "title_dropped": "STORYVILLE CONFIDENTIAL \"EAST COAST\" NYE",
       "title_kept": "Storyville Confidential \"West Coast\" Nye",
       "venue": "Jack London Revue"
+    },
+    {
+      "dropped": "obt:863",
+      "kept": "ticketmaster:Z7r9jZ1AAAkJZ",
+      "start_at": "2026-12-21T19:30:00-08:00",
+      "title_dropped": "George Balanchine's The Nutcracker",
+      "title_kept": "Oregon Ballet w/ George Balanchine's The Nutcracker",
+      "venue": "Keller Auditorium"
+    },
+    {
+      "dropped": "obt:863",
+      "kept": "ticketmaster:Z7r9jZ1AAvzF6",
+      "start_at": "2026-12-21T19:30:00-08:00",
+      "title_dropped": "George Balanchine's The Nutcracker",
+      "title_kept": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
+      "venue": "Keller Auditorium"
     },
     {
       "dropped": "obt:831",
@@ -1601,9 +1617,9 @@
       "venue": "Dante's"
     }
   ],
-  "event_count": 3254,
-  "floor_check": "3254 events against a 3267-event baseline",
-  "generated_at": "2026-12-22T01:52:38+00:00",
+  "event_count": 3235,
+  "floor_check": "3235 events against a 3267-event baseline",
+  "generated_at": "2026-12-22T02:25:02+00:00",
   "problems": [],
   "sources": [
     "calagator",
