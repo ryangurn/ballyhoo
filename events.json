@@ -3018,6 +3018,36 @@
     },
     {
       "categories": [
+        "arts"
+      ],
+      "id": "dopdx:18222253",
+      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36121562/37f56e23-b920-485e-adf9-e3f6e2009ebe.png",
+      "is_all_day": false,
+      "listing_url": "https://dopdx.com/events/2026/12/22/pct-comedy-variety-revue-tickets",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 16.0,
+        "min": 16.0
+      },
+      "source": {
+        "id": "dopdx",
+        "name": "DoPDX",
+        "url": "https://dopdx.com"
+      },
+      "start_at": "2026-12-22T19:00:00-08:00",
+      "summary": "Hilarious improv scenes from Portland's best performers, inspired by a monthly celebrity storyteller's deepest secrets. Unpredictable and wild. For 18+.",
+      "title": "PCT Comedy Variety Revue",
+      "venue": {
+        "address": "535 NW 16th Ave",
+        "city": "Portland",
+        "latitude": 45.527019,
+        "longitude": -122.687513,
+        "name": "Portland Comedy Theater"
+      }
+    },
+    {
+      "categories": [
         "music"
       ],
       "end_at": "2026-12-22T23:00:00-08:00",
@@ -4245,6 +4275,34 @@
         "latitude": 45.515525,
         "longitude": -122.673567,
         "name": "Salmon Springs Dock"
+      }
+    },
+    {
+      "categories": [
+        "community"
+      ],
+      "id": "dopdx:18222742",
+      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36123343/e42420b5-f803-41e7-84fd-9cfe9a5c7ef3.png",
+      "is_all_day": false,
+      "listing_url": "https://dopdx.com/events/2026/12/23/mcmenamins-grand-lodge-soaking-pool-giveaway-tickets",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "dopdx",
+        "name": "DoPDX",
+        "url": "https://dopdx.com"
+      },
+      "start_at": "2026-12-23T10:00:00-08:00",
+      "summary": "A little winter R&amp;R sounds pretty good right about now! We're giving away a chance to unwind in a soaking pool surrounded by natural rock formations and lush greenery. Open year-round from early 'til late, the pool requires bathing suits and has locker rooms available.",
+      "title": "McMenamins Grand Lodge Soaking Pool Giveaway",
+      "venue": {
+        "address": "3505 Pacific Ave",
+        "city": "Forest Grove",
+        "latitude": 45.521323,
+        "longitude": -123.085689,
+        "name": "McMenamins Grand Lodge"
       }
     },
     {
@@ -28578,6 +28636,35 @@
         "latitude": 45.53543990000001,
         "longitude": -122.620608,
         "name": "Hollywood Theatre"
+      }
+    },
+    {
+      "categories": [
+        "food"
+      ],
+      "end_at": "2026-12-31T22:00:00-08:00",
+      "id": "dopdx:18222869",
+      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36123954/73d3a7f3-258a-4ef0-ab7f-324bc9911eb3.png",
+      "is_all_day": false,
+      "listing_url": "https://dopdx.com/events/2026/12/31/nye-at-bar-west-tickets",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "dopdx",
+        "name": "DoPDX",
+        "url": "https://dopdx.com"
+      },
+      "start_at": "2026-12-31T16:00:00-08:00",
+      "summary": "Kick off New Year's Eve at Bar West with oysters and bubbles! From 4–10pm on December 31, enjoy Nisqually oysters sourced from Washington's Henderson Inlet alongside Champagne, Prosecco and sparkling rosé specials. Stop in for dinner and a celebratory toast before heading off to your midnight plans (or home to bed, no judgment here).",
+      "title": "NYE at Bar West",
+      "venue": {
+        "address": "1221 NW 21st Ave",
+        "city": "Portland",
+        "latitude": 45.53182260000001,
+        "longitude": -122.6952685,
+        "name": "Bar West"
       }
     },
     {
@@ -97023,5 +97110,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-22T22:15:20+00:00"
+  "generated_at": "2026-12-22T22:26:31+00:00"
 }
