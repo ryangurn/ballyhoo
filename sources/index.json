@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:45:41+00:00",
+  "generated_at": "2026-12-22T16:14:13+00:00",
   "sources": [
     {
       "event_count": 18,
@@ -12,7 +12,7 @@
       "event_count": 302,
       "last_run_at": "2026-12-22T09:27:56+00:00",
       "source_id": "dopdx",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/dopdx.json"
     },
     {
@@ -38,9 +38,9 @@
     },
     {
       "event_count": 23,
-      "last_run_at": "2026-12-22T07:59:10+00:00",
+      "last_run_at": "2026-12-22T16:13:20+00:00",
       "source_id": "obt",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/obt.json"
     },
     {
@@ -54,7 +54,7 @@
       "event_count": 191,
       "last_run_at": "2026-12-22T09:14:19+00:00",
       "source_id": "oregon_metro",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/oregon_metro.json"
     },
     {
@@ -68,7 +68,7 @@
       "event_count": 0,
       "last_run_at": "2026-12-22T09:32:58+00:00",
       "source_id": "portland_parks",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/portland_parks.json"
     },
     {
@@ -89,7 +89,7 @@
       "event_count": 1993,
       "last_run_at": "2026-12-22T09:01:51+00:00",
       "source_id": "willamette_week",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/willamette_week.json"
     }
   ]
