@@ -2208,35 +2208,6 @@
       "categories": [
         "arts"
       ],
-      "end_at": "2026-12-22T23:00:00-08:00",
-      "id": "willamette_week:20583000@2026-12-22T18:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/a6a676fd-bf53-422b-be7f-a3cfc2a003f8.large.png",
-      "is_all_day": false,
-      "listing_url": "https://www.facebook.com/profile.php?id=61553333798974",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-22T18:00:00-08:00",
-      "summary": "The Red Rooster Saloon holds craft night every Tuesday from 6 to about 11 p.m. Some weeks have a set project with a price to cover costs; other weeks are donation-based to cover supplies. Each week's details are posted on the Red Rooster's Facebook event page. People are also welcome to come for the company and bring a project of their own.",
-      "title": "Craft Night at the Red Rooster",
-      "venue": {
-        "address": "2004 Main Street Ste 110",
-        "city": "Forest Grove",
-        "latitude": 45.519786,
-        "longitude": -123.1123,
-        "name": "Red Rooster Saloon"
-      }
-    },
-    {
-      "categories": [
-        "arts"
-      ],
       "end_at": "2026-12-22T20:00:00-08:00",
       "id": "willamette_week:20659202@2026-12-22T18:00",
       "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/-3kSUeiChUG3mbHCKco4gA.large.jpg",
@@ -2262,6 +2233,35 @@
         "latitude": 45.502488,
         "longitude": -122.656427,
         "name": "Past Lives Makerspace"
+      }
+    },
+    {
+      "categories": [
+        "arts"
+      ],
+      "end_at": "2026-12-22T23:00:00-08:00",
+      "id": "willamette_week:20583000@2026-12-22T18:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/a6a676fd-bf53-422b-be7f-a3cfc2a003f8.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/profile.php?id=61553333798974",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-22T18:00:00-08:00",
+      "summary": "The Red Rooster Saloon holds craft night every Tuesday from 6 to about 11 p.m. Some weeks have a set project with a price to cover costs; other weeks are donation-based to cover supplies. Each week's details are posted on the Red Rooster's Facebook event page. People are also welcome to come for the company and bring a project of their own.",
+      "title": "Craft Night at the Red Rooster",
+      "venue": {
+        "address": "2004 Main Street Ste 110",
+        "city": "Forest Grove",
+        "latitude": 45.519786,
+        "longitude": -123.1123,
+        "name": "Red Rooster Saloon"
       }
     },
     {
@@ -9399,6 +9399,37 @@
     },
     {
       "categories": [
+        "market"
+      ],
+      "end_at": "2026-12-26T18:00:00-08:00",
+      "id": "willamette_week:20725656@2026-12-26T10:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/HquTLW2hckW27Gq9TkEm4A.large.jpg",
+      "is_all_day": false,
+      "listing_url": "https://pdxrestore.org/thriftmas-sale-2026/",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-26T10:00:00-08:00",
+      "summary": "Shop our biggest sale of the year from Saturday, Dec. 26 - Thursday, Dec. 31. There are different bonus deals every day online or in-store. Shop In-Store Saturday, Dec. 26: Spend $50+ and get $10 off your entire purchase Sunday, Dec. 27 and Monday, Dec. 28: Drop off a donation, and get 15% off any single item on your same day purchase at that store location Tuesday, Dec. 29 and Wednesday, Dec. 30: 20% off all donated lumber, flooring, tools & equipment Thursday, Dec. 31:Spend $100+ and get 25% off your entire purchase",
+      "title": "Thriftmas",
+      "venue": {
+        "address": "610 NE 181st Ave",
+        "city": "Gresham",
+        "latitude": 45.527363,
+        "longitude": -122.47607,
+        "name": "Gresham Habitat for Humanity ReStore"
+      }
+    },
+    {
+      "categories": [
         "arts"
       ],
       "id": "willamette_week:20543810@2026-12-26T10:00",
@@ -11863,6 +11894,37 @@
         "latitude": 45.507608,
         "longitude": -122.655396,
         "name": "Portland"
+      }
+    },
+    {
+      "categories": [
+        "market"
+      ],
+      "end_at": "2026-12-27T18:00:00-08:00",
+      "id": "willamette_week:20725656@2026-12-27T10:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/HquTLW2hckW27Gq9TkEm4A.large.jpg",
+      "is_all_day": false,
+      "listing_url": "https://pdxrestore.org/thriftmas-sale-2026/",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-27T10:00:00-08:00",
+      "summary": "Shop our biggest sale of the year from Saturday, Dec. 26 - Thursday, Dec. 31. There are different bonus deals every day online or in-store. Shop In-Store Saturday, Dec. 26: Spend $50+ and get $10 off your entire purchase Sunday, Dec. 27 and Monday, Dec. 28: Drop off a donation, and get 15% off any single item on your same day purchase at that store location Tuesday, Dec. 29 and Wednesday, Dec. 30: 20% off all donated lumber, flooring, tools & equipment Thursday, Dec. 31:Spend $100+ and get 25% off your entire purchase",
+      "title": "Thriftmas",
+      "venue": {
+        "address": "610 NE 181st Ave",
+        "city": "Gresham",
+        "latitude": 45.527363,
+        "longitude": -122.47607,
+        "name": "Gresham Habitat for Humanity ReStore"
       }
     },
     {
@@ -14343,6 +14405,37 @@
     },
     {
       "categories": [
+        "market"
+      ],
+      "end_at": "2026-12-28T18:00:00-08:00",
+      "id": "willamette_week:20725656@2026-12-28T10:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/HquTLW2hckW27Gq9TkEm4A.large.jpg",
+      "is_all_day": false,
+      "listing_url": "https://pdxrestore.org/thriftmas-sale-2026/",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-28T10:00:00-08:00",
+      "summary": "Shop our biggest sale of the year from Saturday, Dec. 26 - Thursday, Dec. 31. There are different bonus deals every day online or in-store. Shop In-Store Saturday, Dec. 26: Spend $50+ and get $10 off your entire purchase Sunday, Dec. 27 and Monday, Dec. 28: Drop off a donation, and get 15% off any single item on your same day purchase at that store location Tuesday, Dec. 29 and Wednesday, Dec. 30: 20% off all donated lumber, flooring, tools & equipment Thursday, Dec. 31:Spend $100+ and get 25% off your entire purchase",
+      "title": "Thriftmas",
+      "venue": {
+        "address": "610 NE 181st Ave",
+        "city": "Gresham",
+        "latitude": 45.527363,
+        "longitude": -122.47607,
+        "name": "Gresham Habitat for Humanity ReStore"
+      }
+    },
+    {
+      "categories": [
         "arts"
       ],
       "end_at": "2026-12-28T17:00:00-08:00",
@@ -16288,6 +16381,37 @@
     },
     {
       "categories": [
+        "market"
+      ],
+      "end_at": "2026-12-29T14:00:00-08:00",
+      "id": "willamette_week:20725656@2026-12-29T10:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/HquTLW2hckW27Gq9TkEm4A.large.jpg",
+      "is_all_day": false,
+      "listing_url": "https://pdxrestore.org/thriftmas-sale-2026/",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-29T10:00:00-08:00",
+      "summary": "Shop our biggest sale of the year from Saturday, Dec. 26 - Thursday, Dec. 31. There are different bonus deals every day online or in-store. Shop In-Store Saturday, Dec. 26: Spend $50+ and get $10 off your entire purchase Sunday, Dec. 27 and Monday, Dec. 28: Drop off a donation, and get 15% off any single item on your same day purchase at that store location Tuesday, Dec. 29 and Wednesday, Dec. 30: 20% off all donated lumber, flooring, tools & equipment Thursday, Dec. 31:Spend $100+ and get 25% off your entire purchase",
+      "title": "Thriftmas",
+      "venue": {
+        "address": "610 NE 181st Ave",
+        "city": "Gresham",
+        "latitude": 45.527363,
+        "longitude": -122.47607,
+        "name": "Gresham Habitat for Humanity ReStore"
+      }
+    },
+    {
+      "categories": [
         "outdoors"
       ],
       "end_at": "2026-12-29T12:00:00-08:00",
@@ -17608,35 +17732,6 @@
       "categories": [
         "arts"
       ],
-      "end_at": "2026-12-29T23:00:00-08:00",
-      "id": "willamette_week:20583000@2026-12-29T18:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/a6a676fd-bf53-422b-be7f-a3cfc2a003f8.large.png",
-      "is_all_day": false,
-      "listing_url": "https://www.facebook.com/profile.php?id=61553333798974",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-29T18:00:00-08:00",
-      "summary": "The Red Rooster Saloon holds craft night every Tuesday from 6 to about 11 p.m. Some weeks have a set project with a price to cover costs; other weeks are donation-based to cover supplies. Each week's details are posted on the Red Rooster's Facebook event page. People are also welcome to come for the company and bring a project of their own.",
-      "title": "Craft Night at the Red Rooster",
-      "venue": {
-        "address": "2004 Main Street Ste 110",
-        "city": "Forest Grove",
-        "latitude": 45.519786,
-        "longitude": -123.1123,
-        "name": "Red Rooster Saloon"
-      }
-    },
-    {
-      "categories": [
-        "arts"
-      ],
       "end_at": "2026-12-29T20:00:00-08:00",
       "id": "willamette_week:20659202@2026-12-29T18:00",
       "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/-3kSUeiChUG3mbHCKco4gA.large.jpg",
@@ -17662,6 +17757,35 @@
         "latitude": 45.502488,
         "longitude": -122.656427,
         "name": "Past Lives Makerspace"
+      }
+    },
+    {
+      "categories": [
+        "arts"
+      ],
+      "end_at": "2026-12-29T23:00:00-08:00",
+      "id": "willamette_week:20583000@2026-12-29T18:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/a6a676fd-bf53-422b-be7f-a3cfc2a003f8.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/profile.php?id=61553333798974",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-29T18:00:00-08:00",
+      "summary": "The Red Rooster Saloon holds craft night every Tuesday from 6 to about 11 p.m. Some weeks have a set project with a price to cover costs; other weeks are donation-based to cover supplies. Each week's details are posted on the Red Rooster's Facebook event page. People are also welcome to come for the company and bring a project of their own.",
+      "title": "Craft Night at the Red Rooster",
+      "venue": {
+        "address": "2004 Main Street Ste 110",
+        "city": "Forest Grove",
+        "latitude": 45.519786,
+        "longitude": -123.1123,
+        "name": "Red Rooster Saloon"
       }
     },
     {
@@ -18511,6 +18635,37 @@
         "latitude": 45.5197386178146,
         "longitude": -123.05865727043835,
         "name": "Cornelius Public Library"
+      }
+    },
+    {
+      "categories": [
+        "market"
+      ],
+      "end_at": "2026-12-30T18:00:00-08:00",
+      "id": "willamette_week:20725656@2026-12-30T10:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/HquTLW2hckW27Gq9TkEm4A.large.jpg",
+      "is_all_day": false,
+      "listing_url": "https://pdxrestore.org/thriftmas-sale-2026/",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-30T10:00:00-08:00",
+      "summary": "Shop our biggest sale of the year from Saturday, Dec. 26 - Thursday, Dec. 31. There are different bonus deals every day online or in-store. Shop In-Store Saturday, Dec. 26: Spend $50+ and get $10 off your entire purchase Sunday, Dec. 27 and Monday, Dec. 28: Drop off a donation, and get 15% off any single item on your same day purchase at that store location Tuesday, Dec. 29 and Wednesday, Dec. 30: 20% off all donated lumber, flooring, tools & equipment Thursday, Dec. 31:Spend $100+ and get 25% off your entire purchase",
+      "title": "Thriftmas",
+      "venue": {
+        "address": "610 NE 181st Ave",
+        "city": "Gresham",
+        "latitude": 45.527363,
+        "longitude": -122.47607,
+        "name": "Gresham Habitat for Humanity ReStore"
       }
     },
     {
@@ -20871,6 +21026,37 @@
     },
     {
       "categories": [
+        "market"
+      ],
+      "end_at": "2026-12-31T18:00:00-08:00",
+      "id": "willamette_week:20725656@2026-12-31T10:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/HquTLW2hckW27Gq9TkEm4A.large.jpg",
+      "is_all_day": false,
+      "listing_url": "https://pdxrestore.org/thriftmas-sale-2026/",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-31T10:00:00-08:00",
+      "summary": "Shop our biggest sale of the year from Saturday, Dec. 26 - Thursday, Dec. 31. There are different bonus deals every day online or in-store. Shop In-Store Saturday, Dec. 26: Spend $50+ and get $10 off your entire purchase Sunday, Dec. 27 and Monday, Dec. 28: Drop off a donation, and get 15% off any single item on your same day purchase at that store location Tuesday, Dec. 29 and Wednesday, Dec. 30: 20% off all donated lumber, flooring, tools & equipment Thursday, Dec. 31:Spend $100+ and get 25% off your entire purchase",
+      "title": "Thriftmas",
+      "venue": {
+        "address": "610 NE 181st Ave",
+        "city": "Gresham",
+        "latitude": 45.527363,
+        "longitude": -122.47607,
+        "name": "Gresham Habitat for Humanity ReStore"
+      }
+    },
+    {
+      "categories": [
         "music"
       ],
       "id": "willamette_week:20584162@2026-12-31T10:00",
@@ -22987,37 +23173,6 @@
       "categories": [
         "music"
       ],
-      "end_at": "2026-12-31T21:30:00-08:00",
-      "id": "willamette_week:20659338@2026-12-31T19:30",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cFjAebXlyEasZx9Te_3BEg.large.png",
-      "is_all_day": false,
-      "listing_url": "https://www.eventbrite.com/e/nye-sound-healing-collaboration-tickets-2004790861434",
-      "price": {
-        "currency": "USD",
-        "is_free": false,
-        "max": 55.2,
-        "min": 37.05
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-31T19:30:00-08:00",
-      "summary": "Ring in 2027 with a High Vibe Sound Bath Featuring a Few Dozen Instruments for a Symphony of Soothing Sounds.",
-      "title": "NYE Sound Healing Collaboration",
-      "venue": {
-        "address": "5431 NE 20th Ave.",
-        "city": "Portland",
-        "latitude": 45.562345,
-        "longitude": -122.645126,
-        "name": "Leaven Community Center"
-      }
-    },
-    {
-      "categories": [
-        "music"
-      ],
       "end_at": "2026-12-31T21:00:00-08:00",
       "id": "willamette_week:20656716@2026-12-31T19:30",
       "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/yMRw__onGUGNY-ZBcTES8w.large.jpg",
@@ -23044,6 +23199,37 @@
         "latitude": 45.528211,
         "longitude": -122.639078,
         "name": "Singacoustic"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "end_at": "2026-12-31T21:30:00-08:00",
+      "id": "willamette_week:20659338@2026-12-31T19:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cFjAebXlyEasZx9Te_3BEg.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.eventbrite.com/e/nye-sound-healing-collaboration-tickets-2004790861434",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 55.2,
+        "min": 37.05
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-31T19:30:00-08:00",
+      "summary": "Ring in 2027 with a High Vibe Sound Bath Featuring a Few Dozen Instruments for a Symphony of Soothing Sounds.",
+      "title": "NYE Sound Healing Collaboration",
+      "venue": {
+        "address": "5431 NE 20th Ave.",
+        "city": "Portland",
+        "latitude": 45.562345,
+        "longitude": -122.645126,
+        "name": "Leaven Community Center"
       }
     },
     {
@@ -32205,35 +32391,6 @@
       "categories": [
         "arts"
       ],
-      "end_at": "2027-01-05T23:00:00-08:00",
-      "id": "willamette_week:20583000@2027-01-05T18:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/a6a676fd-bf53-422b-be7f-a3cfc2a003f8.large.png",
-      "is_all_day": false,
-      "listing_url": "https://www.facebook.com/profile.php?id=61553333798974",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2027-01-05T18:00:00-08:00",
-      "summary": "The Red Rooster Saloon holds craft night every Tuesday from 6 to about 11 p.m. Some weeks have a set project with a price to cover costs; other weeks are donation-based to cover supplies. Each week's details are posted on the Red Rooster's Facebook event page. People are also welcome to come for the company and bring a project of their own.",
-      "title": "Craft Night at the Red Rooster",
-      "venue": {
-        "address": "2004 Main Street Ste 110",
-        "city": "Forest Grove",
-        "latitude": 45.519786,
-        "longitude": -123.1123,
-        "name": "Red Rooster Saloon"
-      }
-    },
-    {
-      "categories": [
-        "arts"
-      ],
       "end_at": "2027-01-05T20:00:00-08:00",
       "id": "willamette_week:20659202@2027-01-05T18:00",
       "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/-3kSUeiChUG3mbHCKco4gA.large.jpg",
@@ -32259,6 +32416,35 @@
         "latitude": 45.502488,
         "longitude": -122.656427,
         "name": "Past Lives Makerspace"
+      }
+    },
+    {
+      "categories": [
+        "arts"
+      ],
+      "end_at": "2027-01-05T23:00:00-08:00",
+      "id": "willamette_week:20583000@2027-01-05T18:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/a6a676fd-bf53-422b-be7f-a3cfc2a003f8.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/profile.php?id=61553333798974",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-05T18:00:00-08:00",
+      "summary": "The Red Rooster Saloon holds craft night every Tuesday from 6 to about 11 p.m. Some weeks have a set project with a price to cover costs; other weeks are donation-based to cover supplies. Each week's details are posted on the Red Rooster's Facebook event page. People are also welcome to come for the company and bring a project of their own.",
+      "title": "Craft Night at the Red Rooster",
+      "venue": {
+        "address": "2004 Main Street Ste 110",
+        "city": "Forest Grove",
+        "latitude": 45.519786,
+        "longitude": -123.1123,
+        "name": "Red Rooster Saloon"
       }
     },
     {
@@ -43619,6 +43805,37 @@
       "categories": [
         "arts"
       ],
+      "end_at": "2027-01-12T20:00:00-08:00",
+      "id": "willamette_week:20659202@2027-01-12T18:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/-3kSUeiChUG3mbHCKco4gA.large.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.pastlives.space/ceramics-studio?utm_source=pdxmonthly&utm_medium=listing&utm_campaign=pdxmonthly-clay-play-2026-12",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 30.0,
+        "min": 15.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-12T18:00:00-08:00",
+      "summary": "The Ceramics Guild's Tuesday meet-up in the ceramics studio, 6–8 PM. You don't need to bring anything: we have the clay, glazes, tools and kiln. This is clay play, not clay serious. Free for members; $15–$30 sliding scale for non-members. Beginners welcome.",
+      "title": "Clay Play Night: Open Ceramics Hangout",
+      "venue": {
+        "address": "2808 SE 9th Ave",
+        "city": "Portland",
+        "latitude": 45.502488,
+        "longitude": -122.656427,
+        "name": "Past Lives Makerspace"
+      }
+    },
+    {
+      "categories": [
+        "arts"
+      ],
       "end_at": "2027-01-12T23:00:00-08:00",
       "id": "willamette_week:20583000@2027-01-12T18:00",
       "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/a6a676fd-bf53-422b-be7f-a3cfc2a003f8.large.png",
@@ -43667,37 +43884,6 @@
       "start_at": "2027-01-12T18:00:00-08:00",
       "summary": "A 3-hour introductory workshop with Sharon Servilio: learn basic hand embroidery stitches and start your own stitch library.",
       "title": "Hand Embroidery 101",
-      "venue": {
-        "address": "2808 SE 9th Ave",
-        "city": "Portland",
-        "latitude": 45.502488,
-        "longitude": -122.656427,
-        "name": "Past Lives Makerspace"
-      }
-    },
-    {
-      "categories": [
-        "arts"
-      ],
-      "end_at": "2027-01-12T20:00:00-08:00",
-      "id": "willamette_week:20659202@2027-01-12T18:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/-3kSUeiChUG3mbHCKco4gA.large.jpg",
-      "is_all_day": false,
-      "listing_url": "https://www.pastlives.space/ceramics-studio?utm_source=pdxmonthly&utm_medium=listing&utm_campaign=pdxmonthly-clay-play-2026-12",
-      "price": {
-        "currency": "USD",
-        "is_free": false,
-        "max": 30.0,
-        "min": 15.0
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2027-01-12T18:00:00-08:00",
-      "summary": "The Ceramics Guild's Tuesday meet-up in the ceramics studio, 6–8 PM. You don't need to bring anything: we have the clay, glazes, tools and kiln. This is clay play, not clay serious. Free for members; $15–$30 sliding scale for non-members. Beginners welcome.",
-      "title": "Clay Play Night: Open Ceramics Hangout",
       "venue": {
         "address": "2808 SE 9th Ave",
         "city": "Portland",
@@ -55497,35 +55683,6 @@
       "categories": [
         "arts"
       ],
-      "end_at": "2027-01-19T23:00:00-08:00",
-      "id": "willamette_week:20583000@2027-01-19T18:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/a6a676fd-bf53-422b-be7f-a3cfc2a003f8.large.png",
-      "is_all_day": false,
-      "listing_url": "https://www.facebook.com/profile.php?id=61553333798974",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2027-01-19T18:00:00-08:00",
-      "summary": "The Red Rooster Saloon holds craft night every Tuesday from 6 to about 11 p.m. Some weeks have a set project with a price to cover costs; other weeks are donation-based to cover supplies. Each week's details are posted on the Red Rooster's Facebook event page. People are also welcome to come for the company and bring a project of their own.",
-      "title": "Craft Night at the Red Rooster",
-      "venue": {
-        "address": "2004 Main Street Ste 110",
-        "city": "Forest Grove",
-        "latitude": 45.519786,
-        "longitude": -123.1123,
-        "name": "Red Rooster Saloon"
-      }
-    },
-    {
-      "categories": [
-        "arts"
-      ],
       "end_at": "2027-01-19T20:00:00-08:00",
       "id": "willamette_week:20659202@2027-01-19T18:00",
       "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/-3kSUeiChUG3mbHCKco4gA.large.jpg",
@@ -55551,6 +55708,35 @@
         "latitude": 45.502488,
         "longitude": -122.656427,
         "name": "Past Lives Makerspace"
+      }
+    },
+    {
+      "categories": [
+        "arts"
+      ],
+      "end_at": "2027-01-19T23:00:00-08:00",
+      "id": "willamette_week:20583000@2027-01-19T18:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/a6a676fd-bf53-422b-be7f-a3cfc2a003f8.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/profile.php?id=61553333798974",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-19T18:00:00-08:00",
+      "summary": "The Red Rooster Saloon holds craft night every Tuesday from 6 to about 11 p.m. Some weeks have a set project with a price to cover costs; other weeks are donation-based to cover supplies. Each week's details are posted on the Red Rooster's Facebook event page. People are also welcome to come for the company and bring a project of their own.",
+      "title": "Craft Night at the Red Rooster",
+      "venue": {
+        "address": "2004 Main Street Ste 110",
+        "city": "Forest Grove",
+        "latitude": 45.519786,
+        "longitude": -123.1123,
+        "name": "Red Rooster Saloon"
       }
     },
     {
@@ -59000,7 +59186,7 @@
       }
     }
   ],
-  "generated_at": "2026-12-22T16:54:14+00:00",
+  "generated_at": "2026-12-22T22:04:46+00:00",
   "source_id": "willamette_week",
   "status": "ok"
 }
