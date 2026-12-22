@@ -146,37 +146,6 @@
     },
     {
       "categories": [
-        "music"
-      ],
-      "id": "ticketmaster:rZ7HnEZ1AKPwG0",
-      "image_url": "https://s1.ticketm.net/dam/c/060/c5c08e7a-9912-456c-a060-2758be94e060_105881_RETINA_LANDSCAPE_16_9.jpg",
-      "is_all_day": false,
-      "listing_url": "https://www.ticketweb.com/event/karaoke-from-hell-dantes-tickets/13972324",
-      "price": {
-        "currency": "USD",
-        "is_free": false,
-        "max": 8.26,
-        "min": 8.26
-      },
-      "source": {
-        "id": "ticketmaster",
-        "name": "Ticketmaster",
-        "url": "https://www.ticketmaster.com"
-      },
-      "start_at": "2026-12-21T21:00:00-08:00",
-      "summary": "The original live karaoke band, rocking in Portland for 25 years and counting. Come see us every Monday at Dante's!",
-      "ticket_url": "https://www.ticketweb.com/event/karaoke-from-hell-dantes-tickets/13972324",
-      "title": "KARAOKE FROM HELL",
-      "venue": {
-        "address": "350 West Burnside Street",
-        "city": "Portland",
-        "latitude": 45.523,
-        "longitude": -122.67443,
-        "name": "Dante's"
-      }
-    },
-    {
-      "categories": [
         "community"
       ],
       "id": "willamette_week:19514571@2026-12-22T00:00",
@@ -71823,7 +71792,7 @@
       "id": "ticketmaster:rZ7HnEZ1A47w7d",
       "image_url": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
       "is_all_day": false,
-      "listing_url": "https://www.ticketweb.com/event/the-mummies-dantes-tickets/15132103",
+      "listing_url": "https://www.ticketweb.com/event/the-mummies-with-special-guests-dantes-tickets/15132103",
       "price": {
         "currency": "USD",
         "is_free": false,
@@ -71837,8 +71806,8 @@
       },
       "start_at": "2027-02-05T21:00:00-08:00",
       "summary": "This event is 21 and over. Any ticket holder unable to present valid identification indicating that they are at least 21 years of age will not be admitted to this event, and will not be eligible for a refund.",
-      "ticket_url": "https://www.ticketweb.com/event/the-mummies-dantes-tickets/15132103",
-      "title": "THE MUMMIES",
+      "ticket_url": "https://www.ticketweb.com/event/the-mummies-with-special-guests-dantes-tickets/15132103",
+      "title": "THE MUMMIES with Special Guests",
       "venue": {
         "address": "350 West Burnside Street",
         "city": "Portland",
@@ -74570,6 +74539,37 @@
         "latitude": 45.519452,
         "longitude": -122.676291,
         "name": "Jack London Revue"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "id": "ticketmaster:rZ7HnEZ1A47Mxd",
+      "image_url": "https://s1.ticketm.net/dam/c/060/c5c08e7a-9912-456c-a060-2758be94e060_105881_RETINA_LANDSCAPE_16_9.jpg",
+      "is_all_day": false,
+      "listing_url": "https://www.ticketweb.com/event/drift-away-with-tested-spirits-dantes-tickets/15137883",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 21.09,
+        "min": 21.09
+      },
+      "source": {
+        "id": "ticketmaster",
+        "name": "Ticketmaster",
+        "url": "https://www.ticketmaster.com"
+      },
+      "start_at": "2027-02-19T20:00:00-08:00",
+      "summary": "This event is 21 and over. Any ticket holder unable to present valid identification indicating that they are at least 21 years of age will not be admitted to this event, and will not be eligible for a refund.",
+      "ticket_url": "https://www.ticketweb.com/event/drift-away-with-tested-spirits-dantes-tickets/15137883",
+      "title": "DRIFT AWAY with Tested, Spirits, & True Fear",
+      "venue": {
+        "address": "350 West Burnside Street",
+        "city": "Portland",
+        "latitude": 45.523,
+        "longitude": -122.67443,
+        "name": "Dante's"
       }
     },
     {
@@ -94501,5 +94501,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-22T11:24:23+00:00"
+  "generated_at": "2026-12-22T11:29:17+00:00"
 }
