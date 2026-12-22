@@ -905,22 +905,6 @@
       "venue": "Jack London Revue"
     },
     {
-      "dropped": "obt:863",
-      "kept": "ticketmaster:Z7r9jZ1AAAkJZ",
-      "start_at": "2026-12-21T19:30:00-08:00",
-      "title_dropped": "George Balanchine's The Nutcracker",
-      "title_kept": "Oregon Ballet w/ George Balanchine's The Nutcracker",
-      "venue": "Keller Auditorium"
-    },
-    {
-      "dropped": "obt:863",
-      "kept": "ticketmaster:Z7r9jZ1AAvzF6",
-      "start_at": "2026-12-21T19:30:00-08:00",
-      "title_dropped": "George Balanchine's The Nutcracker",
-      "title_kept": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
-      "venue": "Keller Auditorium"
-    },
-    {
       "dropped": "obt:831",
       "kept": "ticketmaster:Z7r9jZ1AA7Vvf",
       "start_at": "2027-02-13T14:00:00-08:00",
@@ -1617,9 +1601,9 @@
       "venue": "Dante's"
     }
   ],
-  "event_count": 3234,
-  "floor_check": "3234 events against a 3267-event baseline",
-  "generated_at": "2026-12-22T03:51:21+00:00",
+  "event_count": 3233,
+  "floor_check": "3233 events against a 3266-event baseline",
+  "generated_at": "2026-12-22T03:54:03+00:00",
   "problems": [],
   "sources": [
     "calagator",
