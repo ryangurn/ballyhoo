@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:35:23+00:00",
+  "generated_at": "2026-12-22T21:42:58+00:00",
   "sources": [
     {
       "event_count": 18,
@@ -19,26 +19,26 @@
       "event_count": 1,
       "last_run_at": "2026-12-22T13:52:30+00:00",
       "source_id": "hillsboro_farmers_markets",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/hillsboro_farmers_markets.json"
     },
     {
       "event_count": 9,
       "last_run_at": "2026-12-22T14:28:15+00:00",
       "source_id": "hollywood_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/hollywood_farmers_market.json"
     },
     {
       "event_count": 12,
       "last_run_at": "2026-12-22T14:26:47+00:00",
       "source_id": "neighborhood_markets",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/neighborhood_markets.json"
     },
     {
-      "event_count": 23,
-      "last_run_at": "2026-12-22T16:13:20+00:00",
+      "event_count": 22,
+      "last_run_at": "2026-12-22T21:42:02+00:00",
       "source_id": "obt",
       "status": "ok",
       "url": "sources/obt.json"
@@ -47,7 +47,7 @@
       "event_count": 8,
       "last_run_at": "2026-12-22T14:44:52+00:00",
       "source_id": "oregon_city_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/oregon_city_farmers_market.json"
     },
     {
