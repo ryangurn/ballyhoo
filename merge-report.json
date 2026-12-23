@@ -1,6 +1,14 @@
 {
   "duplicates_merged": [
     {
+      "dropped": "willamette_week:18235591@2027-01-10T14:00",
+      "kept": "ticketmaster:Z7r9jZ1A7J7Oe",
+      "start_at": "2027-01-10T14:00:00-08:00",
+      "title_dropped": "Shostakovich & Rachmaninoff",
+      "title_kept": "Oregon Symphony presents Shostakovich & Rachmaninoff",
+      "venue": "Arlene Schnitzer Concert Hall"
+    },
+    {
       "dropped": "obt:864",
       "kept": "dopdx:17555769",
       "start_at": "2026-12-22T14:00:00-08:00",
@@ -15,14 +23,6 @@
       "title_dropped": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
       "title_kept": "George Balanchine’s The Nutcracker® - Click for showtimes",
       "venue": "Keller Auditorium"
-    },
-    {
-      "dropped": "willamette_week:18235591@2027-01-10T14:00",
-      "kept": "ticketmaster:Z7r9jZ1A7J7Oe",
-      "start_at": "2027-01-10T14:00:00-08:00",
-      "title_dropped": "Shostakovich & Rachmaninoff",
-      "title_kept": "Oregon Symphony presents Shostakovich & Rachmaninoff",
-      "venue": "Arlene Schnitzer Concert Hall"
     },
     {
       "dropped": "willamette_week:19879533@2026-12-22T19:30",
@@ -1577,9 +1577,9 @@
       "venue": "Dante's"
     }
   ],
-  "event_count": 3332,
-  "floor_check": "3332 events against a 3236-event baseline",
-  "generated_at": "2026-12-22T23:56:44+00:00",
+  "event_count": 3331,
+  "floor_check": "3331 events against a 3236-event baseline",
+  "generated_at": "2026-12-23T00:23:10+00:00",
   "problems": [],
   "sources": [
     "calagator",
