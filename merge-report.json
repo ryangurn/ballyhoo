@@ -369,20 +369,20 @@
       "venue": "Atlantis Lounge"
     },
     {
+      "dropped": "willamette_week:19766480@2026-12-27T19:30",
+      "kept": "dopdx:18225672",
+      "start_at": "2026-12-27T19:00:00-08:00",
+      "title_dropped": "The Gauntlet",
+      "title_kept": "Curious Comedy Showdown",
+      "venue": "Curious Comedy Theater"
+    },
+    {
       "dropped": "willamette_week:20453353@2026-12-27T19:30",
       "kept": "dopdx:18072527",
       "start_at": "2026-12-27T19:30:00-08:00",
       "title_dropped": "Helium Presents: Stand-Up Confidential",
       "title_kept": "The Neon Room at Helium: Kelly Ryan",
       "venue": "Helium Comedy Club"
-    },
-    {
-      "dropped": "willamette_week:19766480@2026-12-27T19:30",
-      "kept": "dopdx:18225672",
-      "start_at": "2026-12-27T19:30:00-08:00",
-      "title_dropped": "The Gauntlet",
-      "title_kept": "Curious Comedy Showdown",
-      "venue": "Curious Comedy Theater"
     },
     {
       "dropped": "willamette_week:20530391@2026-12-27T20:00",
@@ -785,11 +785,19 @@
       "venue": "45 East"
     },
     {
-      "dropped": "willamette_week:20589012@2026-12-31T22:00",
+      "dropped": "dopdx:18227130",
       "kept": "ticketmaster:rZ7HnEZ1A4eAOd",
       "start_at": "2026-12-31T22:00:00-08:00",
-      "title_dropped": "MOTHER NYE Drag Extravaganza starring RAJA!",
+      "title_dropped": "Mother Nye Drag Extravaganza Starring Raja!",
       "title_kept": "MOTHER NYE Drag Extravaganza starring RAJA!",
+      "venue": "Star Theater"
+    },
+    {
+      "dropped": "willamette_week:20589012@2026-12-31T22:00",
+      "kept": "dopdx:18227130",
+      "start_at": "2026-12-31T22:00:00-08:00",
+      "title_dropped": "MOTHER NYE Drag Extravaganza starring RAJA!",
+      "title_kept": "Mother Nye Drag Extravaganza Starring Raja!",
       "venue": "Star Theater"
     },
     {
@@ -1569,9 +1577,9 @@
       "venue": "Hawthorne Theatre"
     }
   ],
-  "event_count": 3350,
-  "floor_check": "3350 events against a 3349-event baseline",
-  "generated_at": "2026-12-23T18:02:34+00:00",
+  "event_count": 3365,
+  "floor_check": "3365 events against a 3349-event baseline",
+  "generated_at": "2026-12-23T18:13:07+00:00",
   "problems": [],
   "sources": [
     "calagator",
