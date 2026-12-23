@@ -4433,36 +4433,6 @@
       "categories": [
         "arts"
       ],
-      "id": "dopdx:17943381",
-      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34898461/cc411b4f-b48a-4a60-ae68-b49390be0248.jpg",
-      "is_all_day": false,
-      "listing_url": "https://dopdx.com/events/2026/12/27/the-gauntlet-tickets",
-      "price": {
-        "currency": "USD",
-        "is_free": false,
-        "max": 20.0,
-        "min": 0.0
-      },
-      "source": {
-        "id": "dopdx",
-        "name": "DoPDX",
-        "url": "https://dopdx.com"
-      },
-      "start_at": "2026-12-27T19:30:00-08:00",
-      "summary": "Fifteen improvisers—only one champion. Fifteen improvisers enter, but only one will be crowned CHAMPION OF THE GAUNTLET. The Gauntlet is a survivor-style improv tournament. The audience decides, and players must compete for their affection while navigating out-of-the-box challenges and surprises. As the show goes on, players will fall and the challenges will only get more outrageous. As if Whose Line Is It Anyway and American Ninja Warrior had a hilarious love child—hold on to your seats, it's going to be a wild ride! DETAILS: The Annex Theater Doors at 7:00 pm. Show at 7:30 pm. Advanced Ticket $15.00 Door Ticket $20.00",
-      "title": "The Gauntlet",
-      "venue": {
-        "address": "5225 NE Martin Luther King Blvd",
-        "city": "Portland",
-        "latitude": 45.561001,
-        "longitude": -122.6617039,
-        "name": "Curious Comedy Theater"
-      }
-    },
-    {
-      "categories": [
-        "arts"
-      ],
       "id": "dopdx:18225672",
       "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36135582/cdba14a2-2371-4a6c-a629-8dfe535bed69.png",
       "is_all_day": false,
@@ -4481,6 +4451,36 @@
       "start_at": "2026-12-27T19:30:00-08:00",
       "summary": "Welcome to the Hunger Games of Comedy. Six players enter the stage. Only one will survive. Curious Comedy Showdown pits Portland’s finest comedians against one another in a competitive improv comedy cage match that will make you laugh until you cry. Armed only with razor-sharp wit and your suggestions, the players must create fast-paced and hilarious scenes on the spot to win audience votes – round after round – in hopes of living to see another day. Finally, you decide which player is left standing. If you like Whose Line Is It Anyway, then you’ll love this show! You can watch our long-running flagship improv show in person at our beautiful cabaret-style main stage venue in Northeast Portland, Oregon – or – watch the slick-as-hell livestream from home with your dog on your lap. Either way, you’re going to have a good time. If you’re looking for an alternative to the same old options – like bars, bowling, or a movie – then you’ve found it! Curious Comedy Showdown is a Portland favorite for first dates and date nights, birthday parties, bachelorette parties, company events, team bonding, and girls-night-out! Without a doubt, this show is one of the most fun and unique things to do in Portland. Delicious food. Full bar. Big laughs. In a word? Joy.",
       "title": "Curious Comedy Showdown",
+      "venue": {
+        "address": "5225 NE Martin Luther King Blvd",
+        "city": "Portland",
+        "latitude": 45.561001,
+        "longitude": -122.6617039,
+        "name": "Curious Comedy Theater"
+      }
+    },
+    {
+      "categories": [
+        "arts"
+      ],
+      "id": "dopdx:17943381",
+      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34898461/cc411b4f-b48a-4a60-ae68-b49390be0248.jpg",
+      "is_all_day": false,
+      "listing_url": "https://dopdx.com/events/2026/12/27/the-gauntlet-tickets",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 20.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "dopdx",
+        "name": "DoPDX",
+        "url": "https://dopdx.com"
+      },
+      "start_at": "2026-12-27T19:30:00-08:00",
+      "summary": "Fifteen improvisers—only one champion. Fifteen improvisers enter, but only one will be crowned CHAMPION OF THE GAUNTLET. The Gauntlet is a survivor-style improv tournament. The audience decides, and players must compete for their affection while navigating out-of-the-box challenges and surprises. As the show goes on, players will fall and the challenges will only get more outrageous. As if Whose Line Is It Anyway and American Ninja Warrior had a hilarious love child—hold on to your seats, it's going to be a wild ride! DETAILS: The Annex Theater Doors at 7:00 pm. Show at 7:30 pm. Advanced Ticket $15.00 Door Ticket $20.00",
+      "title": "The Gauntlet",
       "venue": {
         "address": "5225 NE Martin Luther King Blvd",
         "city": "Portland",
@@ -8375,7 +8375,7 @@
       }
     }
   ],
-  "generated_at": "2026-12-23T02:51:12+00:00",
+  "generated_at": "2026-12-23T10:47:03+00:00",
   "source_id": "dopdx",
   "status": "ok"
 }
