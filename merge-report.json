@@ -641,14 +641,6 @@
       "venue": "The Get Down Music Venue"
     },
     {
-      "dropped": "willamette_week:20429379@2026-12-31T22:00",
-      "kept": "dopdx:17975619",
-      "start_at": "2026-12-31T22:00:00-08:00",
-      "title_dropped": "DJ Mandy",
-      "title_kept": "New Year's Eve 2027 W/ Dj Mandy",
-      "venue": "45 East"
-    },
-    {
       "dropped": "dopdx:18227130",
       "kept": "ticketmaster:rZ7HnEZ1A4eAOd",
       "start_at": "2026-12-31T22:00:00-08:00",
@@ -663,6 +655,14 @@
       "title_dropped": "MOTHER NYE Drag Extravaganza starring RAJA!",
       "title_kept": "Mother Nye Drag Extravaganza Starring Raja!",
       "venue": "Star Theater"
+    },
+    {
+      "dropped": "willamette_week:20429379@2026-12-31T22:00",
+      "kept": "dopdx:17975619",
+      "start_at": "2026-12-31T22:00:00-08:00",
+      "title_dropped": "DJ Mandy",
+      "title_kept": "New Year's Eve 2027 W/ Dj Mandy",
+      "venue": "45 East"
     },
     {
       "dropped": "dopdx:18100795",
@@ -1563,7 +1563,7 @@
   ],
   "event_count": 3356,
   "floor_check": "3356 events against a 3366-event baseline",
-  "generated_at": "2026-12-24T11:46:33+00:00",
+  "generated_at": "2026-12-24T11:57:25+00:00",
   "problems": [],
   "sources": [
     "calagator",
