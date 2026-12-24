@@ -1797,6 +1797,29 @@
       "categories": [
         "outdoors"
       ],
+      "id": "oregon_metro:lichen-and-fungi-bioblitz-2027-03-06",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/lichen-and-fungi-bioblitz-2027-03-06",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2027-03-06T10:30:00-08:00",
+      "title": "Fungi bioblitz",
+      "venue": {
+        "city": "Portland",
+        "name": "Chehalem Ridge Nature Park"
+      }
+    },
+    {
+      "categories": [
+        "outdoors"
+      ],
       "id": "oregon_metro:forest-bathing-walk-2027-03-06",
       "is_all_day": false,
       "listing_url": "https://www.oregonmetro.gov/events/forest-bathing-walk-2027-03-06",
@@ -6398,7 +6421,7 @@
       }
     }
   ],
-  "generated_at": "2026-12-24T03:30:11+00:00",
+  "generated_at": "2026-12-24T11:45:13+00:00",
   "source_id": "oregon_metro",
   "status": "ok"
 }
