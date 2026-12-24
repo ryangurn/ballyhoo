@@ -1057,6 +1057,14 @@
       "venue": "Revolution Hall - Portland"
     },
     {
+      "dropped": "willamette_week:20739813@2027-01-09T21:00",
+      "kept": "ticketmaster:rZ7HnEZ1A47z0N",
+      "start_at": "2027-01-09T21:00:00-08:00",
+      "title_dropped": "ULTRA HIVE",
+      "title_kept": "ULTRA HIVE",
+      "venue": "Star Theater"
+    },
+    {
       "dropped": "willamette_week:14445255@2027-01-09T22:30",
       "kept": "ticketmaster:rZ7HnEZ1A47xfK",
       "start_at": "2027-01-09T22:30:00-08:00",
@@ -1553,9 +1561,9 @@
       "venue": "Jack London Revue"
     }
   ],
-  "event_count": 3341,
-  "floor_check": "3341 events against a 3366-event baseline",
-  "generated_at": "2026-12-24T10:56:52+00:00",
+  "event_count": 3355,
+  "floor_check": "3355 events against a 3366-event baseline",
+  "generated_at": "2026-12-24T11:38:25+00:00",
   "problems": [],
   "sources": [
     "calagator",
