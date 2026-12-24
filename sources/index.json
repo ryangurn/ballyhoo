@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:40:47+00:00",
+  "generated_at": "2026-12-24T17:56:26+00:00",
   "sources": [
     {
       "event_count": 17,
@@ -12,7 +12,7 @@
       "event_count": 276,
       "last_run_at": "2026-12-24T11:53:48+00:00",
       "source_id": "dopdx",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/dopdx.json"
     },
     {
@@ -54,7 +54,7 @@
       "event_count": 282,
       "last_run_at": "2026-12-24T11:45:13+00:00",
       "source_id": "oregon_metro",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/oregon_metro.json"
     },
     {
@@ -66,9 +66,9 @@
     },
     {
       "event_count": 0,
-      "last_run_at": "2026-12-24T10:56:15+00:00",
+      "last_run_at": "2026-12-24T17:55:47+00:00",
       "source_id": "portland_parks",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/portland_parks.json"
     },
     {
