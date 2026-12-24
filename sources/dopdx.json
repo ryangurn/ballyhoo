@@ -6629,6 +6629,36 @@
     },
     {
       "categories": [
+        "music"
+      ],
+      "id": "dopdx:18231074",
+      "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36159069/9cd3b4a6-6390-45d5-beba-0c8530a72908.jpg",
+      "is_all_day": false,
+      "listing_url": "https://dopdx.com/events/2026/12/31/bloody-new-years-eve-tickets",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 13.17,
+        "min": 13.17
+      },
+      "source": {
+        "id": "dopdx",
+        "name": "DoPDX",
+        "url": "https://dopdx.com"
+      },
+      "start_at": "2026-12-31T19:00:00-08:00",
+      "summary": "Start your NYE celebration at High Limit Room's last show of the year, with Crucible of Absolution, Gravesite, At Peace, and Four Dead Seasons. 6:30 Doors ~ 7:00 Music Over in time for your countdown to midnight",
+      "title": "Bloody New Years Eve",
+      "venue": {
+        "address": "720 SE Hawthorne Blvd, Portland, OR, 97214",
+        "city": "Portland",
+        "latitude": 45.512003,
+        "longitude": -122.658169,
+        "name": "The High Limit Room"
+      }
+    },
+    {
+      "categories": [
         "arts"
       ],
       "id": "dopdx:18018900",
@@ -8032,7 +8062,7 @@
       }
     }
   ],
-  "generated_at": "2026-12-24T11:53:48+00:00",
+  "generated_at": "2026-12-24T19:11:09+00:00",
   "source_id": "dopdx",
   "status": "ok"
 }
