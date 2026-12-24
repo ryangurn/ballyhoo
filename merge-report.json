@@ -9,30 +9,6 @@
       "venue": "Arlene Schnitzer Concert Hall"
     },
     {
-      "dropped": "obt:867",
-      "kept": "ticketmaster:Z7r9jZ1AAAkJ7",
-      "start_at": "2026-12-23T19:30:00-08:00",
-      "title_dropped": "George Balanchine's The Nutcracker",
-      "title_kept": "Oregon Ballet w/ George Balanchine's The Nutcracker",
-      "venue": "Keller Auditorium"
-    },
-    {
-      "dropped": "obt:867",
-      "kept": "ticketmaster:Z7r9jZ1AAvzFo",
-      "start_at": "2026-12-23T19:30:00-08:00",
-      "title_dropped": "George Balanchine's The Nutcracker",
-      "title_kept": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
-      "venue": "Keller Auditorium"
-    },
-    {
-      "dropped": "dopdx:17931380",
-      "kept": "ticketmaster:rZ7HnEZ1Afu9k7",
-      "start_at": "2026-12-23T20:00:00-08:00",
-      "title_dropped": "The Three Ds",
-      "title_kept": "The Three Ds - Nog Harder",
-      "venue": "Jack London Revue"
-    },
-    {
       "dropped": "obt:868",
       "kept": "dopdx:17555771",
       "start_at": "2026-12-24T12:00:00-08:00",
@@ -703,6 +679,22 @@
       "title_dropped": "STORYVILLE CONFIDENTIAL \"EAST COAST\" NYE",
       "title_kept": "Storyville Confidential \"West Coast\" Nye",
       "venue": "Jack London Revue"
+    },
+    {
+      "dropped": "obt:867",
+      "kept": "ticketmaster:Z7r9jZ1AAAkJ7",
+      "start_at": "2026-12-23T19:30:00-08:00",
+      "title_dropped": "George Balanchine's The Nutcracker",
+      "title_kept": "Oregon Ballet w/ George Balanchine's The Nutcracker",
+      "venue": "Keller Auditorium"
+    },
+    {
+      "dropped": "obt:867",
+      "kept": "ticketmaster:Z7r9jZ1AAvzFo",
+      "start_at": "2026-12-23T19:30:00-08:00",
+      "title_dropped": "George Balanchine's The Nutcracker",
+      "title_kept": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
+      "venue": "Keller Auditorium"
     },
     {
       "dropped": "obt:831",
@@ -1577,9 +1569,9 @@
       "venue": "Jack London Revue"
     }
   ],
-  "event_count": 3373,
-  "floor_check": "3373 events against a 3366-event baseline",
-  "generated_at": "2026-12-24T03:32:44+00:00",
+  "event_count": 3346,
+  "floor_check": "3346 events against a 3366-event baseline",
+  "generated_at": "2026-12-24T03:43:37+00:00",
   "problems": [],
   "sources": [
     "calagator",
