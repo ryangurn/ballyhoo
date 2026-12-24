@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T15:53:10+00:00",
+  "generated_at": "2026-12-24T16:53:13+00:00",
   "sources": [
     {
       "event_count": 17,
       "last_run_at": "2026-12-24T10:07:14+00:00",
       "source_id": "calagator",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/calagator.json"
     },
     {
@@ -38,9 +38,9 @@
     },
     {
       "event_count": 17,
-      "last_run_at": "2026-12-24T09:27:24+00:00",
+      "last_run_at": "2026-12-24T16:52:21+00:00",
       "source_id": "obt",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/obt.json"
     },
     {
