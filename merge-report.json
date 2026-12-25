@@ -721,6 +721,14 @@
       "venue": "Keller Auditorium"
     },
     {
+      "dropped": "willamette_week:18760049@2027-01-02T09:00",
+      "kept": "portland_farmers_market:psu-farmers-market-2026-2@2027-01-02",
+      "start_at": "2027-01-02T09:00:00-08:00",
+      "title_dropped": "PSU Farmers Market",
+      "title_kept": "PSU Farmers Market",
+      "venue": "PSU Farmers Market"
+    },
+    {
       "dropped": "willamette_week:17586570@2026-12-28T21:00",
       "kept": "ticketmaster:rZ7HnEZ1AKPwu0",
       "start_at": "2026-12-28T21:00:00-08:00",
@@ -1569,9 +1577,9 @@
       "venue": "Showdown Saloon"
     }
   ],
-  "event_count": 3347,
-  "floor_check": "3347 events against a 3366-event baseline",
-  "generated_at": "2026-12-25T13:37:59+00:00",
+  "event_count": 3348,
+  "floor_check": "3348 events against a 3366-event baseline",
+  "generated_at": "2026-12-25T14:00:01+00:00",
   "problems": [],
   "sources": [
     "calagator",
