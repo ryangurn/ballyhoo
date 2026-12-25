@@ -9,22 +9,6 @@
       "venue": "Arlene Schnitzer Concert Hall"
     },
     {
-      "dropped": "dopdx:17555771",
-      "kept": "ticketmaster:Z7r9jZ1AAAkJA",
-      "start_at": "2026-12-24T12:00:00-08:00",
-      "title_dropped": "George Balanchine’s The Nutcracker®",
-      "title_kept": "Oregon Ballet w/ George Balanchine's The Nutcracker",
-      "venue": "Keller Auditorium"
-    },
-    {
-      "dropped": "dopdx:17555771",
-      "kept": "ticketmaster:Z7r9jZ1AAvzFK",
-      "start_at": "2026-12-24T12:00:00-08:00",
-      "title_dropped": "George Balanchine’s The Nutcracker®",
-      "title_kept": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
-      "venue": "Keller Auditorium"
-    },
-    {
       "dropped": "willamette_week:20019942@2026-12-24T12:00",
       "kept": "dopdx:17555771",
       "start_at": "2026-12-24T12:00:00-08:00",
@@ -139,7 +123,7 @@
     {
       "dropped": "willamette_week:20496538@2026-12-26T20:00",
       "kept": "ticketmaster:rZ7HnEZ1A4vb3K",
-      "start_at": "2026-12-26T20:00:00-08:00",
+      "start_at": "2026-12-26T19:30:00-08:00",
       "title_dropped": "The Night After Christmas with Gabriel John and Two-Step Lessons with Peggy",
       "title_kept": "The Night After Christmas with Gabriel John and Two-Step Lessons with Peggy",
       "venue": "Showdown Saloon"
@@ -1141,7 +1125,7 @@
       "kept": "ticketmaster:rZ7HnEZ1Af8J37",
       "start_at": "2027-01-13T20:30:00-08:00",
       "title_dropped": "Whiskey Wednesday with Intermediate Two-Step Lessons and The Spare Parts",
-      "title_kept": "Whiskey Wednesday with Intermediate Two-Step Lessons and J. Killen",
+      "title_kept": "Whiskey Wednesday with Intermediate Two-Step Lessons and The Spare Parts and J. Killen",
       "venue": "Showdown Saloon"
     },
     {
@@ -1553,9 +1537,9 @@
       "venue": "Jack London Revue"
     }
   ],
-  "event_count": 3386,
-  "floor_check": "3386 events against a 3359-event baseline",
-  "generated_at": "2026-12-24T23:47:33+00:00",
+  "event_count": 3383,
+  "floor_check": "3383 events against a 3363-event baseline",
+  "generated_at": "2026-12-25T00:10:43+00:00",
   "problems": [],
   "sources": [
     "calagator",
