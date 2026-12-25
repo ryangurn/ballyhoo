@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:30:15+00:00",
+  "generated_at": "2026-12-25T05:49:18+00:00",
   "sources": [
     {
       "event_count": 17,
@@ -12,14 +12,14 @@
       "event_count": 277,
       "last_run_at": "2026-12-24T23:44:16+00:00",
       "source_id": "dopdx",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/dopdx.json"
     },
     {
       "event_count": 1,
       "last_run_at": "2026-12-24T22:47:01+00:00",
       "source_id": "hillsboro_farmers_markets",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/hillsboro_farmers_markets.json"
     },
     {
@@ -54,12 +54,12 @@
       "event_count": 282,
       "last_run_at": "2026-12-24T23:37:44+00:00",
       "source_id": "oregon_metro",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/oregon_metro.json"
     },
     {
       "event_count": 13,
-      "last_run_at": "2026-12-24T22:46:51+00:00",
+      "last_run_at": "2026-12-25T05:48:42+00:00",
       "source_id": "portland_farmers_market",
       "status": "ok",
       "url": "sources/portland_farmers_market.json"
@@ -89,7 +89,7 @@
       "event_count": 2100,
       "last_run_at": "2026-12-24T23:31:38+00:00",
       "source_id": "willamette_week",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/willamette_week.json"
     }
   ]
