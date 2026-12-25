@@ -20288,6 +20288,34 @@
     },
     {
       "categories": [
+        "market"
+      ],
+      "end_at": "2027-01-02T14:00:00-08:00",
+      "id": "willamette_week:18760049@2027-01-02T09:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/7ivm5bFXnEyltVEZt5ANPQ.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.portlandfarmersmarket.org/event/psu-farmers-market-2026-2/2027-01-02/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-02T09:00:00-08:00",
+      "summary": "Our year-round flagship farmers market at Portland State University average 90 local farmers and food producers every Saturday.",
+      "title": "PSU Farmers Market",
+      "venue": {
+        "city": "Portland",
+        "latitude": 45.515197,
+        "longitude": -122.678367,
+        "name": "PSU Farmers Market"
+      }
+    },
+    {
+      "categories": [
         "family"
       ],
       "end_at": "2027-01-02T13:00:00-08:00",
@@ -32292,10 +32320,10 @@
       "summary": "Come get your hands dirty, meet your neighbors, and help grow the urban forest of tomorrow in Forest Grove! Join Friends of Trees, Centro Cultural, and our Cool Schools partnership, a program that helps schools become cooler, healthier, and more climate resilient by expanding tree canopy. Please arrive by 8:45am to sign-in and be assigned a planting crew. The planting starts at 9:00am. We provide gloves, tools, and guidance, as well as light breakfast snacks and coffee/tea/hot chocolate. We ask that all volunteers dress for the weather, wear sturdy shoes/boots you don't mind getting dirty, and be ready to have fun! How do I register? Register by filling out this quick form . Groups, families, and individuals welcome! Forest Grove was the first location in Oregon where Emerald Ash Borer \\(EAB\\) was discovered in 2022, changing our urban forest almost overnight. Forest Grove High School was hit especially hard, with most of the parking lot canopy made up of green ash. These trees were monitored and inventoried by Centro Cultural's Climate Youth Leadership Program and SavATree. Now it's time to plant the next generation of trees. Trees that are more diverse, better adapted to a changing climate, and able to support our community for decades to come! Under age 18? We request that youth 15 and under volunteer with a parent/guardian. Youth 16 and older can volunteer on their own and will need to hand us a youth waiver form signed by their parent/guardian. Questions? Please check out our Volunteer FAQ webpage . Our team is also happy to assist! Volunteer@friendsoftrees.org volunteer@friendsoftrees.org / 503-595-0213 We look forward to planting together soon! This event is in partnership with the Oregon Department of Forestry.",
       "title": "Forest Grove High School replacement planting",
       "venue": {
-        "address": "1401 Nichols Lane",
+        "address": "1401 Nichols Ln",
         "city": "Forest Grove",
-        "latitude": 45.535175,
-        "longitude": -123.120795,
+        "latitude": 45.53517,
+        "longitude": -123.120791,
         "name": "Forest Grove High School"
       }
     },
@@ -42130,6 +42158,36 @@
         "latitude": 45.478422,
         "longitude": -122.693476,
         "name": "The Portland Ballet"
+      }
+    },
+    {
+      "categories": [
+        "civic"
+      ],
+      "end_at": "2027-01-14T18:30:00-08:00",
+      "id": "willamette_week:20743073@2027-01-14T17:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/d4T-T4tubE6LR_aGKkhn2w.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/events/1194011866902154/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-14T17:00:00-08:00",
+      "summary": "Start the new year with intention, inspiration, and connection! Join the Washington County Young Professionals for a hands-on vision board workshop designed to help you visualize your personal and professional goals for 2027. Take time to reflect on your aspirations, get creative, and connect with fellow young professionals as you create a visual roadmap for the year ahead. We'll also have a brief brainstorming session to help shape the future of our Young Professionals group. Share your ideas for events, networking opportunities, and professional development experiences you'd like to see in 2027! The Young Professionals program brings together emerging leaders \\(primarily ages 18–35\\) to build connections, grow their careers, and engage with the local business community. For questions about the program, contact Ashley at AshleyB@wcchamber.org or Sammi at SammanthaS@wcchamber.org.",
+      "ticket_url": "https://web.washingtoncountychamberor.com/atlas/events/young-professionals-focus-forward-2027-vision-board-workshop-16583/details",
+      "title": "Young Professionals - Focus Forward: 2027 Vision Board Workshop",
+      "venue": {
+        "address": "5193 NE Elam Young Pkwy., Suite A",
+        "city": "Hillsboro",
+        "latitude": 45.531107,
+        "longitude": -122.932417,
+        "name": "Washington County Chamber of Commerce"
       }
     },
     {
@@ -61601,7 +61659,7 @@
       }
     }
   ],
-  "generated_at": "2026-12-25T06:15:52+00:00",
+  "generated_at": "2026-12-25T13:58:43+00:00",
   "source_id": "willamette_week",
   "status": "ok"
 }
