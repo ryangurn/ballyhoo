@@ -9,14 +9,6 @@
       "venue": "Arlene Schnitzer Concert Hall"
     },
     {
-      "dropped": "willamette_week:20019942@2026-12-24T12:00",
-      "kept": "dopdx:17555771",
-      "start_at": "2026-12-24T12:00:00-08:00",
-      "title_dropped": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
-      "title_kept": "George Balanchine’s The Nutcracker®",
-      "venue": "Keller Auditorium"
-    },
-    {
       "dropped": "willamette_week:20517879@2026-12-25T12:00",
       "kept": "dopdx:18121083",
       "start_at": "2026-12-25T12:00:00-08:00",
@@ -1535,11 +1527,43 @@
       "title_dropped": "BURLY-Q REVUE",
       "title_kept": "BURLY-Q REVUE",
       "venue": "Jack London Revue"
+    },
+    {
+      "dropped": "willamette_week:20128996@2027-01-24T14:00",
+      "kept": "ticketmaster:Z7r9jZ1AA7AF9",
+      "start_at": "2027-01-24T14:00:00-08:00",
+      "title_dropped": "Mean Girls",
+      "title_kept": "Mean Girls (Touring)",
+      "venue": "Winningstad Theatre"
+    },
+    {
+      "dropped": "willamette_week:18437942@2027-01-24T14:00",
+      "kept": "ticketmaster:Z7r9jZ1A7JkuF",
+      "start_at": "2027-01-24T14:00:00-08:00",
+      "title_dropped": "Emanuel Ax Plays Beethoven",
+      "title_kept": "Oregon Symphony presents Emanuel Ax Plays Beethoven",
+      "venue": "Arlene Schnitzer Concert Hall"
+    },
+    {
+      "dropped": "willamette_week:20713681@2027-01-24T19:30",
+      "kept": "ticketmaster:rZ7HnEZ1A47Y0d",
+      "start_at": "2027-01-24T19:30:00-08:00",
+      "title_dropped": "Lydia Lunch",
+      "title_kept": "Lydia Lunch",
+      "venue": "Star Theater"
+    },
+    {
+      "dropped": "willamette_week:20689096@2027-01-24T20:00",
+      "kept": "ticketmaster:rZ7HnEZ1A470fd",
+      "start_at": "2027-01-24T20:00:00-08:00",
+      "title_dropped": "Casual Eddie",
+      "title_kept": "Casual Eddie",
+      "venue": "Showdown Saloon"
     }
   ],
-  "event_count": 3383,
-  "floor_check": "3383 events against a 3364-event baseline",
-  "generated_at": "2026-12-25T05:53:12+00:00",
+  "event_count": 3366,
+  "floor_check": "3366 events against a 3364-event baseline",
+  "generated_at": "2026-12-25T06:17:05+00:00",
   "problems": [],
   "sources": [
     "calagator",
