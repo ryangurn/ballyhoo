@@ -929,14 +929,6 @@
       "venue": "Keller Auditorium"
     },
     {
-      "dropped": "willamette_week:20680555@2027-01-07T20:00",
-      "kept": "ticketmaster:rZ7HnEZ1A47oFN",
-      "start_at": "2027-01-07T20:00:00-08:00",
-      "title_dropped": "DALARAN with Stunt Drummer, The Misery Science, & The Grenades&",
-      "title_kept": "DALARAN with Stunt Drummer, The Misery Science, & The Grenades&",
-      "venue": "Dante's"
-    },
-    {
       "dropped": "willamette_week:20522346@2027-01-08T18:30",
       "kept": "ticketmaster:rZ7HnEZ1A4vE0d",
       "start_at": "2027-01-08T18:30:00-08:00",
@@ -1575,11 +1567,19 @@
       "title_dropped": "Casual Eddie",
       "title_kept": "Casual Eddie",
       "venue": "Showdown Saloon"
+    },
+    {
+      "dropped": "willamette_week:20680555@2027-01-07T20:00",
+      "kept": "ticketmaster:rZ7HnEZ1A47oFN",
+      "start_at": "2027-01-07T20:30:00-08:00",
+      "title_dropped": "DALARAN with Stunt Drummer, The Misery Science, & The Grenades&",
+      "title_kept": "DALARAN with Stunt Drummer, & The Misery Science",
+      "venue": "Dante's"
     }
   ],
-  "event_count": 3349,
-  "floor_check": "3349 events against a 3348-event baseline",
-  "generated_at": "2026-12-25T18:55:25+00:00",
+  "event_count": 3353,
+  "floor_check": "3353 events against a 3348-event baseline",
+  "generated_at": "2026-12-25T19:48:11+00:00",
   "problems": [],
   "sources": [
     "calagator",
