@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T14:02:25+00:00",
+  "generated_at": "2026-12-26T15:01:03+00:00",
   "sources": [
     {
       "event_count": 17,
@@ -12,7 +12,7 @@
       "event_count": 236,
       "last_run_at": "2026-12-26T08:58:27+00:00",
       "source_id": "dopdx",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/dopdx.json"
     },
     {
@@ -52,9 +52,9 @@
     },
     {
       "event_count": 282,
-      "last_run_at": "2026-12-26T07:33:03+00:00",
+      "last_run_at": "2026-12-26T15:00:02+00:00",
       "source_id": "oregon_metro",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/oregon_metro.json"
     },
     {
