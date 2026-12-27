@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T08:57:27+00:00",
+  "generated_at": "2026-12-27T12:37:26+00:00",
   "sources": [
     {
       "event_count": 17,
@@ -12,28 +12,28 @@
       "event_count": 191,
       "last_run_at": "2026-12-27T06:24:44+00:00",
       "source_id": "dopdx",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/dopdx.json"
     },
     {
       "event_count": 0,
       "last_run_at": "2026-12-27T05:32:43+00:00",
       "source_id": "hillsboro_farmers_markets",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/hillsboro_farmers_markets.json"
     },
     {
       "event_count": 10,
       "last_run_at": "2026-12-27T06:16:07+00:00",
       "source_id": "hollywood_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/hollywood_farmers_market.json"
     },
     {
       "event_count": 12,
       "last_run_at": "2026-12-27T06:11:51+00:00",
       "source_id": "neighborhood_markets",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/neighborhood_markets.json"
     },
     {
@@ -54,21 +54,21 @@
       "event_count": 282,
       "last_run_at": "2026-12-27T06:06:03+00:00",
       "source_id": "oregon_metro",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/oregon_metro.json"
     },
     {
       "event_count": 13,
       "last_run_at": "2026-12-27T05:31:56+00:00",
       "source_id": "portland_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/portland_farmers_market.json"
     },
     {
       "event_count": 0,
       "last_run_at": "2026-12-27T06:33:44+00:00",
       "source_id": "portland_parks",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/portland_parks.json"
     },
     {
@@ -80,7 +80,7 @@
     },
     {
       "event_count": 14,
-      "last_run_at": "2026-12-27T04:06:31+00:00",
+      "last_run_at": "2026-12-27T12:36:49+00:00",
       "source_id": "vancouver_farmers_market",
       "status": "ok",
       "url": "sources/vancouver_farmers_market.json"
