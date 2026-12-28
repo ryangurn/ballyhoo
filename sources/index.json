@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T12:32:05+00:00",
+  "generated_at": "2026-12-28T15:30:49+00:00",
   "sources": [
     {
       "event_count": 17,
@@ -26,14 +26,14 @@
       "event_count": 10,
       "last_run_at": "2026-12-28T07:10:25+00:00",
       "source_id": "hollywood_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/hollywood_farmers_market.json"
     },
     {
       "event_count": 12,
       "last_run_at": "2026-12-28T07:07:13+00:00",
       "source_id": "neighborhood_markets",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/neighborhood_markets.json"
     },
     {
@@ -47,7 +47,7 @@
       "event_count": 8,
       "last_run_at": "2026-12-28T07:39:03+00:00",
       "source_id": "oregon_city_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/oregon_city_farmers_market.json"
     },
     {
@@ -75,21 +75,21 @@
       "event_count": 818,
       "last_run_at": "2026-12-28T08:01:15+00:00",
       "source_id": "ticketmaster",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/ticketmaster.json"
     },
     {
       "event_count": 13,
-      "last_run_at": "2026-12-28T04:36:18+00:00",
+      "last_run_at": "2026-12-28T15:29:38+00:00",
       "source_id": "vancouver_farmers_market",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/vancouver_farmers_market.json"
     },
     {
       "event_count": 2135,
       "last_run_at": "2026-12-28T08:17:40+00:00",
       "source_id": "willamette_week",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/willamette_week.json"
     }
   ]
