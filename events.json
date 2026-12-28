@@ -74355,29 +74355,6 @@
       "categories": [
         "outdoors"
       ],
-      "id": "oregon_metro:forest-bathing-walk-2027-02-20",
-      "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/forest-bathing-walk-2027-02-20",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "oregon_metro",
-        "name": "Oregon Metro",
-        "url": "https://www.oregonmetro.gov"
-      },
-      "start_at": "2027-02-20T13:00:00-08:00",
-      "title": "Forest bathing walk",
-      "venue": {
-        "city": "Portland",
-        "name": "Smith and Bybee Wetlands Natural Area"
-      }
-    },
-    {
-      "categories": [
-        "outdoors"
-      ],
       "id": "oregon_metro:watercolor-class-botanical-prints-paper-2027-02-20-0",
       "is_all_day": false,
       "listing_url": "https://www.oregonmetro.gov/events/watercolor-class-botanical-prints-paper-2027-02-20-0",
@@ -74395,6 +74372,29 @@
       "venue": {
         "city": "Portland",
         "name": "Chehalem Ridge Nature Park"
+      }
+    },
+    {
+      "categories": [
+        "outdoors"
+      ],
+      "id": "oregon_metro:forest-bathing-walk-2027-02-20",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/forest-bathing-walk-2027-02-20",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2027-02-20T13:00:00-08:00",
+      "title": "Forest bathing walk",
+      "venue": {
+        "city": "Portland",
+        "name": "Smith and Bybee Wetlands Natural Area"
       }
     },
     {
@@ -96113,5 +96113,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-28T19:14:38+00:00"
+  "generated_at": "2026-12-28T22:49:34+00:00"
 }
