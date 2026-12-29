@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:12:11+00:00",
+  "generated_at": "2026-12-29T10:50:11+00:00",
   "sources": [
     {
       "event_count": 17,
@@ -54,7 +54,7 @@
       "event_count": 282,
       "last_run_at": "2026-12-29T04:44:30+00:00",
       "source_id": "oregon_metro",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/oregon_metro.json"
     },
     {
@@ -72,8 +72,8 @@
       "url": "sources/portland_parks.json"
     },
     {
-      "event_count": 820,
-      "last_run_at": "2026-12-29T02:21:39+00:00",
+      "event_count": 818,
+      "last_run_at": "2026-12-29T10:49:24+00:00",
       "source_id": "ticketmaster",
       "status": "ok",
       "url": "sources/ticketmaster.json"
@@ -89,7 +89,7 @@
       "event_count": 2256,
       "last_run_at": "2026-12-29T02:28:50+00:00",
       "source_id": "willamette_week",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/willamette_week.json"
     }
   ]
