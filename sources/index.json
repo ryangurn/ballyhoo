@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:55:43+00:00",
+  "generated_at": "2026-12-29T20:16:54+00:00",
   "sources": [
     {
       "event_count": 17,
@@ -12,7 +12,7 @@
       "event_count": 128,
       "last_run_at": "2026-12-29T13:53:26+00:00",
       "source_id": "dopdx",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/dopdx.json"
     },
     {
@@ -31,16 +31,16 @@
     },
     {
       "event_count": 12,
-      "last_run_at": "2026-12-29T07:30:08+00:00",
+      "last_run_at": "2026-12-29T20:15:50+00:00",
       "source_id": "neighborhood_markets",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/neighborhood_markets.json"
     },
     {
       "event_count": 16,
       "last_run_at": "2026-12-29T14:00:16+00:00",
       "source_id": "obt",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/obt.json"
     },
     {
@@ -54,7 +54,7 @@
       "event_count": 282,
       "last_run_at": "2026-12-29T13:45:37+00:00",
       "source_id": "oregon_metro",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/oregon_metro.json"
     },
     {
@@ -68,7 +68,7 @@
       "event_count": 0,
       "last_run_at": "2026-12-29T13:57:52+00:00",
       "source_id": "portland_parks",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/portland_parks.json"
     },
     {
