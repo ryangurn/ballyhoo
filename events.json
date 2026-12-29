@@ -1073,6 +1073,34 @@
     },
     {
       "categories": [
+        "family"
+      ],
+      "end_at": "2026-12-29T10:30:00-08:00",
+      "id": "willamette_week:20802624@2026-12-29T09:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/fe5023d6-7e53-42a2-b2aa-b93e19cac158.large.png",
+      "is_all_day": false,
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-29T09:30:00-08:00",
+      "summary": "Get ready to dance, rhyme, and listen to fun stories, then stay and play. Perfect for active toddlers ages 1-3, older siblings welcome. Prepárate para leer, rimar y bailar, luego quédate a jugar. Pe rfecto para niños activos de 1 a 3 años, hermanos mayores son bienvenidos. https://or-cornelius.civicplus.com/calendar.aspx?EID=2549",
+      "title": "Movers & Shakers | Pequiños Activos",
+      "venue": {
+        "address": "1370 N Adair St",
+        "city": "Cornelius",
+        "latitude": 45.5197386178146,
+        "longitude": -123.05865727043835,
+        "name": "Cornelius Public Library"
+      }
+    },
+    {
+      "categories": [
         "music"
       ],
       "id": "willamette_week:20457704@2026-12-29T09:30",
@@ -2713,6 +2741,10 @@
       "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/33156726/7a6103b7-2274-4ff7-8afd-c987a2774911.jpg",
       "is_all_day": false,
       "listing_url": "https://dopdx.com/events/2026/12/29/kat-edmonson-tickets",
+      "merged_sources": [
+        "dopdx",
+        "willamette_week"
+      ],
       "price": {
         "currency": "USD",
         "is_free": false
@@ -2851,6 +2883,35 @@
         "latitude": 45.548125,
         "longitude": -122.621149,
         "name": "Foot Traffic Northeast"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "id": "willamette_week:20322761@2026-12-29T18:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/S-mHmTXnuE-oFlyR75cfxw.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.bandsintown.com/e/109067995?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=event",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-29T18:00:00-08:00",
+      "summary": "Come enjoy dinner, drinks, and live music with me on the 30th floor of the US Bank Tower \\(The Big Pink\\)! I’ll be playing a mix of your favorite covers while you eat, sip, chat, and take in the stunning views of the city. A perfect backdrop for a night out!",
+      "ticket_url": "https://www.bandsintown.com/t/109067995?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "title": "Camille Tredoux",
+      "venue": {
+        "address": "111 SW 5th Avenue",
+        "city": "Portland",
+        "latitude": 45.5222146,
+        "longitude": -122.6759475,
+        "name": "Portland City Grill"
       }
     },
     {
@@ -3919,6 +3980,10 @@
       "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35343303/2e781c43-b0bc-4e6c-a410-b8af88de0b3e.jpg",
       "is_all_day": false,
       "listing_url": "https://dopdx.com/events/2026/12/29/two-step-tuesday-with-best-intentions-and-dance-lessons-with-robbie-tickets",
+      "merged_sources": [
+        "dopdx",
+        "willamette_week"
+      ],
       "price": {
         "currency": "USD",
         "is_free": false,
@@ -5452,33 +5517,6 @@
     },
     {
       "categories": [
-        "community"
-      ],
-      "end_at": "2026-12-30T18:00:00-08:00",
-      "id": "willamette_week:19957049@2026-12-30T15:00",
-      "is_all_day": false,
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-30T15:00:00-08:00",
-      "summary": "Do you need one-on-one assistance with your digital questions? Join us for drop-in sessions. ¿Necesitas ayuda personalizada con tus preguntas digitales? Únete a nuestras sesiones sin cita previa. Este es un programa en inglés.﻿ https://or-cornelius.civicplus.com/calendar.aspx?EID=2800",
-      "title": "Digital Navigator",
-      "venue": {
-        "address": "1370 N Adair St",
-        "city": "Cornelius",
-        "latitude": 45.5197386178146,
-        "longitude": -123.05865727043835,
-        "name": "Cornelius Public Library"
-      }
-    },
-    {
-      "categories": [
         "family"
       ],
       "end_at": "2026-12-30T18:00:00-08:00",
@@ -5504,6 +5542,33 @@
         "latitude": 45.3628103,
         "longitude": -122.835479,
         "name": "Langer's Entertainment Center"
+      }
+    },
+    {
+      "categories": [
+        "community"
+      ],
+      "end_at": "2026-12-30T18:00:00-08:00",
+      "id": "willamette_week:19957049@2026-12-30T15:00",
+      "is_all_day": false,
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-30T15:00:00-08:00",
+      "summary": "Do you need one-on-one assistance with your digital questions? Join us for drop-in sessions. ¿Necesitas ayuda personalizada con tus preguntas digitales? Únete a nuestras sesiones sin cita previa. Este es un programa en inglés.﻿ https://or-cornelius.civicplus.com/calendar.aspx?EID=2800",
+      "title": "Digital Navigator",
+      "venue": {
+        "address": "1370 N Adair St",
+        "city": "Cornelius",
+        "latitude": 45.5197386178146,
+        "longitude": -123.05865727043835,
+        "name": "Cornelius Public Library"
       }
     },
     {
@@ -6270,6 +6335,34 @@
         "latitude": 45.505242,
         "longitude": -122.654358,
         "name": "Funhouse Lounge"
+      }
+    },
+    {
+      "categories": [
+        "film"
+      ],
+      "id": "willamette_week:20802607@2026-12-30T18:45",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/zuWsZn6ffE6wI2htQHTHaQ.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/events/3671370716360162/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-30T18:45:00-08:00",
+      "summary": "Arthur Miller's powerful drama comes to the cinema with National Theatre Live's ALL MY SONS. Limited Engagement: Two screenings only! Sunday at 2:00p and Wednesday at 6:45p. Don't miss your chance to experience this acclaimed stage production on screen. Get your tickets now! https://pdx.livingroomtheaters.com/movie/national-theatre-live-all-my-sons",
+      "title": "National Theatre Live - All My Sons",
+      "venue": {
+        "address": "341 SW 10th Ave",
+        "city": "Portland",
+        "latitude": 45.5223388672,
+        "longitude": -122.6813812256,
+        "name": "Living Room Theaters"
       }
     },
     {
@@ -7648,6 +7741,34 @@
         "latitude": 45.561001,
         "longitude": -122.6617039,
         "name": "Curious Comedy Theater"
+      }
+    },
+    {
+      "categories": [
+        "food"
+      ],
+      "id": "willamette_week:20463551@2026-12-31T00:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/oVIrTvaelUSm8e6f5i-N-Q.large.png",
+      "is_all_day": true,
+      "listing_url": "https://www.willamettewines.com/event/thursday-night-dinner-at-tumwater-vineyard/32094/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-31T00:00:00-08:00",
+      "summary": "Ring in the new year at Tumwater Vineyard with our New Year's Eve Thursday Night Dinner. A crab-stuffed lobster tail served with roasted winter squash with pomegranate and mint and a mixed green salad in Champagne vinaigrette, paired with the 2022 Estate Sparkling. Light bites, wine by the glass or bottle, beer, cider, and non-alcoholic options are also available. This dinner is ticketed, and a $20 deposit is required to hold your table.",
+      "title": "Thursday Night Dinner at Tumwater Vineyard",
+      "venue": {
+        "address": "375 SW Barrel House Wy",
+        "city": "West Linn",
+        "latitude": 45.33555,
+        "longitude": -122.67914,
+        "name": "Tumwater Vineyard"
       }
     },
     {
@@ -9086,6 +9207,35 @@
         "latitude": 45.511931,
         "longitude": -122.644945,
         "name": "Cinemagic Theater"
+      }
+    },
+    {
+      "categories": [
+        "family"
+      ],
+      "end_at": "2026-12-31T18:00:00-08:00",
+      "id": "willamette_week:20526801@2026-12-31T15:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/3f41e6b7-87bc-4df4-87f7-f09a0bbc793e.large.JPG",
+      "is_all_day": false,
+      "listing_url": "https://langersfun.com/event/happy-hour-3-2-2-2-3/2026-12-31/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-31T15:00:00-08:00",
+      "summary": "Langer's Happy Hour is for the whole family! We’ve got half-off arcade play, attractions, beer, house wine, well drinks, and all our seasonal and house cocktails! Come see why we have the best happy hour around! Available Monday through Friday from 3pm to 6pm!",
+      "title": "Happy Hour",
+      "venue": {
+        "address": "21650 SW Langer Farms Pkwy",
+        "city": "Sherwood",
+        "latitude": 45.3628103,
+        "longitude": -122.835479,
+        "name": "Langer's Entertainment Center"
       }
     },
     {
@@ -11212,6 +11362,10 @@
       "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35684835/6562b678-78a6-410e-a416-f9dd5e984ee9.png",
       "is_all_day": false,
       "listing_url": "https://dopdx.com/events/2026/12/31/new-year-new-diva-nye-disco-spa-tickets",
+      "merged_sources": [
+        "dopdx",
+        "willamette_week"
+      ],
       "price": {
         "currency": "USD",
         "is_free": false,
@@ -11225,6 +11379,7 @@
       },
       "start_at": "2026-12-31T20:00:00-08:00",
       "summary": "Klip Klop Productions, Divapalooza and Holocene invite you to New Year, New Diva! Bright, Shiny and Renewed! Step into the new year with a totally unique NYE experience! \"New Year, New Diva\" is a celebration of Renewal, Rejuvenation, and Rejoicification. Whether you want to make it an early night or dance until the early morning, we have an experience crafted just for you. Shake off the past and groove into the new year with an incredible lineup of DJs, dancers, and drag artists. The Vibe &amp; Music: Trust our two favorite DJs to keep you moving all night long with a seamless mix of house, techno, bass, pop, and electric. The dance floor is the place to be. Dress code? Bright colors and all things shiny and anything comfortable and spa approved! I wanna see robes and fun two piece sets! The Performances: We are thrilled to feature an iconic local lineup of drag divas and incredible go-go dancers rotating throughout the night on the dance floor. 9:30 PM DIVAS: Khadijah Diamond, Luciano Verinotti, Mona Chrome 11:55 PM DIVA (Pre Ball Drop Show): Jay Colby 1:00 AM DIVA: Ilani Nova Dancers: Chai, Papi, Silk DJs: bluehorsegrandmother (8-9:30), Sappho (10-11:55), emojiheap (12-2) Special NYE Activities: The Renewal Ritual: We believe NYE is an opportunity to commit to new habits or release the past. We will have a giant tapestry/piece of art for you to sign, and an opportunity to write out your intentions for and things you want to leave behind in the new year VIP Glow-Up Kits: VIP guests will receive gift bags complete with a \"renewal kit.\" Photobooth: Capture your stunning new year look at our gorgeous, decked-out photo booth! Event Details: Date: Thursday, December 31st Time: 8:00 PM to 2:00 AM (Showtimes at 9:30 PM, 11:50 PM, 1 AM) Location: Holocene Tickets are tiered pricing - buy now to lock in the best price!",
+      "ticket_url": "https://www.etix.com/ticket/p/67735162/new-yearnew-divanye-disco-spa-21-portland-holocene",
       "title": "New Year, New Diva: Nye Disco Spa",
       "venue": {
         "address": "1001 SE Morrison",
@@ -11242,6 +11397,10 @@
       "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35379473/85499b1e-ce44-48f6-bfcb-bb1f52ed1ede.jpg",
       "is_all_day": false,
       "listing_url": "https://dopdx.com/events/2026/12/31/glitterfox-camp-crush-new-year-s-eve-tickets",
+      "merged_sources": [
+        "dopdx",
+        "willamette_week"
+      ],
       "price": {
         "currency": "USD",
         "is_free": false
@@ -11692,6 +11851,37 @@
     },
     {
       "categories": [
+        "arts"
+      ],
+      "end_at": "2027-01-01T00:00:00-08:00",
+      "id": "willamette_week:19784843@2026-12-31T20:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/e978361b-97f5-46be-a303-5cb31fe8a7fa.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/events/808826488551183/808826561884509",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2026-12-31T20:00:00-08:00",
+      "summary": "Best karaoke hosts around! Craig and Taresa host karaoke at the Red Rooster Saloon every Thursday and Saturday night. Join us for a seriously fun night!",
+      "title": "Totally Kroaked Karaoke",
+      "venue": {
+        "address": "2004 Main St #110",
+        "city": "Forest Grove",
+        "latitude": 45.519786,
+        "longitude": -123.1123,
+        "name": "Red Rooster Saloon"
+      }
+    },
+    {
+      "categories": [
         "outdoors"
       ],
       "end_at": "2027-01-01T01:30:00-08:00",
@@ -11869,37 +12059,6 @@
       "title": "Totally Kroaked Karaoke",
       "venue": {
         "address": "2004 Main Street, Suite 110",
-        "city": "Forest Grove",
-        "latitude": 45.519786,
-        "longitude": -123.1123,
-        "name": "Red Rooster Saloon"
-      }
-    },
-    {
-      "categories": [
-        "arts"
-      ],
-      "end_at": "2027-01-01T00:00:00-08:00",
-      "id": "willamette_week:19784843@2026-12-31T20:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/e978361b-97f5-46be-a303-5cb31fe8a7fa.large.png",
-      "is_all_day": false,
-      "listing_url": "https://www.facebook.com/events/808826488551183/808826561884509",
-      "price": {
-        "currency": "USD",
-        "is_free": true,
-        "max": 0.0,
-        "min": 0.0
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2026-12-31T20:00:00-08:00",
-      "summary": "Best karaoke hosts around! Craig and Taresa host karaoke at the Red Rooster Saloon every Thursday and Saturday night. Join us for a seriously fun night!",
-      "title": "Totally Kroaked Karaoke",
-      "venue": {
-        "address": "2004 Main St #110",
         "city": "Forest Grove",
         "latitude": 45.519786,
         "longitude": -123.1123,
@@ -15359,6 +15518,36 @@
     },
     {
       "categories": [
+        "arts"
+      ],
+      "id": "willamette_week:19784843@2027-01-01T20:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/e978361b-97f5-46be-a303-5cb31fe8a7fa.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/profile.php?id=61553333798974",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-01T20:00:00-08:00",
+      "summary": "Craig and Taresa host karaoke at the Red Rooster Saloon every Thursday, Friday and Saturday, starting at 8 p.m.",
+      "title": "Totally Kroaked Karaoke",
+      "venue": {
+        "address": "2004 Main St #110",
+        "city": "Forest Grove",
+        "latitude": 45.519786,
+        "longitude": -123.1123,
+        "name": "Red Rooster Saloon"
+      }
+    },
+    {
+      "categories": [
         "music"
       ],
       "id": "willamette_week:19570773@2027-01-01T20:00",
@@ -15476,6 +15665,35 @@
         "latitude": 45.395589,
         "longitude": -122.742871,
         "name": "The Headliners Club"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "id": "willamette_week:20802601@2027-01-01T21:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/SRi33s1vkEyh8A8zyVXbCQ.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/events/917173241455262/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-01T21:00:00-08:00",
+      "summary": "“Not a band. Not DJ’s. We throw parties for the music we love.” What started as an impromptu party at a small dive bar in Los Angeles has now turned into a recurring community driven event in over 50 cities internationally. Emo Nite creates a space for people to passionately sing along to their favorite emo/pop-punk songs, forge new friendships, and be unapologetically themselves.",
+      "ticket_url": "https://www.etix.com/ticket/p/77185808/emo-nite-at-holocene-presented-by-emo-nite-la-21event-portland-holocene",
+      "title": "Emo Nite at Holocene presented by Emo Nite LA - 21+ event",
+      "venue": {
+        "address": "1001 SE Morrison St",
+        "city": "Portland",
+        "latitude": 45.5175819397,
+        "longitude": -122.6553573608,
+        "name": "Holocene"
       }
     },
     {
@@ -17919,6 +18137,37 @@
       "categories": [
         "arts"
       ],
+      "end_at": "2027-01-03T01:00:00-08:00",
+      "id": "willamette_week:19784843@2027-01-02T20:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/e978361b-97f5-46be-a303-5cb31fe8a7fa.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/profile.php?id=61553333798974",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-02T20:00:00-08:00",
+      "summary": "This event listing provided as a free service by News in the Grove, Forest Grove's hyperlocal newspaper. Visit our curated Forest Grove events calendar at this url: newsinthegrove.com/events. Best Karaoke Hosts around! Craig and Taresa will be at the Red Rooster for karaoke every Thursday, Friday and Saturday night. Join us for a seriously fun night!",
+      "title": "Totally Kroaked Karaoke",
+      "venue": {
+        "address": "2004 Main St #110",
+        "city": "Forest Grove",
+        "latitude": 45.519786,
+        "longitude": -123.1123,
+        "name": "Red Rooster Saloon"
+      }
+    },
+    {
+      "categories": [
+        "arts"
+      ],
       "id": "willamette_week:20796305@2027-01-02T20:00",
       "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/tCjIxF48Tky00jSh94HXRg.large.jpg",
       "is_all_day": false,
@@ -17971,37 +18220,6 @@
         "latitude": 45.5514335632,
         "longitude": -122.6758499146,
         "name": "Mississippi Studios"
-      }
-    },
-    {
-      "categories": [
-        "arts"
-      ],
-      "end_at": "2027-01-03T01:00:00-08:00",
-      "id": "willamette_week:19784843@2027-01-02T20:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/e978361b-97f5-46be-a303-5cb31fe8a7fa.large.png",
-      "is_all_day": false,
-      "listing_url": "https://www.facebook.com/events/808826488551183/808826561884509",
-      "price": {
-        "currency": "USD",
-        "is_free": true,
-        "max": 0.0,
-        "min": 0.0
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2027-01-02T20:00:00-08:00",
-      "summary": "This event listing provided as a free service by News in the Grove, Forest Grove's hyperlocal newspaper. Visit our curated Forest Grove events calendar at this url: newsinthegrove.com/events. Best Karaoke Hosts around! Craig and Taresa will be at the Red Rooster for karaoke every Thursday and Saturday night. Join us for a seriously fun night!",
-      "title": "Totally Kroaked Karaoke",
-      "venue": {
-        "address": "2004 Main St #110",
-        "city": "Forest Grove",
-        "latitude": 45.519786,
-        "longitude": -123.1123,
-        "name": "Red Rooster Saloon"
       }
     },
     {
@@ -18284,6 +18502,35 @@
         "latitude": 45.50122605,
         "longitude": -122.65284748,
         "name": "Showdown Saloon"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "id": "willamette_week:20802602@2027-01-02T21:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/otR5uXxb5k--qjDEC8SGCQ.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/events/2615636858915717/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-02T21:00:00-08:00",
+      "summary": "Cumbiatron | The Cumbia Rave A non stop Cumbia Dance Party like no other. Dance the night away at this immersive journey through the world's best dance music. Cumbia, Decorations, Dancing, More Cumbia, Drinks, Food, More Dancing, More Bass, More Fun, Even More Cumbia. \\#cumbiatron \\#thecumbiarave",
+      "ticket_url": "https://www.etix.com/ticket/p/95528223/cumbiatronthe-cumbia-rave-21-portland-holocene",
+      "title": "CUMBIATRON: THE CUMBIA RAVE - 21+",
+      "venue": {
+        "address": "1001 SE Morrison St",
+        "city": "Portland",
+        "latitude": 45.5175819397,
+        "longitude": -122.6553573608,
+        "name": "Holocene"
       }
     },
     {
@@ -20691,6 +20938,10 @@
       "image_url": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
       "is_all_day": false,
       "listing_url": "https://www.ticketweb.com/event/arthur-buezo-followed-by-sinferno-dantes-tickets/15141423",
+      "merged_sources": [
+        "ticketmaster",
+        "willamette_week"
+      ],
       "price": {
         "currency": "USD",
         "is_free": false,
@@ -21932,6 +22183,34 @@
     },
     {
       "categories": [
+        "outdoors"
+      ],
+      "id": "willamette_week:20713797@2027-01-05T09:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/77f2234c-9a7d-4167-870a-3bc5ee246c00.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.portland.gov/parks/events/2027/1/5/south-park-blocks-gardening-and-turf-crew",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-05T09:00:00-08:00",
+      "summary": "Join the Friends of South Park Blocks for a morning in the park!",
+      "title": "South Park Blocks Gardening and Turf Crew",
+      "venue": {
+        "address": "main entrance",
+        "city": "Portland",
+        "latitude": 45.5135885842209,
+        "longitude": -122.683969990652,
+        "name": "South Park Blocks"
+      }
+    },
+    {
+      "categories": [
         "arts"
       ],
       "id": "willamette_week:20457703@2027-01-05T09:00",
@@ -21987,6 +22266,34 @@
         "latitude": 45.30837,
         "longitude": -122.9446,
         "name": "Zenzari Copy & Print Shop"
+      }
+    },
+    {
+      "categories": [
+        "family"
+      ],
+      "end_at": "2027-01-05T10:30:00-08:00",
+      "id": "willamette_week:20802624@2027-01-05T09:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/fe5023d6-7e53-42a2-b2aa-b93e19cac158.large.png",
+      "is_all_day": false,
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-05T09:30:00-08:00",
+      "summary": "Get ready to dance, rhyme, and listen to fun stories, then stay and play. Perfect for active toddlers ages 1-3, older siblings welcome. Prepárate para leer, rimar y bailar, luego quédate a jugar. Pe rfecto para niños activos de 1 a 3 años, hermanos mayores son bienvenidos. https://or-cornelius.civicplus.com/calendar.aspx?EID=2625",
+      "title": "Movers & Shakers | Pequiños Activos",
+      "venue": {
+        "address": "1370 N Adair St",
+        "city": "Cornelius",
+        "latitude": 45.5197386178146,
+        "longitude": -123.05865727043835,
+        "name": "Cornelius Public Library"
       }
     },
     {
@@ -22724,6 +23031,34 @@
     },
     {
       "categories": [
+        "family"
+      ],
+      "end_at": "2027-01-05T17:00:00-08:00",
+      "id": "willamette_week:16313814@2027-01-05T16:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/b48c768e-5ab9-4073-8726-93f498d70930.large.png",
+      "is_all_day": false,
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-05T16:00:00-08:00",
+      "summary": "Get ready to learn some engineering skills through LEGO play! Each week we will have different challenges for you to work on. ¡Prepárate para aprender algunas habilidades de ingenieria a través del juego con LEGO! Cada semana tendremos diferentes retos para que trabajes. https://or-cornelius.civicplus.com/calendar.aspx?EID=2814",
+      "title": "Legopalooza",
+      "venue": {
+        "address": "1370 N Adair St",
+        "city": "Cornelius",
+        "latitude": 45.521109,
+        "longitude": -123.055072,
+        "name": "Drake Learning Center"
+      }
+    },
+    {
+      "categories": [
         "arts"
       ],
       "end_at": "2027-01-05T18:15:00-08:00",
@@ -23140,6 +23475,34 @@
         "latitude": 45.464905,
         "longitude": -122.578804,
         "name": "The Station at Springwater"
+      }
+    },
+    {
+      "categories": [
+        "tech"
+      ],
+      "id": "willamette_week:20802593@2027-01-05T19:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cW3ZGgN-50i6ogAMRPXkIg.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/events/1149550897917924/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-05T19:00:00-08:00",
+      "summary": "Long before the arrival of Columbus and other Europeans, Indigenous peoples were exploring continents, engineering ecosystems, and building powerful empires across the Americas. In Mammoths and Empire \\(Pegasus Books\\), archaeologist Todd J. Braje reveals the sweeping, often overlooked story of more than 15,000 years of human history in the Americas — beginning with Ice Age explorers navigating unfamiliar lands filled with mammoths and giant predators, and culminating in the rise of agricultural communities, cities, and empires that rivaled any in the ancient world. This is not a tale of vanished peoples or \"primitive\" cultures, but a bold recentering of American history as Indigenous history and a celebration of the enduring traditions of Indigenous peoples. Blending storytelling with cutting-edge science, Mammoths and Empire reveals how archaeologists study the past and how scientists unearth the stories of deep history. Along the way, Braje dismantles popular myths, confronts pseudoscience, and centers Indigenous knowledge, demonstrating how Native communities actively shaped and stewarded the landscapes, waterways, and environments around them long before European arrival. More than just history, Mammoths and Empire is a book about American futures. As modern societies face climate change, biodiversity loss, and social instability, the deep history of the Americas offers roadmaps for resilience and sustainability. This book reveals why archaeology matters — not just for understanding where we came from, but for imagining where we might go next. Braje will be joined in conversation by David G. Lewis, Assistant Professor of Anthropology and Indigenous Studies at Oregon State University and author of Tribal Histories of the Willamette Valley; and Lexie Briggs, Marketing and Communications Specialist at the University of Oregon Museum of Natural and Cultural History. Buy the book: https://www.powells.com/events/todd-j-braje-9798897102556",
+      "title": "Powell's Presents: Todd J. Braje in Conversation With David G. Lewis & Lexie Briggs",
+      "venue": {
+        "address": "1005 W Burnside St",
+        "city": "Portland",
+        "latitude": 45.5231895447,
+        "longitude": -122.6814193726,
+        "name": "Powell's City of Books"
       }
     },
     {
@@ -27390,6 +27753,66 @@
     },
     {
       "categories": [
+        "music"
+      ],
+      "id": "willamette_week:20802603@2027-01-07T20:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/RHaB0dNMnUSNmUsC_4dW0A.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/events/1515727340495197/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-07T20:00:00-08:00",
+      "summary": "Based in Portland, Oregon, Tenants is an American-Spanish alt-disco trio: Ryan Logan \\(Sacramento\\), Michi Maestre \\(Seville\\) and Nate Martin \\(Portland\\). The three-piece band performs live as a six-piece. Their sound brings together 1970s disco, 1980s art rock and city pop with contemporary electro-funk and psychedelic rock.Romantic, atmospheric and euphoric, their songs explore the distance between the future they imagined growing up in the ’90s and the world they inherited. Sleepin’ On A Promise, their second album, is about holding on to love, connection and the possibility of a better future. Electro-pop trio New Body Electric experiments with the worlds of sound in indie pop, funk, psychedelic rock, and surf rock. Often described as a blend of Tame Impala x MGMT x The Strokes, their self-produced tracks create a dreamy & energetic vibration…complete with electrified instrumentals, crunchy guitar hooks \\(Evan Smoker\\), and lush split-vocals \\(Leah Vautar & Aaron Peterson\\). Good Time Cowboy is fresh on the scene and hitting the ground running. Formed in 2026 this high energy trio brings with them a broad range of influences including punk, psych rock, doom metal, hardcore, post-punk, but anything that has a fat bass line and a dance beat to git down to will do. Hyped to be heard and happy to be here, it's a good time guaranteed.",
+      "ticket_url": "https://www.etix.com/ticket/p/30707871/tenants-new-body-electric-good-time-cowboy-21-portland-holocene",
+      "title": "Tenants // New Body Electric // Good Time Cowboy - 21+",
+      "venue": {
+        "address": "1001 SE Morrison St",
+        "city": "Portland",
+        "latitude": 45.5175819397,
+        "longitude": -122.6553573608,
+        "name": "Holocene"
+      }
+    },
+    {
+      "categories": [
+        "arts"
+      ],
+      "end_at": "2027-01-08T00:00:00-08:00",
+      "id": "willamette_week:19784843@2027-01-07T20:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/e978361b-97f5-46be-a303-5cb31fe8a7fa.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/profile.php?id=61553333798974",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-07T20:00:00-08:00",
+      "summary": "Best karaoke hosts around! Craig and Taresa host karaoke at the Red Rooster Saloon every Thursday, Friday and Saturday night. Join us for a seriously fun night!",
+      "title": "Totally Kroaked Karaoke",
+      "venue": {
+        "address": "2004 Main St #110",
+        "city": "Forest Grove",
+        "latitude": 45.519786,
+        "longitude": -123.1123,
+        "name": "Red Rooster Saloon"
+      }
+    },
+    {
+      "categories": [
         "nightlife"
       ],
       "end_at": "2027-01-08T02:00:00-08:00",
@@ -27444,37 +27867,6 @@
       "title": "Totally Kroaked Karaoke",
       "venue": {
         "address": "2004 Main Street, Suite 110",
-        "city": "Forest Grove",
-        "latitude": 45.519786,
-        "longitude": -123.1123,
-        "name": "Red Rooster Saloon"
-      }
-    },
-    {
-      "categories": [
-        "arts"
-      ],
-      "end_at": "2027-01-08T00:00:00-08:00",
-      "id": "willamette_week:19784843@2027-01-07T20:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/e978361b-97f5-46be-a303-5cb31fe8a7fa.large.png",
-      "is_all_day": false,
-      "listing_url": "https://www.facebook.com/events/808826488551183/808826561884509",
-      "price": {
-        "currency": "USD",
-        "is_free": true,
-        "max": 0.0,
-        "min": 0.0
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2027-01-07T20:00:00-08:00",
-      "summary": "Best karaoke hosts around! Craig and Taresa host karaoke at the Red Rooster Saloon every Thursday and Saturday night. Join us for a seriously fun night!",
-      "title": "Totally Kroaked Karaoke",
-      "venue": {
-        "address": "2004 Main St #110",
         "city": "Forest Grove",
         "latitude": 45.519786,
         "longitude": -123.1123,
@@ -28980,6 +29372,34 @@
     },
     {
       "categories": [
+        "music"
+      ],
+      "id": "willamette_week:20803958@2027-01-08T19:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/YV42pG63_EGDJsZ2eLvs7A.large.png",
+      "is_all_day": false,
+      "listing_url": "https://albertarosetheatre.com/event/asher-fulero-friends-featuring-curtis-salgado/alberta-rose-theatre/portland-oregon/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-08T19:00:00-08:00",
+      "summary": "Asher Fulero and Friends bring you an amazing night of music with some of Portland's finest musicians, with an opening set of songs and stories by Curtis Salgado with Ben Rice, celebrating the release of his new book, Walk a Mile in my Blues. Veteran Portland-based Keyboardist/Singer/Producer Asher Fulero has an extensive and diverse 30-year resume that stretches across genre lines, demonstrating his love for both rooted artistic traditions and forward-thinking modern art, and reveals an artist on an unrelenting mission to expand his own horizons. In Asher Fulero & Friends you'll find the best players around, taking chances while having fun all under the steady hand of Fulero's effortless keyboard mastery, relentlessly upbeat and danceable selections, surprise conducted improvisation detours, and ego-less traffic-direction; letting everyone in his world-class band be seen and heard while fostering amazing spontaneous moments and one-time-only musical interactions that are ephemeral and memorable. Recent \"Friends\" include: Sarah Clarke \\(The Motet\\), Lo Steele, Curtis Salgado, Steve Berlin \\(Los Lobos\\), Jeff Pevar \\(CSNY, Joe Cocker\\), Charlie Brown III \\(Mononeon\\), Grant Schrof & Jason Gray \\(Polyrhythmics\\), Camille Tredoux \\(The Voice\\), Andy Coe \\(McTuff\\), Scott Pemberton, and many more. Tonight's lineup includes: Curtis Salgado Lo Steele Charlie Brown III Ben Rice Aniana Darvey Santner Brett McConnell David Hagen Chelsea Luker Kyle Molitor Minors ok when accompanied by a parent or guardian. Review our venue FAQ here ALL SALES ARE FINAL. PLEASE, DOUBLE CHECK YOUR ORDER BEFORE PURCHASING. NO REFUNDS. If your billing address is located outside a 250 mile radius of Portland, you will need to purchase tickets either in person or by phone by calling \\(503\\) 764-4131, or our office at \\(503\\) 719-6055. Thank You!",
+      "title": "Doors: 7 pm Show",
+      "venue": {
+        "address": "3000 NE Alberta St",
+        "city": "Portland",
+        "latitude": 45.5588302612,
+        "longitude": -122.634552002,
+        "name": "Alberta Rose Theatre"
+      }
+    },
+    {
+      "categories": [
         "nightlife"
       ],
       "end_at": "2027-01-24T21:00:00-08:00",
@@ -29583,6 +30003,36 @@
     },
     {
       "categories": [
+        "arts"
+      ],
+      "id": "willamette_week:19784843@2027-01-08T20:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/e978361b-97f5-46be-a303-5cb31fe8a7fa.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/profile.php?id=61553333798974",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-08T20:00:00-08:00",
+      "summary": "Craig and Taresa host karaoke at the Red Rooster Saloon every Thursday, Friday and Saturday, starting at 8 p.m.",
+      "title": "Totally Kroaked Karaoke",
+      "venue": {
+        "address": "2004 Main St #110",
+        "city": "Forest Grove",
+        "latitude": 45.519786,
+        "longitude": -123.1123,
+        "name": "Red Rooster Saloon"
+      }
+    },
+    {
+      "categories": [
         "music"
       ],
       "end_at": "2027-01-08T22:30:00-08:00",
@@ -29854,6 +30304,35 @@
     },
     {
       "categories": [
+        "music"
+      ],
+      "id": "willamette_week:20802604@2027-01-08T21:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/SZTY9WFTqEappjCegdfWlw.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/events/1755181039356825/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-08T21:00:00-08:00",
+      "summary": "A Night of Party Girl Anthems, Remixes, Bangers & Club Hits. It's not a phase. Get over it. A Lights & Music Collective Event",
+      "ticket_url": "https://www.etix.com/ticket/p/60571175/party-girla-night-of-party-girl-anthems-21-portland-holocene",
+      "title": "PARTY GIRL: A NIGHT OF PARTY GIRL ANTHEMS",
+      "venue": {
+        "address": "1001 SE Morrison St",
+        "city": "Portland",
+        "latitude": 45.5175819397,
+        "longitude": -122.6553573608,
+        "name": "Holocene"
+      }
+    },
+    {
+      "categories": [
         "community"
       ],
       "end_at": "2027-01-09T02:00:00-08:00",
@@ -29881,6 +30360,34 @@
         "latitude": 45.5165836,
         "longitude": -122.6300034,
         "name": "The Midnight PDX & The Six Venue"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "id": "willamette_week:20802594@2027-01-08T21:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/Hlv3fnILfUeM7GFmR1g9jw.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/events/4895991570624897/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-08T21:00:00-08:00",
+      "summary": "From the Eisner award-winning comics creators who brought you Captain Marvel, Bitch Planet, and Wonder Woman: Historia comes this genre-busting, coming-of-age, apocalyptic odyssey about a group of metal kids who face a medley of bizarre foes and encounters in Portland, Oregon during a worldwide pandemic. Riley is a teen that sketches out his heavy metal future with a ballpoint pen between monster movies and band practice. But musical stardom needs to compete with high school, the temper of a former Riot Grrrl mother, the morbid obsessions of a goth sister, and the eccentricities of bandmates that threaten to drive him and everyone around him insane. The balance gets harder after a ritual during a party in Portland's Forest Park causes him to wake up one day to discover that the creatures, witchcraft, and metal world he's obsessed with may be a bit closer to home than he preferred. Kelly Sue DeConnick’s FML Volume 1: Fire collects FML issues \\# 1-8 and includes bonus concept material. DeConnick will be joined in conversation by comics creator Brian Michael Bendis. This event is free and open to the public. Seating is available on a first come, first served basis. Buy the book: https://www.powells.com/events/kelly-sue-deconnick-9781506746494",
+      "title": "Powell's Presents: Kelly Sue DeConnick in Conversation With Brian Michael Bendis",
+      "venue": {
+        "address": "1005 W Burnside St",
+        "city": "Portland",
+        "latitude": 45.5231895447,
+        "longitude": -122.6814193726,
+        "name": "Powell's City of Books"
       }
     },
     {
@@ -32068,6 +32575,35 @@
       "categories": [
         "music"
       ],
+      "id": "willamette_week:20802605@2027-01-09T17:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/15HTz7_fM0-mpkStOfdCHQ.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/events/2226367761641634/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-09T17:00:00-08:00",
+      "summary": "RHYTHM IS A DANCER: An early evening 90s Dance Party hosted by SNAP! on Saturday, January 9th at Holocene. Join the SNAP! crew as we return to our roots as a strictly 90s party. Giving you all the deep cuts we normally do not play. Starting at 5pm, this is a special edition for all the party people that have a bedtime. Let’s party like it’s 1999 and then be in bed by 11pm. Bring your besties and come party to all your favorite 90s jams. We have something for everyone! EXPECT TO HEAR Grunge, Rave, Pop, Hip Hop, Alt Rock, Rap, R&B, and everything in between from 1990 to 1999. And we will have some throwback surprises that will bring you right back to 1995!! Join the SNAP! crew every LAST FRIDAY at Holocene for a nostalgic trip back to all your favorite music from the early 90s to the early 00s. Spanning genres from Hip Hop to House to Alt Rock to Mashups you will feel like you are back at a middle school dance.",
+      "ticket_url": "https://www.etix.com/ticket/p/95058177/rhythm-is-a-danceran-early-evening-90s-dance-party-hosted-by-snap21-portland-holocene",
+      "title": "RHYTHM IS A DANCER: early evening 90s Dance Party",
+      "venue": {
+        "address": "1001 SE Morrison St",
+        "city": "Portland",
+        "latitude": 45.5175819397,
+        "longitude": -122.6553573608,
+        "name": "Holocene"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
       "id": "willamette_week:20522327@2027-01-09T17:00",
       "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/99517c82-5426-4b5e-8b96-6de75b652190.large.png",
       "is_all_day": false,
@@ -32124,6 +32660,34 @@
     },
     {
       "categories": [
+        "outdoors"
+      ],
+      "id": "willamette_week:20377061@2027-01-09T17:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/xvvNKpFJ1E6YujihKNr3Bw.large.png",
+      "is_all_day": false,
+      "listing_url": "https://omsi.edu/events/dark-side-of-the-moon-360-presented-by-worlds/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-09T17:30:00-08:00",
+      "summary": "A cosmic celebration of one of the greatest albums of all time",
+      "title": "The Dark Side of the Moon 360° Presented by WORLDS",
+      "venue": {
+        "address": "1945 SE Water Ave",
+        "city": "Portland",
+        "latitude": 45.508437953549475,
+        "longitude": -122.66602451429013,
+        "name": "OMSI"
+      }
+    },
+    {
+      "categories": [
         "film"
       ],
       "end_at": "2027-01-09T19:30:00-08:00",
@@ -32149,34 +32713,6 @@
         "latitude": 45.448605,
         "longitude": -122.806277,
         "name": "Conestoga Recreation & Aquatic Center"
-      }
-    },
-    {
-      "categories": [
-        "outdoors"
-      ],
-      "id": "willamette_week:20377061@2027-01-09T17:30",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/xvvNKpFJ1E6YujihKNr3Bw.large.png",
-      "is_all_day": false,
-      "listing_url": "https://omsi.edu/events/dark-side-of-the-moon-360-presented-by-worlds/",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2027-01-09T17:30:00-08:00",
-      "summary": "A cosmic celebration of one of the greatest albums of all time",
-      "title": "The Dark Side of the Moon 360° Presented by WORLDS",
-      "venue": {
-        "address": "1945 SE Water Ave",
-        "city": "Portland",
-        "latitude": 45.508437953549475,
-        "longitude": -122.66602451429013,
-        "name": "OMSI"
       }
     },
     {
@@ -32433,6 +32969,34 @@
         "latitude": 45.464905,
         "longitude": -122.578804,
         "name": "The Station at Springwater"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "id": "willamette_week:20803958@2027-01-09T19:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/YV42pG63_EGDJsZ2eLvs7A.large.png",
+      "is_all_day": false,
+      "listing_url": "https://albertarosetheatre.com/event/fernando-viciconte-the-lucky-house-album-release-with-special-guest-luther-russell/alberta-rose-theatre/portland-oregon/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-09T19:00:00-08:00",
+      "summary": "Fernando Viciconte makes his return with The Lucky House, his first album in seven years. This stark, unforgiving collection of songs and stories fearlessly shifts between folk, rockabilly, heartland-rock and country as only one of Portland's finest troubadours can. It's a major work from a seasoned songwriter at the peak of his craft. Fernando Viciconte has a rich history in the celebrated Portland music scene. For three decades he has churned out musical missives full of straightforward confessionals, mystical pop reveries and beaten-down drunken laments that have been cherished by the many music fans of the Great Northwest and beyond. He has returned with The Lucky House, recorded by his longtime collaborator, acclaimed producer and songwriter Luther Russell. This time, the writing is somehow bleaker and more shot-through with sorrow than ever before. Armed with his nylon-stringed guitar and reunited with his old compadre in an undisclosed Portland basement studio, Viciconte has crafted a stunning slice of heartland rock that alternates between the Suicide-inflected desolation of 80's-era Springsteen, the dusty 60's Tex-Mex garage-rock of Doug Sahm and the lonesome wail of Sun-era Elvis. The rare magnificence of Fernando's unique set of pipes is on full display here, seared to analog tape through a tube desk specially designed by Russell and on its maiden run for Viciconte's eleventh studio album. Luther Russell opens the show. Minors ok with parent/guardian Review our venue FAQ here ALL SALES ARE FINAL. PLEASE, DOUBLE CHECK YOUR ORDER BEFORE PURCHASING. NO REFUNDS If your billing address is located outside a 250 mile radius of Portland, you will need to purchase tickets either in person or by phone by calling \\(503\\) 764-4131, or our office at \\(503\\) 719-6055. Thank You!",
+      "title": "Doors: 7 pm Show",
+      "venue": {
+        "address": "3000 NE Alberta St",
+        "city": "Portland",
+        "latitude": 45.5588302612,
+        "longitude": -122.634552002,
+        "name": "Alberta Rose Theatre"
       }
     },
     {
@@ -33249,6 +33813,37 @@
     },
     {
       "categories": [
+        "arts"
+      ],
+      "end_at": "2027-01-10T01:00:00-08:00",
+      "id": "willamette_week:19784843@2027-01-09T20:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/e978361b-97f5-46be-a303-5cb31fe8a7fa.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/events/808826488551183/808826561884509",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-09T20:00:00-08:00",
+      "summary": "This event listing provided as a free service by News in the Grove, Forest Grove's hyperlocal newspaper. Visit our curated Forest Grove events calendar at this url: newsinthegrove.com/events. Best Karaoke Hosts around! Craig and Taresa will be at the Red Rooster for karaoke every Thursday and Saturday night. Join us for a seriously fun night!",
+      "title": "Totally Kroaked Karaoke",
+      "venue": {
+        "address": "2004 Main St #110",
+        "city": "Forest Grove",
+        "latitude": 45.519786,
+        "longitude": -123.1123,
+        "name": "Red Rooster Saloon"
+      }
+    },
+    {
+      "categories": [
         "music"
       ],
       "end_at": "2027-01-09T22:30:00-08:00",
@@ -33370,37 +33965,6 @@
         "latitude": 45.5370750427,
         "longitude": -122.6202392578,
         "name": "Kickstand Comedy"
-      }
-    },
-    {
-      "categories": [
-        "arts"
-      ],
-      "end_at": "2027-01-10T01:00:00-08:00",
-      "id": "willamette_week:19784843@2027-01-09T20:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/e978361b-97f5-46be-a303-5cb31fe8a7fa.large.png",
-      "is_all_day": false,
-      "listing_url": "https://www.facebook.com/events/808826488551183/808826561884509",
-      "price": {
-        "currency": "USD",
-        "is_free": true,
-        "max": 0.0,
-        "min": 0.0
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2027-01-09T20:00:00-08:00",
-      "summary": "This event listing provided as a free service by News in the Grove, Forest Grove's hyperlocal newspaper. Visit our curated Forest Grove events calendar at this url: newsinthegrove.com/events. Best Karaoke Hosts around! Craig and Taresa will be at the Red Rooster for karaoke every Thursday and Saturday night. Join us for a seriously fun night!",
-      "title": "Totally Kroaked Karaoke",
-      "venue": {
-        "address": "2004 Main St #110",
-        "city": "Forest Grove",
-        "latitude": 45.519786,
-        "longitude": -123.1123,
-        "name": "Red Rooster Saloon"
       }
     },
     {
@@ -36077,6 +36641,10 @@
       "image_url": "https://s1.ticketm.net/dam/c/f51/ee785ed6-f806-4195-98f4-69f67e09df51_106201_RETINA_LANDSCAPE_16_9.jpg",
       "is_all_day": false,
       "listing_url": "https://www.ticketweb.com/event/burly-q-revue-jack-london-revue-tickets/15121723",
+      "merged_sources": [
+        "ticketmaster",
+        "willamette_week"
+      ],
       "price": {
         "currency": "USD",
         "is_free": false,
@@ -37401,6 +37969,34 @@
     },
     {
       "categories": [
+        "outdoors"
+      ],
+      "id": "willamette_week:20713797@2027-01-12T09:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/77f2234c-9a7d-4167-870a-3bc5ee246c00.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.portland.gov/parks/events/2027/1/12/south-park-blocks-gardening-and-turf-crew",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-12T09:00:00-08:00",
+      "summary": "Join the Friends of South Park Blocks for a morning in the park!",
+      "title": "South Park Blocks Gardening and Turf Crew",
+      "venue": {
+        "address": "main entrance",
+        "city": "Portland",
+        "latitude": 45.5135885842209,
+        "longitude": -122.683969990652,
+        "name": "South Park Blocks"
+      }
+    },
+    {
+      "categories": [
         "arts"
       ],
       "id": "willamette_week:20457703@2027-01-12T09:00",
@@ -37425,6 +38021,34 @@
         "latitude": 45.30471,
         "longitude": -122.75995,
         "name": "Event Location"
+      }
+    },
+    {
+      "categories": [
+        "family"
+      ],
+      "end_at": "2027-01-12T10:30:00-08:00",
+      "id": "willamette_week:20802624@2027-01-12T09:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/fe5023d6-7e53-42a2-b2aa-b93e19cac158.large.png",
+      "is_all_day": false,
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-12T09:30:00-08:00",
+      "summary": "Get ready to dance, rhyme, and listen to fun stories, then stay and play. Perfect for active toddlers ages 1-3, older siblings welcome. Prepárate para leer, rimar y bailar, luego quédate a jugar. Pe rfecto para niños activos de 1 a 3 años, hermanos mayores son bienvenidos. https://or-cornelius.civicplus.com/calendar.aspx?EID=2626",
+      "title": "Movers & Shakers | Pequiños Activos",
+      "venue": {
+        "address": "1370 N Adair St",
+        "city": "Cornelius",
+        "latitude": 45.5197386178146,
+        "longitude": -123.05865727043835,
+        "name": "Cornelius Public Library"
       }
     },
     {
@@ -38112,6 +38736,34 @@
         "latitude": 45.7567161,
         "longitude": -122.8766919,
         "name": "Scappoose Public Library"
+      }
+    },
+    {
+      "categories": [
+        "family"
+      ],
+      "end_at": "2027-01-12T17:00:00-08:00",
+      "id": "willamette_week:16313814@2027-01-12T16:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/b48c768e-5ab9-4073-8726-93f498d70930.large.png",
+      "is_all_day": false,
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-12T16:00:00-08:00",
+      "summary": "Get ready to learn some engineering skills through LEGO play! Each week we will have different challenges for you to work on. ¡Prepárate para aprender algunas habilidades de ingenieria a través del juego con LEGO! Cada semana tendremos diferentes retos para que trabajes. https://or-cornelius.civicplus.com/calendar.aspx?EID=2815",
+      "title": "Legopalooza",
+      "venue": {
+        "address": "1370 N Adair St",
+        "city": "Cornelius",
+        "latitude": 45.521109,
+        "longitude": -123.055072,
+        "name": "Drake Learning Center"
       }
     },
     {
@@ -39347,6 +39999,34 @@
         "latitude": 45.56200620371245,
         "longitude": -122.6737595545233,
         "name": "Polaris Hall"
+      }
+    },
+    {
+      "categories": [
+        "film"
+      ],
+      "id": "willamette_week:19540005@2027-01-12T21:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/oQWuu7LkQEy9y3c0S8v-xg.large.png",
+      "is_all_day": false,
+      "listing_url": "https://omsi.edu/events/science-pub-portland-geology/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-12T21:00:00-08:00",
+      "summary": "with Paul Edison-Lahm, Communications Director of the Geological Society of the Oregon Country, and board member of the Oregon Dept. of Geology and Mineral Industries",
+      "title": "Science Pub: Our Coyote Neighbors",
+      "venue": {
+        "address": "1945 SE Water Ave",
+        "city": "Portland",
+        "latitude": 45.508437953549475,
+        "longitude": -122.66602451429013,
+        "name": "OMSI"
       }
     },
     {
@@ -41076,6 +41756,34 @@
     },
     {
       "categories": [
+        "family"
+      ],
+      "id": "willamette_week:20802595@2027-01-13T19:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/PJ0lZQkt5E-c4j_acMNosA.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/events/1574676937821175/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-13T19:00:00-08:00",
+      "summary": "Notes of a Radical Son \\(Seven Stories\\) is an ambitious and vast family history by the nephew of Soledad Brother author George Jackson and son of Black Panther martyr Jonathan Jackson, whose famous act of defiance redefined Black Power and American dissent in the early 1970s. In thirty-six minutes on a sweltering day in August 1970, there occurred one of the most tragic days in American history. Jonathan Jackson, then a seventeen-year-old boy, attempted to free the Soledad Brothers, who included among them his older brother and hero George Jackson. Jackson died that day, as did a judge and two others. Jonathan's son, the writer of this book, wasn't yet born and would only learn who his father was when he was nine years old. To better understand his legacy, Jonathan Peter Jackson, Jr. reconstructs and restores his family history on both sides, going back almost a hundred years, to the period of slavery that his paternal grandparents and great-grandparents endured and escaped, eventually rising through struggle into the Black middle class. And he tells his white mother's history, including her Kansas roots as well as her courage and sacrifice to keep a movement alive for her son. Through the writing of this book Jackson Jr. comes to know who his parents were, who his uncle was, and ultimately, who he himself is. Most urgently, Notes of a Radical Son takes us on an affecting journey through three generations of a family's enduring resilience. Jackson will be joined in conversation by Santi Elijah Holley, author of Beg Borrow Steal: The Visionary Art of Melvin Van Peebles and the Rise of Independent Black Cinema. Buy the book: https://www.powells.com/events/jonathan-peter-jackson-jr-9781644214916",
+      "title": "Powell's Presents: Jonathan Peter Jackson, Jr. in Conversation With Santi Elijah Holley",
+      "venue": {
+        "address": "1005 W Burnside St",
+        "city": "Portland",
+        "latitude": 45.5231895447,
+        "longitude": -122.6814193726,
+        "name": "Powell's City of Books"
+      }
+    },
+    {
+      "categories": [
         "nightlife"
       ],
       "end_at": "2027-01-24T21:00:00-08:00",
@@ -41929,6 +42637,33 @@
         "latitude": 45.528418,
         "longitude": -122.657581,
         "name": "Portland State Office Building"
+      }
+    },
+    {
+      "categories": [
+        "outdoors"
+      ],
+      "id": "willamette_week:20081224@2027-01-14T09:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/LUzh7bawykCRBo4gOUoWUQ.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.portland.gov/parks/nature/events/2027/1/14/forest-park-volunteer-trail-work-event",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-14T09:00:00-08:00",
+      "summary": "Join Forest Park Conservancy and Portland Parks & Recreation to improve trails in Forest Park!",
+      "title": "Forest Park Volunteer Trail Work Event",
+      "venue": {
+        "city": "Portland",
+        "latitude": 45.52345,
+        "longitude": -122.67621,
+        "name": "Portland"
       }
     },
     {
@@ -43354,6 +44089,35 @@
     },
     {
       "categories": [
+        "tech"
+      ],
+      "end_at": "2027-01-14T20:30:00-08:00",
+      "id": "willamette_week:20526710@2027-01-14T18:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/xvvNKpFJ1E6YujihKNr3Bw.large.png",
+      "is_all_day": false,
+      "listing_url": "https://omsi.edu/events/dinosaurs-a-story-of-survival/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-14T18:30:00-08:00",
+      "summary": "Celeste joins Moon on a journey through time for an exciting adventure about the dinosaurs and the Earth as they were in the very distant past.",
+      "title": "Dinosaurs: A Story of Survival",
+      "venue": {
+        "address": "1945 SE Water Ave",
+        "city": "Portland",
+        "latitude": 45.508437953549475,
+        "longitude": -122.66602451429013,
+        "name": "OMSI"
+      }
+    },
+    {
+      "categories": [
         "literary"
       ],
       "end_at": "2027-01-14T19:30:00-08:00",
@@ -43503,37 +44267,6 @@
     },
     {
       "categories": [
-        "community"
-      ],
-      "end_at": "2027-01-14T21:30:00-08:00",
-      "id": "willamette_week:20798304@2027-01-14T19:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/FrpSe29_gUCGxgfLXvfWgw.large.png",
-      "is_all_day": false,
-      "listing_url": "https://www.eventbrite.com/e/matched-speed-dating-in-slabtown-cityswoon-ages-38-52-tickets-2006008623794",
-      "price": {
-        "currency": "USD",
-        "is_free": false,
-        "max": 43.45,
-        "min": 43.45
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2027-01-14T19:00:00-08:00",
-      "summary": "Speed Dating returns to The Solo Club!",
-      "title": "Matched Speed Dating in Slabtown | Cityswoon | Ages 38-52",
-      "venue": {
-        "address": "2110 Northwest Raleigh Street",
-        "city": "Portland",
-        "latitude": 45.53378,
-        "longitude": -122.69534,
-        "name": "Portland"
-      }
-    },
-    {
-      "categories": [
         "nightlife"
       ],
       "end_at": "2027-01-24T21:00:00-08:00",
@@ -43561,6 +44294,65 @@
         "latitude": 45.464905,
         "longitude": -122.578804,
         "name": "The Station at Springwater"
+      }
+    },
+    {
+      "categories": [
+        "literary"
+      ],
+      "id": "willamette_week:20802596@2027-01-14T19:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/zLmP5jqBkEarWOXGT3M__g.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/events/1006424758900522/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-14T19:00:00-08:00",
+      "summary": "To the End \\(North Atlantic Books\\), edited by Morty Diamond, is a raw and fearless book of essays that delves into the messy realities, impossible heartbreaks, and profound liberations inherent to queerly uncoupling in the 21st century. Across 24 essays, queer, trans, nonbinary, and intersex writers share their firsthand accounts of divorce, separation, and transformation, giving readers an intimate look at the stories that are often elided in straight, mainstream narratives — or in basically every divorce book out there. This collection uplifts each writer’s lived truth, pushing back against respectability power plays that say: But we fought so hard for this. Don’t give people the wrong idea. Think about the damage that speaking out could do. Instead, Diamond and contributors foreground real stories of what happens when love ends, through specific queer lenses: When your partner won’t accept your transition. When covert narcissistic abuse destabilizes your world. When your Daddy bails in an email after 20 years. When you trade “legitimacy” for a part of yourself. The essays highlight, too, the unexpected joys, profound liberations, and necessary transformations we discover when we find our way back to ourselves. Each richly textured, deeply evocative reclamation — whether through spiritual growth, euphoric embodiment, deepened connections, the right kind of sex, or community aftercare — affirms that divorce can be devastating — but it can also be a catalyst for freedom. Diamond will be joined in conversation by To the End contributors Rae-Moses Epstein and Sassafras Patterdale. This event is free and open to the public. Seating is available on a first come, first served basis. Buy the book: https://www.powells.com/events/morty-diamond-9798889843986",
+      "title": "Powell's Presents: Morty Diamond in Conversation With Rae-Moses Epstein & Sassafras Patterdale",
+      "venue": {
+        "address": "1005 W Burnside St",
+        "city": "Portland",
+        "latitude": 45.5231895447,
+        "longitude": -122.6814193726,
+        "name": "Powell's City of Books"
+      }
+    },
+    {
+      "categories": [
+        "community"
+      ],
+      "end_at": "2027-01-14T21:30:00-08:00",
+      "id": "willamette_week:20798304@2027-01-14T19:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/FrpSe29_gUCGxgfLXvfWgw.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.eventbrite.com/e/matched-speed-dating-in-slabtown-cityswoon-ages-38-52-tickets-2006008623794",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 43.45,
+        "min": 43.45
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-14T19:00:00-08:00",
+      "summary": "Speed Dating returns to The Solo Club!",
+      "title": "Matched Speed Dating in Slabtown | Cityswoon | Ages 38-52",
+      "venue": {
+        "address": "2110 Northwest Raleigh Street",
+        "city": "Portland",
+        "latitude": 45.53378,
+        "longitude": -122.69534,
+        "name": "Portland"
       }
     },
     {
@@ -44195,6 +44987,37 @@
     },
     {
       "categories": [
+        "arts"
+      ],
+      "end_at": "2027-01-15T00:00:00-08:00",
+      "id": "willamette_week:19784843@2027-01-14T20:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/e978361b-97f5-46be-a303-5cb31fe8a7fa.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/events/808826488551183/808826561884509",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-14T20:00:00-08:00",
+      "summary": "Best karaoke hosts around! Craig and Taresa host karaoke at the Red Rooster Saloon every Thursday and Saturday night. Join us for a seriously fun night!",
+      "title": "Totally Kroaked Karaoke",
+      "venue": {
+        "address": "2004 Main St #110",
+        "city": "Forest Grove",
+        "latitude": 45.519786,
+        "longitude": -123.1123,
+        "name": "Red Rooster Saloon"
+      }
+    },
+    {
+      "categories": [
         "music"
       ],
       "id": "willamette_week:20785559@2027-01-14T20:00",
@@ -44331,37 +45154,6 @@
       "title": "Totally Kroaked Karaoke",
       "venue": {
         "address": "2004 Main Street, Suite 110",
-        "city": "Forest Grove",
-        "latitude": 45.519786,
-        "longitude": -123.1123,
-        "name": "Red Rooster Saloon"
-      }
-    },
-    {
-      "categories": [
-        "arts"
-      ],
-      "end_at": "2027-01-15T00:00:00-08:00",
-      "id": "willamette_week:19784843@2027-01-14T20:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/e978361b-97f5-46be-a303-5cb31fe8a7fa.large.png",
-      "is_all_day": false,
-      "listing_url": "https://www.facebook.com/events/808826488551183/808826561884509",
-      "price": {
-        "currency": "USD",
-        "is_free": true,
-        "max": 0.0,
-        "min": 0.0
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2027-01-14T20:00:00-08:00",
-      "summary": "Best karaoke hosts around! Craig and Taresa host karaoke at the Red Rooster Saloon every Thursday and Saturday night. Join us for a seriously fun night!",
-      "title": "Totally Kroaked Karaoke",
-      "venue": {
-        "address": "2004 Main St #110",
         "city": "Forest Grove",
         "latitude": 45.519786,
         "longitude": -123.1123,
@@ -45526,6 +46318,32 @@
     },
     {
       "categories": [
+        "sports"
+      ],
+      "id": "willamette_week:20702558@2027-01-15T16:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/440b5bad-552b-44ee-a8d7-224f5016a0e0.large.png",
+      "is_all_day": false,
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-15T16:00:00-08:00",
+      "title": "Junior Varsity Girls Basketball @ Valley Catholic",
+      "venue": {
+        "address": "4275 SW 148th Ave",
+        "city": "Beaverton",
+        "latitude": 45.488827,
+        "longitude": -122.829464,
+        "name": "Valley Catholic High School"
+      }
+    },
+    {
+      "categories": [
         "arts"
       ],
       "end_at": "2027-01-15T19:00:00-08:00",
@@ -45581,32 +46399,6 @@
         "latitude": 45.519558298716575,
         "longitude": -123.1086999746265,
         "name": "Forest Grove City Library"
-      }
-    },
-    {
-      "categories": [
-        "sports"
-      ],
-      "id": "willamette_week:20702558@2027-01-15T16:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/440b5bad-552b-44ee-a8d7-224f5016a0e0.large.png",
-      "is_all_day": false,
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2027-01-15T16:00:00-08:00",
-      "title": "Junior Varsity Girls Basketball @ Valley Catholic",
-      "venue": {
-        "address": "4275 SW 148th Ave",
-        "city": "Beaverton",
-        "latitude": 45.488827,
-        "longitude": -122.829464,
-        "name": "Valley Catholic High School"
       }
     },
     {
@@ -45669,6 +46461,32 @@
     },
     {
       "categories": [
+        "sports"
+      ],
+      "id": "willamette_week:20702558@2027-01-15T17:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/440b5bad-552b-44ee-a8d7-224f5016a0e0.large.png",
+      "is_all_day": false,
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-15T17:30:00-08:00",
+      "title": "Junior Varsity Girls Basketball @ Valley Catholic",
+      "venue": {
+        "address": "4275 SW 148th Ave",
+        "city": "Beaverton",
+        "latitude": 45.488827,
+        "longitude": -122.829464,
+        "name": "Valley Catholic High School"
+      }
+    },
+    {
+      "categories": [
         "wellness"
       ],
       "end_at": "2027-01-15T18:30:00-08:00",
@@ -45722,32 +46540,6 @@
         "latitude": 45.448605,
         "longitude": -122.806277,
         "name": "Conestoga Recreation & Aquatic Center"
-      }
-    },
-    {
-      "categories": [
-        "sports"
-      ],
-      "id": "willamette_week:20702558@2027-01-15T17:30",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/440b5bad-552b-44ee-a8d7-224f5016a0e0.large.png",
-      "is_all_day": false,
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2027-01-15T17:30:00-08:00",
-      "title": "Junior Varsity Girls Basketball @ Valley Catholic",
-      "venue": {
-        "address": "4275 SW 148th Ave",
-        "city": "Beaverton",
-        "latitude": 45.488827,
-        "longitude": -122.829464,
-        "name": "Valley Catholic High School"
       }
     },
     {
@@ -46062,37 +46854,6 @@
     },
     {
       "categories": [
-        "nightlife"
-      ],
-      "end_at": "2027-01-24T21:00:00-08:00",
-      "id": "willamette_week:20798253@2027-01-15T19:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/7AoQ8bt4GEuhKyCqCdI9rg.large.png",
-      "is_all_day": false,
-      "listing_url": "https://www.eventbrite.com/e/tuesday-tacos-trivia-at-the-station-tickets-2001425692122",
-      "price": {
-        "currency": "USD",
-        "is_free": true,
-        "max": 0.0,
-        "min": 0.0
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2027-01-15T19:00:00-08:00",
-      "summary": "Get ready for a night of trivia, tacos, and friendly competition.",
-      "title": "Tuesday Tacos & Trivia at The Station",
-      "venue": {
-        "address": "8106 Southeast 82nd Avenue",
-        "city": "Portland",
-        "latitude": 45.464905,
-        "longitude": -122.578804,
-        "name": "The Station at Springwater"
-      }
-    },
-    {
-      "categories": [
         "literary"
       ],
       "end_at": "2027-01-15T21:00:00-08:00",
@@ -46120,6 +46881,65 @@
         "latitude": 45.49979,
         "longitude": -122.64544,
         "name": "Artichoke Community Music"
+      }
+    },
+    {
+      "categories": [
+        "civic"
+      ],
+      "id": "willamette_week:20802597@2027-01-15T19:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/HAEIJ-eRUkqEaG9MkoIxdQ.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/events/2186618755556619/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-15T19:00:00-08:00",
+      "summary": "When discussing the American experiment, the Declaration of Independence is perhaps the most-cited basis for who we are as a nation. Yet for these past 250 years, Thomas Jefferson’s edict that “all men are created equal” has never actually rung true for every American. In the midst of our current era of hostile government policy and the breach of many a social contract, we must ask, what does independence by the people and for the people actually look like today? Our Declarations of Independence \\(Maroon Visions\\) is a rich collection of meditations on this question from Black thinkers representing a multitude of generations, industries, and ideologies. Carefully compiled by the renowned lawyer, commentator, and social justice advocate Angela T. Rye, this project offers unprecedented insight into the true legacy of Jefferson’s “self-evident” truths, as observed through a Black lens. And by engaging with experts from a bevy of backgrounds, the essays offer intersectional perspectives on the Black experience, wrestling with what independence might mean for labor organizers, clergy members, queer rights advocates, coalitions of women, and several others. We also experience direct engagement with the complicated legacy of the founding fathers in writing from one of Jefferson’s direct descendants. The collection is further enriched with a rumination from an activist in the lineage of Frederick Douglass, who famously asked, “What to the slave is the Fourth of July?” A response, a reckoning, a reconciliation, a revival, a revolution, Our Declarations of Independence delivers a much-needed new vision of America. For our ancestors, for ourselves, for our future generations, declaring a new independence — one that truly believes in rights for all, not just men, and for all races and identities — is the only path to true liberty. Rye will be joined in conversation by Ibram X. Kendi, author of Our Declarations of Independence’s prologue and How to Be an Antiracist. This event is free and open to the public. Seating is available on a first come, first served basis. Buy the book: https://www.powells.com/events/angela-t-rye-9780593982150",
+      "title": "Powell's Presents: Angela T. Rye in Conversation With Ibram X. Kendi",
+      "venue": {
+        "address": "1005 W Burnside St",
+        "city": "Portland",
+        "latitude": 45.5231895447,
+        "longitude": -122.6814193726,
+        "name": "Powell's City of Books"
+      }
+    },
+    {
+      "categories": [
+        "nightlife"
+      ],
+      "end_at": "2027-01-24T21:00:00-08:00",
+      "id": "willamette_week:20798253@2027-01-15T19:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/7AoQ8bt4GEuhKyCqCdI9rg.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.eventbrite.com/e/tuesday-tacos-trivia-at-the-station-tickets-2001425692122",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-15T19:00:00-08:00",
+      "summary": "Get ready for a night of trivia, tacos, and friendly competition.",
+      "title": "Tuesday Tacos & Trivia at The Station",
+      "venue": {
+        "address": "8106 Southeast 82nd Avenue",
+        "city": "Portland",
+        "latitude": 45.464905,
+        "longitude": -122.578804,
+        "name": "The Station at Springwater"
       }
     },
     {
@@ -46762,6 +47582,36 @@
         "latitude": 45.50122605,
         "longitude": -122.65284748,
         "name": "Showdown Saloon"
+      }
+    },
+    {
+      "categories": [
+        "arts"
+      ],
+      "id": "willamette_week:19784843@2027-01-15T20:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/e978361b-97f5-46be-a303-5cb31fe8a7fa.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/profile.php?id=61553333798974",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-15T20:00:00-08:00",
+      "summary": "Craig and Taresa host karaoke at the Red Rooster Saloon every Thursday, Friday and Saturday, starting at 8 p.m.",
+      "title": "Totally Kroaked Karaoke",
+      "venue": {
+        "address": "2004 Main St #110",
+        "city": "Forest Grove",
+        "latitude": 45.519786,
+        "longitude": -123.1123,
+        "name": "Red Rooster Saloon"
       }
     },
     {
@@ -47453,6 +48303,34 @@
         "latitude": 45.5128932,
         "longitude": -122.6853859,
         "name": "PSU Farmers Market"
+      }
+    },
+    {
+      "categories": [
+        "wellness"
+      ],
+      "end_at": "2027-01-16T12:00:00-08:00",
+      "id": "willamette_week:17982060@2027-01-16T09:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/aRy2kCOzpUqs9IYSkqASOg.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.jcwc.org/events/land-tending-at-errol-heights-18/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-16T09:00:00-08:00",
+      "summary": "Join the Friends of Errol Heights, Portland Parks & Recreation, and Johnson Creek Watershed Council as we gather at Errol Heights Park for a morning of Land Tending! Revegetation, selective plant removal, and trash pick-up encourages plant and species diversity and builds habitats for a healthy watershed. CLICK HERE TO RSVP When: Saturday, January 16th, 9:00 am-12:00 pm Where: Errol Heights City Park \\(directions emailed after registration\\) What: Native plantings, litter pickup, and invasive weed removal. Tasks may shift as needs change at the site. How to prepare: This event will happen rain or shine, so dress for the weather! Wear long thick pants, a long-sleeved shirt, and sturdy shoes you don’t mind getting muddy. Bring a raincoat or a hat and sunscreen, as appropriate. Bring a filled water bottle and snacks! You’re welcome to bring gloves and tools, if you want to use your own. What we provide: Gloves and all necessary tools, and instruction on how to safely use tools and remove invasive weeds. We can also provide bus fare to and from the event. Please contact info@jcwc.org to arrange bus fare. Health and Safety: We will follow current Oregon Health Authority guidelines. Masks are not required, but encouraged in indoor spaces where social distancing is not possible. Stay home if you are experiencing symptoms of any contagious illness or have had recent contact with someone exhibiting symptoms of any illness. Children are welcome: Children must be accompanied by an attentive adult. This work is around and near sharp prickly plants and can be challenging for young children. We recommend children ages 12 and up for this type of event. Accessibility: This event may require standing or squatting/kneeling for long periods of time, walking over uneven ground, bending and lifting heavy objects. Bathrooms are available for this event. CLICK HERE TO RSVP Thank you to our funders and partners for supporting watershed health. The Mintkeski Family Fund of Oregon Community Foundation, The City of Portland’s Bureau of Environmental Services, Friends of Errol Heights, and Portland Parks and Recreation.",
+      "title": "Land Tending at Errol Heights",
+      "venue": {
+        "city": "Portland",
+        "latitude": 45.52345,
+        "longitude": -122.67621,
+        "name": "Portland"
       }
     },
     {
@@ -50093,6 +50971,37 @@
     },
     {
       "categories": [
+        "arts"
+      ],
+      "end_at": "2027-01-17T00:00:00-08:00",
+      "id": "willamette_week:19784843@2027-01-16T20:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/e978361b-97f5-46be-a303-5cb31fe8a7fa.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/events/808826488551183/808826561884509",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-16T20:00:00-08:00",
+      "summary": "This event listing provided as a free service by News in the Grove, Forest Grove's hyperlocal newspaper. Visit our curated Forest Grove events calendar at this url: newsinthegrove.com/events. Best Karaoke Hosts around! Craig and Taresa will be at the Red Rooster for karaoke every Thursday and Saturday night. Join us for a seriously fun night!",
+      "title": "Totally Kroaked Karaoke",
+      "venue": {
+        "address": "2004 Main St #110",
+        "city": "Forest Grove",
+        "latitude": 45.519786,
+        "longitude": -123.1123,
+        "name": "Red Rooster Saloon"
+      }
+    },
+    {
+      "categories": [
         "music"
       ],
       "end_at": "2027-01-16T23:59:00-08:00",
@@ -50180,37 +51089,6 @@
         "latitude": 45.5195274353,
         "longitude": -122.6363220215,
         "name": "Goodfoot Pub & Lounge"
-      }
-    },
-    {
-      "categories": [
-        "arts"
-      ],
-      "end_at": "2027-01-17T00:00:00-08:00",
-      "id": "willamette_week:19784843@2027-01-16T20:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/e978361b-97f5-46be-a303-5cb31fe8a7fa.large.png",
-      "is_all_day": false,
-      "listing_url": "https://www.facebook.com/events/808826488551183/808826561884509",
-      "price": {
-        "currency": "USD",
-        "is_free": true,
-        "max": 0.0,
-        "min": 0.0
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2027-01-16T20:00:00-08:00",
-      "summary": "This event listing provided as a free service by News in the Grove, Forest Grove's hyperlocal newspaper. Visit our curated Forest Grove events calendar at this url: newsinthegrove.com/events. Best Karaoke Hosts around! Craig and Taresa will be at the Red Rooster for karaoke every Thursday and Saturday night. Join us for a seriously fun night!",
-      "title": "Totally Kroaked Karaoke",
-      "venue": {
-        "address": "2004 Main St #110",
-        "city": "Forest Grove",
-        "latitude": 45.519786,
-        "longitude": -123.1123,
-        "name": "Red Rooster Saloon"
       }
     },
     {
@@ -53364,6 +54242,34 @@
       "categories": [
         "music"
       ],
+      "id": "willamette_week:20803959@2027-01-18T18:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/CU6Lw6krUEW4Xihx_UEJAg.large.png",
+      "is_all_day": false,
+      "listing_url": "https://albertarosetheatre.com/event/aj-mclean-presents-alexander-james-the-better-man-tour/alberta-rose-theatre/portland-oregon/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-18T18:30:00-08:00",
+      "summary": "For more than three decades, Alexander James McLean has been known to the world as AJ McLean, a founding member of the Backstreet Boys and one of the most recognizable voices in pop music. Now, he's ready to introduce himself on his own terms. Meet Alexander James. The public name change isn't about leaving AJ or the Backstreet Boys behind; it's about where McLean is in his life now and becoming more comfortable with the person behind the performer. After growing up and spending nearly his entire adult life in the public eye, he's found himself thinking differently about who he is, what he wants to say and the kind of music he wants to make. On September 15, Alexander James will release \"Into Your Heart,\" a standalone single that shows another side of his musical direction. A hip-hop-meets-pop record with an undeniable groove, it's less about fitting neatly into a genre and more about making something that feels good. It's confident, playful and a total vibe - the kind of song that reflects the freedom McLean has found in letting instinct lead the way. But \"Into Your Heart\" is only the beginning. This fall, AJ McLean Presents Alexander James' follow-up LP, Sex, Love & Music, a collection filled with hit after hit, inspired and built around the many sides of his life and artistry. The LP captures the energy, emotion and freedom of this new chapter, moving across soul, pop, R&B and hip-hop while staying rooted in the sound and perspective that feel uniquely his. Rather than trying to define a specific lane, McLean is following what feels right. Sex, Love & Music reflects that approach: bold, personal and unapologetically open to wherever the music wants to go. AJ McLean will always be part of the story. More than 30 years with the Backstreet Boys, countless sold-out shows around the world, hit records and landmark Las Vegas and Sphere residencies don't disappear because he's presenting Alexander James under a new creative banner, nor would he want them to. Alexander James isn't about becoming someone new or erasing AJ McLean, it's about giving another side of him the space to be fully seen. More than three decades of history, hits, mistakes, love, loss and growth have led to the artist and person he is today, with more to come. He's not starting over or looking back. He's moving forward, trusting his instincts, having a hell of a lot more fun and making music on his own terms. No rules, no lane and no armor, just AJ McLean presenting Alexander James. Minors ok with parent/guardian Review our venue FAQ here ALL SALES ARE FINAL. PLEASE, DOUBLE CHECK YOUR ORDER BEFORE PURCHASING. NO REFUNDS If your billing address is located outside a 250 mile radius of Portland, you will need to purchase tickets either in person or by phone by calling \\(503\\) 764-4131, or our office at \\(503\\) 719-6055. Thank You!",
+      "title": "Doors: 6:30 pm Show",
+      "venue": {
+        "address": "3000 NE Alberta St",
+        "city": "Portland",
+        "latitude": 45.5588302612,
+        "longitude": -122.634552002,
+        "name": "Alberta Rose Theatre"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
       "end_at": "2027-01-18T19:30:00-08:00",
       "id": "willamette_week:19874375@2027-01-18T18:30",
       "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/ka6Sfp2yZEKZzi_EzY964A.large.png",
@@ -53812,6 +54718,34 @@
     },
     {
       "categories": [
+        "outdoors"
+      ],
+      "id": "willamette_week:20713797@2027-01-19T09:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/77f2234c-9a7d-4167-870a-3bc5ee246c00.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.portland.gov/parks/events/2027/1/19/south-park-blocks-gardening-and-turf-crew",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-19T09:00:00-08:00",
+      "summary": "Join the Friends of South Park Blocks for a morning in the park!",
+      "title": "South Park Blocks Gardening and Turf Crew",
+      "venue": {
+        "address": "main entrance",
+        "city": "Portland",
+        "latitude": 45.5135885842209,
+        "longitude": -122.683969990652,
+        "name": "South Park Blocks"
+      }
+    },
+    {
+      "categories": [
         "arts"
       ],
       "id": "willamette_week:20457703@2027-01-19T09:00",
@@ -53836,6 +54770,34 @@
         "latitude": 45.30471,
         "longitude": -122.75995,
         "name": "Event Location"
+      }
+    },
+    {
+      "categories": [
+        "family"
+      ],
+      "end_at": "2027-01-19T10:30:00-08:00",
+      "id": "willamette_week:20802624@2027-01-19T09:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/fe5023d6-7e53-42a2-b2aa-b93e19cac158.large.png",
+      "is_all_day": false,
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-19T09:30:00-08:00",
+      "summary": "Get ready to dance, rhyme, and listen to fun stories, then stay and play. Perfect for active toddlers ages 1-3, older siblings welcome. Prepárate para leer, rimar y bailar, luego quédate a jugar. Pe rfecto para niños activos de 1 a 3 años, hermanos mayores son bienvenidos. https://or-cornelius.civicplus.com/calendar.aspx?EID=2627",
+      "title": "Movers & Shakers | Pequiños Activos",
+      "venue": {
+        "address": "1370 N Adair St",
+        "city": "Cornelius",
+        "latitude": 45.5197386178146,
+        "longitude": -123.05865727043835,
+        "name": "Cornelius Public Library"
       }
     },
     {
@@ -54380,6 +55342,34 @@
         "latitude": 45.7567161,
         "longitude": -122.8766919,
         "name": "Scappoose Public Library"
+      }
+    },
+    {
+      "categories": [
+        "family"
+      ],
+      "end_at": "2027-01-19T17:00:00-08:00",
+      "id": "willamette_week:16313814@2027-01-19T16:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/b48c768e-5ab9-4073-8726-93f498d70930.large.png",
+      "is_all_day": false,
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-19T16:00:00-08:00",
+      "summary": "Get ready to learn some engineering skills through LEGO play! Each week we will have different challenges for you to work on. ¡Prepárate para aprender algunas habilidades de ingenieria a través del juego con LEGO! Cada semana tendremos diferentes retos para que trabajes. https://or-cornelius.civicplus.com/calendar.aspx?EID=2816",
+      "title": "Legopalooza",
+      "venue": {
+        "address": "1370 N Adair St",
+        "city": "Cornelius",
+        "latitude": 45.521109,
+        "longitude": -123.055072,
+        "name": "Drake Learning Center"
       }
     },
     {
@@ -58062,6 +59052,34 @@
     },
     {
       "categories": [
+        "outdoors"
+      ],
+      "id": "willamette_week:20377061@2027-01-21T17:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/xvvNKpFJ1E6YujihKNr3Bw.large.png",
+      "is_all_day": false,
+      "listing_url": "https://omsi.edu/events/dark-side-of-the-moon-360-presented-by-worlds/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-21T17:30:00-08:00",
+      "summary": "A cosmic celebration of one of the greatest albums of all time",
+      "title": "The Dark Side of the Moon 360° Presented by WORLDS",
+      "venue": {
+        "address": "1945 SE Water Ave",
+        "city": "Portland",
+        "latitude": 45.508437953549475,
+        "longitude": -122.66602451429013,
+        "name": "OMSI"
+      }
+    },
+    {
+      "categories": [
         "sports"
       ],
       "end_at": "2027-01-21T20:00:00-08:00",
@@ -59050,6 +60068,37 @@
     },
     {
       "categories": [
+        "arts"
+      ],
+      "end_at": "2027-01-22T00:00:00-08:00",
+      "id": "willamette_week:19784843@2027-01-21T20:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/e978361b-97f5-46be-a303-5cb31fe8a7fa.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/events/808826488551183/808826561884509",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-21T20:00:00-08:00",
+      "summary": "Best karaoke hosts around! Craig and Taresa host karaoke at the Red Rooster Saloon every Thursday and Saturday night. Join us for a seriously fun night!",
+      "title": "Totally Kroaked Karaoke",
+      "venue": {
+        "address": "2004 Main St #110",
+        "city": "Forest Grove",
+        "latitude": 45.519786,
+        "longitude": -123.1123,
+        "name": "Red Rooster Saloon"
+      }
+    },
+    {
+      "categories": [
         "music"
       ],
       "id": "willamette_week:20791243@2027-01-21T20:00",
@@ -59106,37 +60155,6 @@
         "latitude": 45.5483541638,
         "longitude": -122.675479576,
         "name": "Mississippi Pizza Pub"
-      }
-    },
-    {
-      "categories": [
-        "arts"
-      ],
-      "end_at": "2027-01-22T00:00:00-08:00",
-      "id": "willamette_week:19784843@2027-01-21T20:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/e978361b-97f5-46be-a303-5cb31fe8a7fa.large.png",
-      "is_all_day": false,
-      "listing_url": "https://www.facebook.com/events/808826488551183/808826561884509",
-      "price": {
-        "currency": "USD",
-        "is_free": true,
-        "max": 0.0,
-        "min": 0.0
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2027-01-21T20:00:00-08:00",
-      "summary": "Best karaoke hosts around! Craig and Taresa host karaoke at the Red Rooster Saloon every Thursday and Saturday night. Join us for a seriously fun night!",
-      "title": "Totally Kroaked Karaoke",
-      "venue": {
-        "address": "2004 Main St #110",
-        "city": "Forest Grove",
-        "latitude": 45.519786,
-        "longitude": -123.1123,
-        "name": "Red Rooster Saloon"
       }
     },
     {
@@ -61191,6 +62209,36 @@
         "latitude": 45.513901,
         "longitude": -122.642799,
         "name": "Hawthorne Theatre"
+      }
+    },
+    {
+      "categories": [
+        "arts"
+      ],
+      "id": "willamette_week:19784843@2027-01-22T20:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/e978361b-97f5-46be-a303-5cb31fe8a7fa.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/profile.php?id=61553333798974",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-22T20:00:00-08:00",
+      "summary": "Craig and Taresa host karaoke at the Red Rooster Saloon every Thursday, Friday and Saturday, starting at 8 p.m.",
+      "title": "Totally Kroaked Karaoke",
+      "venue": {
+        "address": "2004 Main St #110",
+        "city": "Forest Grove",
+        "latitude": 45.519786,
+        "longitude": -123.1123,
+        "name": "Red Rooster Saloon"
       }
     },
     {
@@ -63672,6 +64720,35 @@
     },
     {
       "categories": [
+        "outdoors"
+      ],
+      "end_at": "2027-01-23T20:30:00-08:00",
+      "id": "willamette_week:20377061@2027-01-23T19:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/xvvNKpFJ1E6YujihKNr3Bw.large.png",
+      "is_all_day": false,
+      "listing_url": "https://omsi.edu/events/dark-side-of-the-moon-360-presented-by-worlds/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-23T19:00:00-08:00",
+      "summary": "A cosmic celebration of one of the greatest albums of all time",
+      "title": "The Dark Side of the Moon 360° Presented by WORLDS",
+      "venue": {
+        "address": "1945 SE Water Ave",
+        "city": "Portland",
+        "latitude": 45.508437953549475,
+        "longitude": -122.66602451429013,
+        "name": "OMSI"
+      }
+    },
+    {
+      "categories": [
         "nightlife"
       ],
       "end_at": "2027-01-24T21:00:00-08:00",
@@ -64478,6 +65555,66 @@
       "categories": [
         "music"
       ],
+      "id": "willamette_week:20802608@2027-01-23T20:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/OLnjOlxDzE61YeihvPHCbw.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/events/1790159938945157/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-23T20:00:00-08:00",
+      "summary": "7pm Doors 8pm Show All Ages",
+      "ticket_url": "https://www.etix.com/ticket/p/45765460/jakki-and-the-pink-smudge-with-fatal-femmes-portland-mcmenamins-mission-theater",
+      "title": "Jakki and the Pink Smudge & Fatal Femmes @ the Mission Theater w/ guest Starly Kind",
+      "venue": {
+        "address": "1624 NW Glisan St",
+        "city": "Portland",
+        "latitude": 45.5261955261,
+        "longitude": -122.6881103516,
+        "name": "McMenamins Mission Theater"
+      }
+    },
+    {
+      "categories": [
+        "arts"
+      ],
+      "end_at": "2027-01-24T00:00:00-08:00",
+      "id": "willamette_week:19784843@2027-01-23T20:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/e978361b-97f5-46be-a303-5cb31fe8a7fa.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/events/808826488551183/808826561884509",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-23T20:00:00-08:00",
+      "summary": "This event listing provided as a free service by News in the Grove, Forest Grove's hyperlocal newspaper. Visit our curated Forest Grove events calendar at this url: newsinthegrove.com/events. Best Karaoke Hosts around! Craig and Taresa will be at the Red Rooster for karaoke every Thursday and Saturday night. Join us for a seriously fun night!",
+      "title": "Totally Kroaked Karaoke",
+      "venue": {
+        "address": "2004 Main St #110",
+        "city": "Forest Grove",
+        "latitude": 45.519786,
+        "longitude": -123.1123,
+        "name": "Red Rooster Saloon"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
       "id": "willamette_week:20731382@2027-01-23T20:00",
       "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/u7-XYy0tq0i7OFnX8UWC0Q.large.png",
       "is_all_day": false,
@@ -64528,37 +65665,6 @@
         "latitude": 45.597461,
         "longitude": -122.669663,
         "name": "Ponderosa Lounge & Grill"
-      }
-    },
-    {
-      "categories": [
-        "arts"
-      ],
-      "end_at": "2027-01-24T00:00:00-08:00",
-      "id": "willamette_week:19784843@2027-01-23T20:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/e978361b-97f5-46be-a303-5cb31fe8a7fa.large.png",
-      "is_all_day": false,
-      "listing_url": "https://www.facebook.com/events/808826488551183/808826561884509",
-      "price": {
-        "currency": "USD",
-        "is_free": true,
-        "max": 0.0,
-        "min": 0.0
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2027-01-23T20:00:00-08:00",
-      "summary": "This event listing provided as a free service by News in the Grove, Forest Grove's hyperlocal newspaper. Visit our curated Forest Grove events calendar at this url: newsinthegrove.com/events. Best Karaoke Hosts around! Craig and Taresa will be at the Red Rooster for karaoke every Thursday and Saturday night. Join us for a seriously fun night!",
-      "title": "Totally Kroaked Karaoke",
-      "venue": {
-        "address": "2004 Main St #110",
-        "city": "Forest Grove",
-        "latitude": 45.519786,
-        "longitude": -123.1123,
-        "name": "Red Rooster Saloon"
       }
     },
     {
@@ -66429,6 +67535,34 @@
     },
     {
       "categories": [
+        "tech"
+      ],
+      "id": "willamette_week:20215098@2027-01-24T19:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/xvvNKpFJ1E6YujihKNr3Bw.large.png",
+      "is_all_day": false,
+      "listing_url": "https://omsi.edu/events/laser-pink-floyd-dark-side-of-the-moon/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-24T19:00:00-08:00",
+      "summary": "Featuring the complete soundtrack to one of rock's most powerful albums, Laser Dark Side of the Moon reaches into Pink Floyd's 1973 masterpiece to create a mind-bending light and sound landscape.",
+      "title": "Laser Pink Floyd: Dark Side of the Moon",
+      "venue": {
+        "address": "1945 SE Water Ave",
+        "city": "Portland",
+        "latitude": 45.508437953549475,
+        "longitude": -122.66602451429013,
+        "name": "OMSI"
+      }
+    },
+    {
+      "categories": [
         "music"
       ],
       "end_at": "2027-01-24T21:00:00-08:00",
@@ -66456,34 +67590,6 @@
         "latitude": 45.49979,
         "longitude": -122.64544,
         "name": "Artichoke Community Music"
-      }
-    },
-    {
-      "categories": [
-        "tech"
-      ],
-      "id": "willamette_week:20215098@2027-01-24T19:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/xvvNKpFJ1E6YujihKNr3Bw.large.png",
-      "is_all_day": false,
-      "listing_url": "https://omsi.edu/events/laser-pink-floyd-dark-side-of-the-moon/",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2027-01-24T19:00:00-08:00",
-      "summary": "Featuring the complete soundtrack to one of rock's most powerful albums, Laser Dark Side of the Moon reaches into Pink Floyd's 1973 masterpiece to create a mind-bending light and sound landscape.",
-      "title": "Laser Pink Floyd: Dark Side of the Moon",
-      "venue": {
-        "address": "1945 SE Water Ave",
-        "city": "Portland",
-        "latitude": 45.508437953549475,
-        "longitude": -122.66602451429013,
-        "name": "OMSI"
       }
     },
     {
@@ -67441,6 +68547,34 @@
     },
     {
       "categories": [
+        "music"
+      ],
+      "id": "willamette_week:20803958@2027-01-25T19:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/YV42pG63_EGDJsZ2eLvs7A.large.png",
+      "is_all_day": false,
+      "listing_url": "https://albertarosetheatre.com/event/miko-marks-hell-or-high-water-tour/alberta-rose-theatre/portland-oregon/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-25T19:00:00-08:00",
+      "summary": "After a 14-year hiatus, Miko Marks re-emerged in 2021 as a \"monster talent\" according to Rolling Stone, drawing on the full scope of her musical and cultural roots, and has quickly become a fan favorite at festivals and venues all over the country. With a vintage sound that deftly blends Americana, blues, southern rock, and even gospel, her powerful voice and warm, soulful spirit literally bring every audience to its feet. She is releasing a blues album in 2026 and will be touring in support of it. She has supported Tedeschi Trucks Band, Little Feat and more and has appeared at some of the most prestigious festivals, such as STAGECOACH, Hardly Strictly Bluegrass, High Sierra Festival, Calgary Folk Festival, Edmonton Folk Festival, Bear Creek Folk Festival and more… Minors ok with parent/guardian Review our venue FAQ here ALL SALES ARE FINAL. PLEASE, DOUBLE CHECK YOUR ORDER BEFORE PURCHASING. NO REFUNDS If your billing address is located outside a 250 mile radius of Portland, you will need to purchase tickets either in person or by phone by calling \\(503\\) 764-4131, or our office at \\(503\\) 719-6055. Thank You!",
+      "title": "Doors: 7 pm Show",
+      "venue": {
+        "address": "3000 NE Alberta St",
+        "city": "Portland",
+        "latitude": 45.5588302612,
+        "longitude": -122.634552002,
+        "name": "Alberta Rose Theatre"
+      }
+    },
+    {
+      "categories": [
         "arts"
       ],
       "end_at": "2027-01-25T21:30:00-08:00",
@@ -67796,6 +68930,34 @@
     },
     {
       "categories": [
+        "outdoors"
+      ],
+      "id": "willamette_week:20713797@2027-01-26T09:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/77f2234c-9a7d-4167-870a-3bc5ee246c00.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.portland.gov/parks/events/2027/1/26/south-park-blocks-gardening-and-turf-crew",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-26T09:00:00-08:00",
+      "summary": "Join the Friends of South Park Blocks for a morning in the park!",
+      "title": "South Park Blocks Gardening and Turf Crew",
+      "venue": {
+        "address": "main entrance",
+        "city": "Portland",
+        "latitude": 45.5135885842209,
+        "longitude": -122.683969990652,
+        "name": "South Park Blocks"
+      }
+    },
+    {
+      "categories": [
         "arts"
       ],
       "id": "willamette_week:20457703@2027-01-26T09:00",
@@ -67820,6 +68982,34 @@
         "latitude": 45.30471,
         "longitude": -122.75995,
         "name": "Event Location"
+      }
+    },
+    {
+      "categories": [
+        "family"
+      ],
+      "end_at": "2027-01-26T10:30:00-08:00",
+      "id": "willamette_week:20802624@2027-01-26T09:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/fe5023d6-7e53-42a2-b2aa-b93e19cac158.large.png",
+      "is_all_day": false,
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-26T09:30:00-08:00",
+      "summary": "Get ready to dance, rhyme, and listen to fun stories, then stay and play. Perfect for active toddlers ages 1-3, older siblings welcome. Prepárate para leer, rimar y bailar, luego quédate a jugar. Pe rfecto para niños activos de 1 a 3 años, hermanos mayores son bienvenidos. https://or-cornelius.civicplus.com/calendar.aspx?EID=2628",
+      "title": "Movers & Shakers | Pequiños Activos",
+      "venue": {
+        "address": "1370 N Adair St",
+        "city": "Cornelius",
+        "latitude": 45.5197386178146,
+        "longitude": -123.05865727043835,
+        "name": "Cornelius Public Library"
       }
     },
     {
@@ -68336,6 +69526,34 @@
     },
     {
       "categories": [
+        "family"
+      ],
+      "end_at": "2027-01-26T17:00:00-08:00",
+      "id": "willamette_week:16313814@2027-01-26T16:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/b48c768e-5ab9-4073-8726-93f498d70930.large.png",
+      "is_all_day": false,
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-26T16:00:00-08:00",
+      "summary": "Get ready to learn some engineering skills through LEGO play! Each week we will have different challenges for you to work on. ¡Prepárate para aprender algunas habilidades de ingenieria a través del juego con LEGO! Cada semana tendremos diferentes retos para que trabajes. https://or-cornelius.civicplus.com/calendar.aspx?EID=2817",
+      "title": "Legopalooza",
+      "venue": {
+        "address": "1370 N Adair St",
+        "city": "Cornelius",
+        "latitude": 45.521109,
+        "longitude": -123.055072,
+        "name": "Drake Learning Center"
+      }
+    },
+    {
+      "categories": [
         "arts"
       ],
       "end_at": "2027-01-26T20:00:00-08:00",
@@ -68364,6 +69582,33 @@
         "latitude": 45.478422,
         "longitude": -122.693476,
         "name": "The Portland Ballet"
+      }
+    },
+    {
+      "categories": [
+        "civic"
+      ],
+      "id": "willamette_week:19516212@2027-01-26T17:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/c2c9ff38-bff8-40cd-b343-8787c7519187.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.portland.gov/bps/planning/planning-commission/events/2027/1/26/planning-commission-meeting-january-26-2027",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-26T17:00:00-08:00",
+      "title": "Planning Commission Meeting",
+      "venue": {
+        "address": "1900 SW Fourth Avenue Room 2500 Portland",
+        "city": "Portland",
+        "latitude": 45.509988,
+        "longitude": -122.680522,
+        "name": "1900 Building"
       }
     },
     {
@@ -70152,6 +71397,34 @@
         "latitude": 45.510012,
         "longitude": -123.094577,
         "name": "Forest Grove National Guard Armory"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "id": "willamette_week:20803957@2027-01-27T18:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/InlIF0_NDkWLHWjvDAu03A.large.png",
+      "is_all_day": false,
+      "listing_url": "https://albertarosetheatre.com/event/science-on-tap-a-journey-through-the-large-hadron-collider/alberta-rose-theatre/portland-oregon/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-27T18:00:00-08:00",
+      "summary": "What fundamental physics exists at the attometer scale \\(a billionth the size of an atom, itself a billionth of a meter in size\\)? Addressing this question requires enormous experiments, worldwide collaborations, and tens of thousands of physicists. The Large Hadron Collider \\(LHC\\) is the largest machine and scientific experiment ever built, specifically designed to answer our questions of what happened when the universe was extremely small, almost immediately after the Big Bang. Go on an insider's tour of the LHC and through each step of the experiment: - from the acceleration of bunches of billions of protons, - to their collisions 40 million times a second at four interaction points along the 18 mile ring, - to the detection of produced particles in detectors the size of a five-story building, - to storing and analyzing the resulting exabytes of data. Along the way, we will walk across the CERN site, from neighboring vineyards, to a science experiment graveyard, to the very heart of CERN, where the most passionate scientific conversations take place: the cafeteria. We will meet the Higgs boson, the final piece of the Standard Model of particle physics discovered at the LHC in 2012, and see where scientists are searching to make the next discoveries. Andrew Larkoski, Ph.D., is a theoretical particle physicist and Associate Editor for the journal Physical Review D. His research is focused around the manifestation of the strong nuclear force in high-energy particle collider experiments, he has published more than 75 peer-reviewed articles, and written textbooks on particle physics and quantum mechanics. Andrew was at CERN on July 4, 2012 when and where the Higgs boson discovery was announced. Minors ok when accompanied by a parent or guardian Review our venue FAQ here ALL SALES ARE FINAL. PLEASE, DOUBLE CHECK YOUR ORDER BEFORE PURCHASING. NO REFUNDS. If your billing address is located outside a 250 mile radius of Portland, you will need to purchase tickets either in person or by phone by calling \\(503\\) 764-4131, or our office at \\(503\\) 719-6055. Thank You!",
+      "title": "Doors: 6 pm Show",
+      "venue": {
+        "address": "3000 NE Alberta St",
+        "city": "Portland",
+        "latitude": 45.5588302612,
+        "longitude": -122.634552002,
+        "name": "Alberta Rose Theatre"
       }
     },
     {
@@ -71953,6 +73226,34 @@
     },
     {
       "categories": [
+        "outdoors"
+      ],
+      "id": "willamette_week:20377061@2027-01-28T17:30",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/xvvNKpFJ1E6YujihKNr3Bw.large.png",
+      "is_all_day": false,
+      "listing_url": "https://omsi.edu/events/dark-side-of-the-moon-360-presented-by-worlds/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-28T17:30:00-08:00",
+      "summary": "A cosmic celebration of one of the greatest albums of all time",
+      "title": "The Dark Side of the Moon 360° Presented by WORLDS",
+      "venue": {
+        "address": "1945 SE Water Ave",
+        "city": "Portland",
+        "latitude": 45.508437953549475,
+        "longitude": -122.66602451429013,
+        "name": "OMSI"
+      }
+    },
+    {
+      "categories": [
         "sports"
       ],
       "end_at": "2027-01-28T20:00:00-08:00",
@@ -72447,6 +73748,34 @@
         "latitude": 45.519452,
         "longitude": -122.676291,
         "name": "Jack London Revue"
+      }
+    },
+    {
+      "categories": [
+        "music"
+      ],
+      "id": "willamette_week:20803958@2027-01-28T19:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/YV42pG63_EGDJsZ2eLvs7A.large.png",
+      "is_all_day": false,
+      "listing_url": "https://albertarosetheatre.com/event/low-bar-chorale-2/alberta-rose-theatre/portland-oregon/",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-28T19:00:00-08:00",
+      "summary": "You show up at a bar or music venue. You grab a drink and within minutes you're singing the hell out of your favorite rock song with a hundred new friends and a killer band. In three-part harmony, no less! Welcome to the Low Bar Chorale and what we all not-so-secretly wish singing could be. Our shows combine music, comedy, and some good ol' rock and roll magic to transform the audience from a group of strangers into an epic chorus - the room comes alive with harmony. We're drop-in only: no auditions, rehearsals or commitments ever. We've got an incredible band, and we've performed with some amazing artists, including Built To Spill, Guster, Portugal. The Man, Storm Large, and others. Over the past few years, we've toured Australia, Alaska, California, and throughout the Pacific Northwest. The best thing is that ANYONE CAN DO THIS. No prior musical experience required. Just show up with your love of music and an open mind, and we guarantee you'll sound great. So if this sounds like something you'd love, what are you waiting for? Minors ok with parent/guardian Review our venue FAQ here ALL SALES ARE FINAL. PLEASE, DOUBLE CHECK YOUR ORDER BEFORE PURCHASING. NO REFUNDS",
+      "title": "Doors: 7 pm Show",
+      "venue": {
+        "address": "3000 NE Alberta St",
+        "city": "Portland",
+        "latitude": 45.5588302612,
+        "longitude": -122.634552002,
+        "name": "Alberta Rose Theatre"
       }
     },
     {
@@ -72964,6 +74293,37 @@
     },
     {
       "categories": [
+        "arts"
+      ],
+      "end_at": "2027-01-29T00:00:00-08:00",
+      "id": "willamette_week:19784843@2027-01-28T20:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/e978361b-97f5-46be-a303-5cb31fe8a7fa.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.facebook.com/profile.php?id=61553333798974",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-28T20:00:00-08:00",
+      "summary": "Best karaoke hosts around! Craig and Taresa host karaoke at the Red Rooster Saloon every Thursday, Friday and Saturday night. Join us for a seriously fun night!",
+      "title": "Totally Kroaked Karaoke",
+      "venue": {
+        "address": "2004 Main St #110",
+        "city": "Forest Grove",
+        "latitude": 45.519786,
+        "longitude": -123.1123,
+        "name": "Red Rooster Saloon"
+      }
+    },
+    {
+      "categories": [
         "music"
       ],
       "id": "willamette_week:20703613@2027-01-28T20:00",
@@ -73016,37 +74376,6 @@
       "title": "Totally Kroaked Karaoke",
       "venue": {
         "address": "2004 Main Street, Suite 110",
-        "city": "Forest Grove",
-        "latitude": 45.519786,
-        "longitude": -123.1123,
-        "name": "Red Rooster Saloon"
-      }
-    },
-    {
-      "categories": [
-        "arts"
-      ],
-      "end_at": "2027-01-29T00:00:00-08:00",
-      "id": "willamette_week:19784843@2027-01-28T20:00",
-      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/e978361b-97f5-46be-a303-5cb31fe8a7fa.large.png",
-      "is_all_day": false,
-      "listing_url": "https://www.facebook.com/events/808826488551183/808826561884509",
-      "price": {
-        "currency": "USD",
-        "is_free": true,
-        "max": 0.0,
-        "min": 0.0
-      },
-      "source": {
-        "id": "willamette_week",
-        "name": "Willamette Week",
-        "url": "https://www.wweek.com/getbusy/calendar/events/"
-      },
-      "start_at": "2027-01-28T20:00:00-08:00",
-      "summary": "Best karaoke hosts around! Craig and Taresa host karaoke at the Red Rooster Saloon every Thursday and Saturday night. Join us for a seriously fun night!",
-      "title": "Totally Kroaked Karaoke",
-      "venue": {
-        "address": "2004 Main St #110",
         "city": "Forest Grove",
         "latitude": 45.519786,
         "longitude": -123.1123,
@@ -99906,5 +101235,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-29T10:50:11+00:00"
+  "generated_at": "2026-12-29T11:13:33+00:00"
 }
