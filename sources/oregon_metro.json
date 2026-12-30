@@ -2623,31 +2623,6 @@
       "categories": [
         "civic"
       ],
-      "id": "oregon_metro:metro-regional-planning-workshop-2027-04-14",
-      "is_all_day": false,
-      "listing_url": "https://www.oregonmetro.gov/events/metro-regional-planning-workshop-2027-04-14",
-      "price": {
-        "currency": "USD",
-        "is_free": false
-      },
-      "source": {
-        "id": "oregon_metro",
-        "name": "Oregon Metro",
-        "url": "https://www.oregonmetro.gov"
-      },
-      "start_at": "2027-04-14T09:00:00-07:00",
-      "title": "Metro Regional Planning workshop",
-      "venue": {
-        "city": "Portland",
-        "latitude": 45.527,
-        "longitude": -122.66024,
-        "name": "Metro Regional Center"
-      }
-    },
-    {
-      "categories": [
-        "civic"
-      ],
       "id": "oregon_metro:quarterly-trails-forum-2027-04-14",
       "is_all_day": false,
       "listing_url": "https://www.oregonmetro.gov/events/quarterly-trails-forum-2027-04-14",
@@ -2957,6 +2932,31 @@
       },
       "start_at": "2027-04-27T10:00:00-07:00",
       "title": "Metro Council work session",
+      "venue": {
+        "city": "Portland",
+        "latitude": 45.527,
+        "longitude": -122.66024,
+        "name": "Metro Regional Center"
+      }
+    },
+    {
+      "categories": [
+        "civic"
+      ],
+      "id": "oregon_metro:metro-regional-planning-workshop-2027-04-28",
+      "is_all_day": false,
+      "listing_url": "https://www.oregonmetro.gov/events/metro-regional-planning-workshop-2027-04-28",
+      "price": {
+        "currency": "USD",
+        "is_free": false
+      },
+      "source": {
+        "id": "oregon_metro",
+        "name": "Oregon Metro",
+        "url": "https://www.oregonmetro.gov"
+      },
+      "start_at": "2027-04-28T09:00:00-07:00",
+      "title": "Metro Regional Planning workshop",
       "venue": {
         "city": "Portland",
         "latitude": 45.527,
@@ -6421,7 +6421,7 @@
       }
     }
   ],
-  "generated_at": "2026-12-30T17:49:41+00:00",
+  "generated_at": "2026-12-30T23:49:28+00:00",
   "source_id": "oregon_metro",
   "status": "ok"
 }
