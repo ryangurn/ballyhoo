@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T07:27:23+00:00",
+  "generated_at": "2026-12-31T10:36:53+00:00",
   "sources": [
     {
       "event_count": 20,
-      "last_run_at": "2026-12-31T02:29:54+00:00",
+      "last_run_at": "2026-12-31T10:35:55+00:00",
       "source_id": "calagator",
       "status": "ok",
       "url": "sources/calagator.json"
@@ -75,7 +75,7 @@
       "event_count": 840,
       "last_run_at": "2026-12-31T02:35:40+00:00",
       "source_id": "ticketmaster",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/ticketmaster.json"
     },
     {
@@ -89,7 +89,7 @@
       "event_count": 2430,
       "last_run_at": "2026-12-31T02:48:20+00:00",
       "source_id": "willamette_week",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/willamette_week.json"
     }
   ]
