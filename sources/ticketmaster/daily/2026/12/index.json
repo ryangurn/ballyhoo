@@ -793,6 +793,17 @@
       "recent": "sources/ticketmaster/recent/2026-12-31/023540Z.json.gz",
       "sha256": "76a9e9163dcd798e31fd5e665130e6c790273879857bc3579fd6ea1236512acc",
       "unchanged": true
+    },
+    {
+      "bytes": 1047739,
+      "captured_at": "2026-12-31T10:42:22+00:00",
+      "content_sha256": "1ee818b454ef63c77d54c16dc1e18cf07388ec82c6646a9a0e3ba7303fb7c592",
+      "daily": "sources/ticketmaster/daily/2026/12/31.json.gz",
+      "event_count": 834,
+      "gzip_bytes": 128881,
+      "recent": "sources/ticketmaster/recent/2026-12-31/104222Z.json.gz",
+      "sha256": "ae0cdecad87168056fd1edf423c8a606298a136c989f2a82439ccde1ae0fe9e2",
+      "unchanged": false
     }
   ]
 }
