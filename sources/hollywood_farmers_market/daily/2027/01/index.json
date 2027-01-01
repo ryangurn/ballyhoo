@@ -1,0 +1,17 @@
+{
+  "artifact": "sources/hollywood_farmers_market",
+  "month": "2027-01",
+  "snapshots": [
+    {
+      "bytes": 10769,
+      "captured_at": "2027-01-01T07:26:27+00:00",
+      "content_sha256": "d3a6a6daf80454fb4cd1f0d3a34a2143e65590d35daff86518c4a0e6a9160e15",
+      "daily": "sources/hollywood_farmers_market/daily/2027/01/01.json.gz",
+      "event_count": 10,
+      "gzip_bytes": 705,
+      "recent": "sources/hollywood_farmers_market/recent/2027-01-01/072627Z.json.gz",
+      "sha256": "9d1bf4f3a0351c1ecd5be9be3c7ca678049418ac56a94e3f811ef20fc27f404c",
+      "unchanged": true
+    }
+  ]
+}
