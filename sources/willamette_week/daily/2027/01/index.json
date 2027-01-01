@@ -1,0 +1,17 @@
+{
+  "artifact": "sources/willamette_week",
+  "month": "2027-01",
+  "snapshots": [
+    {
+      "bytes": 3550084,
+      "captured_at": "2027-01-01T00:45:07+00:00",
+      "content_sha256": "cdbf7bf5efa631a91bd51afe718f41fe066d1749cbe357a7dcb297b1bcfd8dd7",
+      "daily": "sources/willamette_week/daily/2027/01/01.json.gz",
+      "event_count": 2377,
+      "gzip_bytes": 821105,
+      "recent": "sources/willamette_week/recent/2027-01-01/004507Z.json.gz",
+      "sha256": "92133bb68a7d3e4af1139561cc15c841adbafe0226b8b0284370b2a697b874b5",
+      "unchanged": false
+    }
+  ]
+}
