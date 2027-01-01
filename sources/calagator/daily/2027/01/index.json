@@ -1,0 +1,17 @@
+{
+  "artifact": "sources/calagator",
+  "month": "2027-01",
+  "snapshots": [
+    {
+      "bytes": 53957,
+      "captured_at": "2027-01-01T00:18:38+00:00",
+      "content_sha256": "e1f6be30367111e8d7802c498705aab058953a00e44bb074788cb16c5a56e8e6",
+      "daily": "sources/calagator/daily/2027/01/01.json.gz",
+      "event_count": 20,
+      "gzip_bytes": 5234,
+      "recent": "sources/calagator/recent/2027-01-01/001838Z.json.gz",
+      "sha256": "b61cccd00addc4f656a74b22c24acaaf27002114a2c581a0722774daf0820398",
+      "unchanged": true
+    }
+  ]
+}
