@@ -1,0 +1,17 @@
+{
+  "artifact": "sources/ticketmaster",
+  "month": "2027-01",
+  "snapshots": [
+    {
+      "bytes": 1047739,
+      "captured_at": "2027-01-01T00:26:00+00:00",
+      "content_sha256": "55a1e63e40391d0ba83398391c22d8f500bbd10c67fa2c1f53926be7810c4a08",
+      "daily": "sources/ticketmaster/daily/2027/01/01.json.gz",
+      "event_count": 834,
+      "gzip_bytes": 128880,
+      "recent": "sources/ticketmaster/recent/2027-01-01/002600Z.json.gz",
+      "sha256": "05eca6fad2512595d3262dc6dd3f1cc9f92ea300cfe3f4ca1d0c0a954395b138",
+      "unchanged": false
+    }
+  ]
+}
