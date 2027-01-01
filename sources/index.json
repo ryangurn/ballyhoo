@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:40:38+00:00",
+  "generated_at": "2027-01-01T07:25:02+00:00",
   "sources": [
     {
       "event_count": 20,
@@ -31,9 +31,9 @@
     },
     {
       "event_count": 12,
-      "last_run_at": "2026-12-31T20:02:06+00:00",
+      "last_run_at": "2027-01-01T07:24:07+00:00",
       "source_id": "neighborhood_markets",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/neighborhood_markets.json"
     },
     {
@@ -89,7 +89,7 @@
       "event_count": 2377,
       "last_run_at": "2027-01-01T00:45:07+00:00",
       "source_id": "willamette_week",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/willamette_week.json"
     }
   ]
