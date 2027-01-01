@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:05:40+00:00",
+  "generated_at": "2027-01-01T08:10:40+00:00",
   "sources": [
     {
       "event_count": 20,
@@ -68,14 +68,14 @@
       "event_count": 0,
       "last_run_at": "2027-01-01T02:07:45+00:00",
       "source_id": "portland_parks",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/portland_parks.json"
     },
     {
-      "event_count": 834,
-      "last_run_at": "2027-01-01T00:26:00+00:00",
+      "event_count": 823,
+      "last_run_at": "2027-01-01T08:09:58+00:00",
       "source_id": "ticketmaster",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/ticketmaster.json"
     },
     {
