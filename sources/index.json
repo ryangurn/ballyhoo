@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-01T11:32:05+00:00",
+  "generated_at": "2027-01-01T14:27:45+00:00",
   "sources": [
     {
       "event_count": 20,
       "last_run_at": "2027-01-01T08:05:03+00:00",
       "source_id": "calagator",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/calagator.json"
     },
     {
@@ -19,21 +19,21 @@
       "event_count": 0,
       "last_run_at": "2027-01-01T06:40:01+00:00",
       "source_id": "hillsboro_farmers_markets",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/hillsboro_farmers_markets.json"
     },
     {
       "event_count": 10,
       "last_run_at": "2027-01-01T07:26:27+00:00",
       "source_id": "hollywood_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/hollywood_farmers_market.json"
     },
     {
       "event_count": 12,
       "last_run_at": "2027-01-01T07:24:07+00:00",
       "source_id": "neighborhood_markets",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/neighborhood_markets.json"
     },
     {
@@ -47,7 +47,7 @@
       "event_count": 8,
       "last_run_at": "2027-01-01T07:49:14+00:00",
       "source_id": "oregon_city_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/oregon_city_farmers_market.json"
     },
     {
@@ -61,7 +61,7 @@
       "event_count": 13,
       "last_run_at": "2027-01-01T06:38:55+00:00",
       "source_id": "portland_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/portland_farmers_market.json"
     },
     {
@@ -75,14 +75,14 @@
       "event_count": 823,
       "last_run_at": "2027-01-01T08:09:58+00:00",
       "source_id": "ticketmaster",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/ticketmaster.json"
     },
     {
       "event_count": 13,
-      "last_run_at": "2027-01-01T05:12:42+00:00",
+      "last_run_at": "2027-01-01T14:27:11+00:00",
       "source_id": "vancouver_farmers_market",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/vancouver_farmers_market.json"
     },
     {
