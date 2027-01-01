@@ -1,0 +1,17 @@
+{
+  "artifact": "sources/portland_parks",
+  "month": "2027-01",
+  "snapshots": [
+    {
+      "bytes": 117,
+      "captured_at": "2027-01-01T02:07:45+00:00",
+      "content_sha256": "eb30b16d9bfbbbb3ce90d20a398467a7afbe6d1b57323cf83a879b6ecfd0867d",
+      "daily": "sources/portland_parks/daily/2027/01/01.json.gz",
+      "event_count": 0,
+      "gzip_bytes": 120,
+      "recent": "sources/portland_parks/recent/2027-01-01/020745Z.json.gz",
+      "sha256": "a9d89f2a1ed474fb60a86f496ee7f8f0460c2036a0d122e37f320e28ae3a2a3e",
+      "unchanged": true
+    }
+  ]
+}
