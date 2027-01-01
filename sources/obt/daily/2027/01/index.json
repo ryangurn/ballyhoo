@@ -1,0 +1,17 @@
+{
+  "artifact": "sources/obt",
+  "month": "2027-01",
+  "snapshots": [
+    {
+      "bytes": 16084,
+      "captured_at": "2027-01-01T02:12:01+00:00",
+      "content_sha256": "29d215690a4f40d3f75cb2f3aaa3abad94fcd470361fe6b740a77246dbb6a760",
+      "daily": "sources/obt/daily/2027/01/01.json.gz",
+      "event_count": 16,
+      "gzip_bytes": 1020,
+      "recent": "sources/obt/recent/2027-01-01/021201Z.json.gz",
+      "sha256": "f07bd9b86bfa3384f3c044f3e940cf517fffd2616643109e27c01c850be478ab",
+      "unchanged": true
+    }
+  ]
+}
