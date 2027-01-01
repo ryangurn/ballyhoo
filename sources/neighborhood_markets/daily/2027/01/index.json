@@ -1,0 +1,17 @@
+{
+  "artifact": "sources/neighborhood_markets",
+  "month": "2027-01",
+  "snapshots": [
+    {
+      "bytes": 10733,
+      "captured_at": "2027-01-01T07:24:07+00:00",
+      "content_sha256": "0c7eda484ecdc7fcdd72a7819cdb6acce7b5b73d611bef6a964010cb990ddffd",
+      "daily": "sources/neighborhood_markets/daily/2027/01/01.json.gz",
+      "event_count": 12,
+      "gzip_bytes": 751,
+      "recent": "sources/neighborhood_markets/recent/2027-01-01/072407Z.json.gz",
+      "sha256": "3d1a9a98d5f7a2d9876df33139a57adcffb9702f9312afad1d8979eee81f5856",
+      "unchanged": true
+    }
+  ]
+}
