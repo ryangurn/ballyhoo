@@ -23,6 +23,17 @@
       "recent": "sources/ticketmaster/recent/2027-01-01/080958Z.json.gz",
       "sha256": "ab45c78f55f43ce101cced5c2c3edb5a769b6d99d18c51eeb2cd3fd347d9f2c6",
       "unchanged": false
+    },
+    {
+      "bytes": 1032385,
+      "captured_at": "2027-01-02T03:24:51+00:00",
+      "content_sha256": "b19e429de3108914f97b80575df1fdc6594fb6261135e84c4cc239a0f7181c33",
+      "daily": "sources/ticketmaster/daily/2027/01/02.json.gz",
+      "event_count": 823,
+      "gzip_bytes": 126964,
+      "recent": "sources/ticketmaster/recent/2027-01-02/032451Z.json.gz",
+      "sha256": "836683cf4a1b228c9c96df7a31add2d15fb360db6d9e64f015b0af13a1d5b77b",
+      "unchanged": true
     }
   ]
 }
