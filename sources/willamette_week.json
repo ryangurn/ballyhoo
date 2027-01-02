@@ -13681,6 +13681,37 @@
     },
     {
       "categories": [
+        "arts"
+      ],
+      "end_at": "2027-01-08T20:00:00-08:00",
+      "id": "willamette_week:20665332@2027-01-08T18:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/1dYkvlUc5Ee-MjdcFMntaA.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.eventbrite.com/e/paint-nite-best-western-premier-at-fishers-landing-vancouver-tickets-2002598060708",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 44.31,
+        "min": 44.31
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-08T18:00:00-08:00",
+      "summary": "VANCOUVER paint night at Best Western Premier at Fisher's Landing . Paint Create Your Own Snow Family 2 drink-in-hand, all supplies",
+      "title": "Paint Nite • Best Western Premier at Fisher's Landing",
+      "venue": {
+        "address": "1500 SE 167TH AVE",
+        "city": "Vancouver",
+        "latitude": 45.609616,
+        "longitude": -122.500914,
+        "name": "Best Western Premier at Fisher's Landing"
+      }
+    },
+    {
+      "categories": [
         "community"
       ],
       "end_at": "2027-01-08T21:00:00-08:00",
@@ -34995,6 +35026,37 @@
         "latitude": 45.7028,
         "longitude": -122.596271,
         "name": "Vancouver"
+      }
+    },
+    {
+      "categories": [
+        "arts"
+      ],
+      "end_at": "2027-01-16T18:00:00-08:00",
+      "id": "willamette_week:20829412@2027-01-16T16:00",
+      "image_url": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cZPh7JP7_0WbK9B3f-pc_Q.large.png",
+      "is_all_day": false,
+      "listing_url": "https://www.eventbrite.com/e/paint-nite-double-barrel-taphouse-vancouver-tickets-2002605369569",
+      "price": {
+        "currency": "USD",
+        "is_free": false,
+        "max": 45.34,
+        "min": 45.34
+      },
+      "source": {
+        "id": "willamette_week",
+        "name": "Willamette Week",
+        "url": "https://www.wweek.com/getbusy/calendar/events/"
+      },
+      "start_at": "2027-01-16T16:00:00-08:00",
+      "summary": "Paint & sip in VANCOUVER: create Worlds Without End at Double Barrel Taphouse. All supplies included, no experience needed. 21\\+.",
+      "title": "Paint Nite",
+      "venue": {
+        "address": "8308 NE Hwy 99",
+        "city": "Vancouver",
+        "latitude": 45.68264995224654,
+        "longitude": -122.66174065890003,
+        "name": "Double Barrel Taphouse"
       }
     },
     {
@@ -69460,7 +69522,7 @@
       }
     }
   ],
-  "generated_at": "2027-01-02T06:36:20+00:00",
+  "generated_at": "2027-01-02T14:36:59+00:00",
   "source_id": "willamette_week",
   "status": "ok"
 }
