@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-02T07:57:27+00:00",
+  "generated_at": "2027-01-02T11:19:37+00:00",
   "sources": [
     {
       "event_count": 20,
-      "last_run_at": "2027-01-02T03:19:40+00:00",
+      "last_run_at": "2027-01-02T11:19:07+00:00",
       "source_id": "calagator",
       "status": "ok",
       "url": "sources/calagator.json"
@@ -75,14 +75,14 @@
       "event_count": 823,
       "last_run_at": "2027-01-02T03:24:51+00:00",
       "source_id": "ticketmaster",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/ticketmaster.json"
     },
     {
       "event_count": 13,
       "last_run_at": "2027-01-02T04:44:02+00:00",
       "source_id": "vancouver_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/vancouver_farmers_market.json"
     },
     {
