@@ -23,6 +23,17 @@
       "recent": "sources/neighborhood_markets/recent/2027-01-01/201220Z.json.gz",
       "sha256": "3b215f7e6b303645c9e365b2ca9da0f88557d23d60c74590cd4212da4fa383bf",
       "unchanged": false
+    },
+    {
+      "bytes": 12475,
+      "captured_at": "2027-01-02T06:53:15+00:00",
+      "content_sha256": "bcff0f49235589496ad4c187d0942df7ab199b479f6a5f0f8704b2c53b5afe52",
+      "daily": "sources/neighborhood_markets/daily/2027/01/02.json.gz",
+      "event_count": 14,
+      "gzip_bytes": 937,
+      "recent": "sources/neighborhood_markets/recent/2027-01-02/065315Z.json.gz",
+      "sha256": "ccb1484da828fb2f34c8bc286e3a45aee139e8249a5f242d4f8cd8434f12add4",
+      "unchanged": true
     }
   ]
 }
