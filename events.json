@@ -90254,6 +90254,36 @@
     },
     {
       "categories": [
+        "market",
+        "food"
+      ],
+      "end_at": "2027-05-02T14:00:00-07:00",
+      "id": "neighborhood_markets:milwaukie@2027-05-02",
+      "is_all_day": false,
+      "listing_url": "https://milwaukiefarmersmarket.com/",
+      "organizer": "Milwaukie Farmers Market",
+      "price": {
+        "currency": "USD",
+        "is_free": true,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "source": {
+        "id": "neighborhood_markets",
+        "name": "Neighborhood Farmers Markets"
+      },
+      "start_at": "2027-05-02T09:30:00-07:00",
+      "title": "Milwaukie Farmers Market",
+      "venue": {
+        "address": "SE Main St & SE Harrison St, Milwaukie, OR 97222",
+        "city": "Milwaukie",
+        "latitude": 45.44552,
+        "longitude": -122.64166,
+        "name": "Milwaukie Farmers Market"
+      }
+    },
+    {
+      "categories": [
         "sports"
       ],
       "id": "ticketmaster:Z7r9jZ1AA70Q_",
@@ -100631,5 +100661,5 @@
       }
     }
   ],
-  "generated_at": "2027-01-02T18:18:08+00:00"
+  "generated_at": "2027-01-02T18:39:29+00:00"
 }
