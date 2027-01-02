@@ -81,30 +81,6 @@
       "venue": "PSU Farmers Market"
     },
     {
-      "dropped": "willamette_week:20206714@2027-01-01T20:00",
-      "kept": "ticketmaster:rZ7HnEZ1AfCdA7",
-      "start_at": "2027-01-01T20:00:00-08:00",
-      "title_dropped": "Jerry Joseph and the Jackmormons with Ezra Meredith",
-      "title_kept": "JERRY JOSEPH & THE JACKMORMONS with Ezra Meredith",
-      "venue": "Showdown Saloon"
-    },
-    {
-      "dropped": "willamette_week:19957054@2027-01-01T20:00",
-      "kept": "ticketmaster:Z7r9jZ1AAvN8p",
-      "start_at": "2027-01-01T20:00:00-08:00",
-      "title_dropped": "Disco Biscuits",
-      "title_kept": "Disco Biscuits",
-      "venue": "Revolution Hall - Portland"
-    },
-    {
-      "dropped": "willamette_week:19225591@2027-01-01T23:55",
-      "kept": "ticketmaster:rZ7HnEZ1A4Aa-K",
-      "start_at": "2027-01-01T23:55:00-08:00",
-      "title_dropped": "HOTWAX disco~glam~metal~punk~hiphop",
-      "title_kept": "HOTWAX disco~glam~metal~punk~hiphop",
-      "venue": "Dante's"
-    },
-    {
       "dropped": "willamette_week:19679623@2027-01-02T19:00",
       "kept": "ticketmaster:vvG1HZ_83qebH0",
       "start_at": "2027-01-02T19:00:00-08:00",
@@ -1353,6 +1329,14 @@
       "venue": "Revolution Hall - Portland"
     },
     {
+      "dropped": "willamette_week:19449735@2027-02-01T20:00",
+      "kept": "ticketmaster:vvG1HZ_1ByqDcD",
+      "start_at": "2027-02-01T20:00:00-08:00",
+      "title_dropped": "Gracie Abrams: The Look at My Life Tour presented by Capital One",
+      "title_kept": "Gracie Abrams: The Look at My Life Tour presented by Capital One",
+      "venue": "Moda Center"
+    },
+    {
       "dropped": "willamette_week:20680555@2027-01-07T20:00",
       "kept": "ticketmaster:rZ7HnEZ1A47oFN",
       "start_at": "2027-01-07T20:30:00-08:00",
@@ -1361,9 +1345,9 @@
       "venue": "Dante's"
     }
   ],
-  "event_count": 3494,
-  "floor_check": "3494 events against a 3488-event baseline",
-  "generated_at": "2027-01-02T05:57:08+00:00",
+  "event_count": 3452,
+  "floor_check": "3452 events against a 3489-event baseline",
+  "generated_at": "2027-01-02T06:37:19+00:00",
   "problems": [],
   "sources": [
     "calagator",
