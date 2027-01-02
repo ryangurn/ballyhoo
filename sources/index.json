@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T11:24:21+00:00",
+  "generated_at": "2027-01-02T12:58:37+00:00",
   "sources": [
     {
       "event_count": 20,
@@ -19,21 +19,21 @@
       "event_count": 0,
       "last_run_at": "2027-01-02T05:56:13+00:00",
       "source_id": "hillsboro_farmers_markets",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/hillsboro_farmers_markets.json"
     },
     {
       "event_count": 11,
       "last_run_at": "2027-01-02T06:55:09+00:00",
       "source_id": "hollywood_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/hollywood_farmers_market.json"
     },
     {
       "event_count": 14,
       "last_run_at": "2027-01-02T06:53:15+00:00",
       "source_id": "neighborhood_markets",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/neighborhood_markets.json"
     },
     {
@@ -61,7 +61,7 @@
       "event_count": 13,
       "last_run_at": "2027-01-02T05:55:41+00:00",
       "source_id": "portland_farmers_market",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/portland_farmers_market.json"
     },
     {
@@ -80,16 +80,16 @@
     },
     {
       "event_count": 13,
-      "last_run_at": "2027-01-02T04:44:02+00:00",
+      "last_run_at": "2027-01-02T12:58:02+00:00",
       "source_id": "vancouver_farmers_market",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/vancouver_farmers_market.json"
     },
     {
       "event_count": 2352,
       "last_run_at": "2027-01-02T06:36:20+00:00",
       "source_id": "willamette_week",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/willamette_week.json"
     }
   ]
