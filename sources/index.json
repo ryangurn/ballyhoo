@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T13:31:25+00:00",
+  "generated_at": "2027-01-02T14:37:52+00:00",
   "sources": [
     {
       "event_count": 20,
@@ -54,7 +54,7 @@
       "event_count": 282,
       "last_run_at": "2027-01-02T07:55:26+00:00",
       "source_id": "oregon_metro",
-      "status": "ok",
+      "status": "stale",
       "url": "sources/oregon_metro.json"
     },
     {
@@ -86,10 +86,10 @@
       "url": "sources/vancouver_farmers_market.json"
     },
     {
-      "event_count": 2352,
-      "last_run_at": "2027-01-02T06:36:20+00:00",
+      "event_count": 2354,
+      "last_run_at": "2027-01-02T14:36:59+00:00",
       "source_id": "willamette_week",
-      "status": "stale",
+      "status": "ok",
       "url": "sources/willamette_week.json"
     }
   ]
